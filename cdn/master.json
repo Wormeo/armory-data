@@ -7,6 +7,1111 @@
       "ZH": "606-T 镂空握把",
       "DE": "606-T SKELETT-GRIFF"
     },
+    "XRK JUSTICE II GRIP": {
+      "EN": "XRK JUSTICE II GRIP",
+      "FR": "POIGNÉE XRK JUSTICE II",
+      "ES": "EMPUÑADURA XRK JUSTICE II",
+      "ZH": "XRK 正义 II 握把",
+      "DE": "XRK-JUSTICE-II-GRIFF"
+    },
+    "HANBIT H86 GRIP": {
+      "EN": "HANBIT H86 GRIP",
+      "FR": "POIGNÉE HANBIT H86",
+      "ES": "EMPUÑADURA HANBIT H86",
+      "ZH": "HANBIT H86 握把",
+      "DE": "HANBIT-H86-GRIFF"
+    },
+    "FTAC GRIPLORD 80": {
+      "EN": "FTAC GRIPLORD 80",
+      "FR": "POIGNÉE FTAC GRIPLORD 80",
+      "ES": "EMPUÑADURA FTAC GRIPLORD 80",
+      "ZH": "FTAC 握主 80 握把",
+      "DE": "FTAC-GRIPLORD-80-GRIFF"
+    },
+    "ZLR PHASE GRIP": {
+      "EN": "ZLR PHASE GRIP",
+      "FR": "POIGNÉE ZLR PHASE",
+      "ES": "EMPUÑADURA ZLR PHASE",
+      "ZH": "ZLR 相位握把",
+      "DE": "ZLR-PHASE-GRIFF"
+    },
+    "BRACE DX GRIP": {
+      "EN": "BRACE DX GRIP",
+      "FR": "POIGNÉE BRACE DX",
+      "ES": "EMPUÑADURA BRACE DX",
+      "ZH": "BRACE DX 握把",
+      "DE": "BRACE-DX-GRIFF"
+    },
+    "SCHLAGER STB GRIP": {
+      "EN": "SCHLAGER STB GRIP",
+      "FR": "POIGNÉE SCHLAGER STB",
+      "ES": "EMPUÑADURA SCHLAGER STB",
+      "ZH": "SCHLAGER STB 握把",
+      "DE": "SCHLAGER-STB-GRIFF"
+    },
+    "X-VECTOR 793 GRIP": {
+      "EN": "X-VECTOR 793 GRIP",
+      "FR": "POIGNÉE X-VECTOR 793",
+      "ES": "EMPUÑADURA X-VECTOR 793",
+      "ZH": "X-矢量 793 握把",
+      "DE": "X-VECTOR-793-GRIFF"
+    },
+    "MUGI IN-R5 GRIP": {
+      "EN": "MUGI IN-R5 GRIP",
+      "FR": "POIGNÉE MUGI IN-R5",
+      "ES": "EMPUÑADURA MUGI IN-R5",
+      "ZH": "MUGI IN-R5 握把",
+      "DE": "MUGI-IN-R5-GRIFF"
+    },
+    "HYN-MEIPEUL": {
+      "EN": "HYN-MEIPEUL",
+      "FR": "POIGNÉE HYN-MEIPEUL",
+      "ES": "EMPUÑADURA HYN-MEIPEUL",
+      "ZH": "HYN-MEIPEUL 握把",
+      "DE": "HYN-MEIPEUL-GRIFF"
+    },
+    "MUGI OO-YK1 GRIP": {
+      "EN": "MUGI OO-YK1 GRIP",
+      "FR": "POIGNÉE MUGI OO-YK1",
+      "ES": "EMPUÑADURA MUGI OO-YK1",
+      "ZH": "MUGI OO-YK1 握把",
+      "DE": "MUGI-OO-YK1-GRIFF"
+    },
+    "FJX KASTOV GRIP": {
+      "EN": "FJX KASTOV GRIP",
+      "FR": "POIGNÉE FJX KASTOV",
+      "ES": "EMPUÑADURA FJX KASTOV",
+      "ZH": "FJX 卡斯托夫握把",
+      "DE": "FJX-KASTOV-GRIFF"
+    },
+    "HANBIT TECHGRIP": {
+      "EN": "HANBIT TECHGRIP",
+      "FR": "POIGNÉE HANBIT TECHGRIP",
+      "ES": "EMPUÑADURA HANBIT TECHGRIP",
+      "ZH": "HANBIT 科技握把",
+      "DE": "HANBIT-TECHGRIP-GRIFF"
+    },
+    "FJX FURY IV GRIP": {
+      "EN": "FJX FURY IV GRIP",
+      "FR": "POIGNÉE FJX FURY IV",
+      "ES": "EMPUÑADURA FJX FURY IV",
+      "ZH": "FJX 狂怒 IV 握把",
+      "DE": "FJX-FURY-IV-GRIFF"
+    },
+    "SCHLAGER ATTACK-7 GRIP": {
+      "EN": "SCHLAGER ATTACK-7 GRIP",
+      "FR": "POIGNÉE SCHLAGER ATTACK-7",
+      "ES": "EMPUÑADURA SCHLAGER ATTACK-7",
+      "ZH": "SCHLAGER 突袭-7 握把",
+      "DE": "SCHLAGER-ATTACK-7-GRIFF"
+    },
+    "EXP TR-WRAP": {
+      "EN": "EXP TR-WRAP",
+      "FR": "BANDE EXP TR-WRAP",
+      "ES": "CINTA EXP TR-WRAP",
+      "ZH": "EXP TR-缠带",
+      "DE": "EXP-TR-GRIFFBAND"
+    },
+    "GS50 GRIP": {
+      "EN": "GS50 GRIP",
+      "FR": "POIGNÉE GS50",
+      "ES": "EMPUÑADURA GS50",
+      "ZH": "GS50 握把",
+      "DE": "GS50-GRIFF"
+    },
+    "C838 GRIP": {
+      "EN": "C838 GRIP",
+      "FR": "POIGNÉE C838",
+      "ES": "EMPUÑADURA C838",
+      "ZH": "C838 握把",
+      "DE": "C838-GRIFF"
+    },
+    "MATUZEK LOCKGRIP": {
+      "EN": "MATUZEK LOCKGRIP",
+      "FR": "POIGNÉE MATUZEK LOCKGRIP",
+      "ES": "EMPUÑADURA MATUZEK LOCKGRIP",
+      "ZH": "MATUZEK 锁紧握把",
+      "DE": "MATUZEK-LOCKGRIP-GRIFF"
+    },
+    "CRONEN SQL GRIP": {
+      "EN": "CRONEN SQL GRIP",
+      "FR": "POIGNÉE CRONEN SQL",
+      "ES": "EMPUÑADURA CRONEN SQL",
+      "ZH": "CRONEN SQL 握把",
+      "DE": "CRONEN-SQL-GRIFF"
+    },
+    "FSS GRIP 50": {
+      "EN": "FSS GRIP 50",
+      "FR": "POIGNÉE FSS 50",
+      "ES": "EMPUÑADURA FSS 50",
+      "ZH": "FSS 50 握把",
+      "DE": "FSS-50-GRIFF"
+    },
+    "FSS SQ-XT2": {
+      "EN": "FSS SQ-XT2",
+      "FR": "POIGNÉE FSS SQ-XT2",
+      "ES": "EMPUÑADURA FSS SQ-XT2",
+      "ZH": "FSS SQ-XT2 握把",
+      "DE": "FSS-SQ-XT2-GRIFF"
+    },
+    "DEMO STP-1": {
+      "EN": "DEMO STP-1",
+      "FR": "POIGNÉE DEMO STP-1",
+      "ES": "EMPUÑADURA DEMO STP-1",
+      "ZH": "DEMO STP-1 握把",
+      "DE": "DEMO-STP-1-GRIFF"
+    },
+    "BRUEN MOD3": {
+      "EN": "BRUEN MOD3",
+      "FR": "POIGNÉE BRUEN MOD3",
+      "ES": "EMPUÑADURA BRUEN MOD3",
+      "ZH": "BRUEN MOD3 握把",
+      "DE": "BRUEN-MOD3-GRIFF"
+    },
+    "ZLR VELOCI GEN.2": {
+      "EN": "ZLR VELOCI GEN.2",
+      "FR": "POIGNÉE ZLR VELOCI GEN.2",
+      "ES": "EMPUÑADURA ZLR VELOCI GEN.2",
+      "ZH": "ZLR 疾速 2代握把",
+      "DE": "ZLR-VELOCI-GEN.2-GRIFF"
+    },
+    "LM COMBAT GRIP": {
+      "EN": "LM COMBAT GRIP",
+      "FR": "POIGNÉE DE COMBAT LM",
+      "ES": "EMPUÑADURA DE COMBATE LM",
+      "ZH": "LM 战斗握把",
+      "DE": "LM-KAMPFGRIFF"
+    },
+    "V46 R-SKEL GRIP": {
+      "EN": "V46 R-SKEL GRIP",
+      "FR": "POIGNÉE SQUELETTE V46 R",
+      "ES": "EMPUÑADURA ESQUELÉTICA V46 R",
+      "ZH": "V46 R-镂空握把",
+      "DE": "V46-R-SKELETTGRIFF"
+    },
+    "SAKIN RUBBER GRIP": {
+      "EN": "SAKIN RUBBER GRIP",
+      "FR": "POIGNÉE CAOUTCHOUC SAKIN",
+      "ES": "EMPUÑADURA DE GOMA SAKIN",
+      "ZH": "SAKIN 橡胶握把",
+      "DE": "SAKIN-GUMMIGRIFF"
+    },
+    "MATUZEK 532-L GRIP": {
+      "EN": "MATUZEK 532-L GRIP",
+      "FR": "POIGNÉE MATUZEK 532-L",
+      "ES": "EMPUÑADURA MATUZEK 532-L",
+      "ZH": "MATUZEK 532-L 握把",
+      "DE": "MATUZEK-532-L-GRIFF"
+    },
+    "FTAC GUARD5": {
+      "EN": "FTAC GUARD5",
+      "FR": "POIGNÉE FTAC GUARD5",
+      "ES": "EMPUÑADURA FTAC GUARD5",
+      "ZH": "FTAC 护卫5 握把",
+      "DE": "FTAC-GUARD5-GRIFF"
+    },
+    "STRIGA WOOD GRIP": {
+      "EN": "STRIGA WOOD GRIP",
+      "FR": "POIGNÉE EN BOIS STRIGA",
+      "ES": "EMPUÑADURA DE MADERA STRIGA",
+      "ZH": "STRIGA 木质握把",
+      "DE": "STRIGA-HOLZGRIFF"
+    },
+    "BOK-980": {
+      "EN": "BOK-980",
+      "FR": "POIGNÉE BOK-980",
+      "ES": "EMPUÑADURA BOK-980",
+      "ZH": "BOK-980 握把",
+      "DE": "BOK-980-GRIFF"
+    },
+    "MUGI 050-T GRIP": {
+      "EN": "MUGI 050-T GRIP",
+      "FR": "POIGNÉE MUGI 050-T",
+      "ES": "EMPUÑADURA MUGI 050-T",
+      "ZH": "MUGI 050-T 握把",
+      "DE": "MUGI-050-T-GRIFF"
+    },
+    "MUGI-X WRAP": {
+      "EN": "MUGI-X WRAP",
+      "FR": "BANDE MUGI-X",
+      "ES": "CINTA MUGI-X",
+      "ZH": "MUGI-X 缠带",
+      "DE": "MUGI-X-GRIFFBAND"
+    },
+    "XRK BYGONE-39": {
+      "EN": "XRK BYGONE-39",
+      "FR": "POIGNÉE XRK BYGONE-39",
+      "ES": "EMPUÑADURA XRK BYGONE-39",
+      "ZH": "XRK 往昔-39 握把",
+      "DE": "XRK-BYGONE-39-GRIFF"
+    },
+    "BRUEN R12-SH": {
+      "EN": "BRUEN R12-SH",
+      "FR": "POIGNÉE BRUEN R12-SH",
+      "ES": "EMPUÑADURA BRUEN R12-SH",
+      "ZH": "BRUEN R12-SH 握把",
+      "DE": "BRUEN-R12-SH-GRIFF"
+    },
+    "SA 840 GRIP": {
+      "EN": "SA 840 GRIP",
+      "FR": "POIGNÉE SA 840",
+      "ES": "EMPUÑADURA SA 840",
+      "ZH": "SA 840 握把",
+      "DE": "SA-840-GRIFF"
+    },
+    "POM12-F GRIP": {
+      "EN": "POM12-F GRIP",
+      "FR": "POIGNÉE POM12-F",
+      "ES": "EMPUÑADURA POM12-F",
+      "ZH": "POM12-F 握把",
+      "DE": "POM12-F-GRIFF"
+    },
+    "DV3-SINSOK GRIP": {
+      "EN": "DV3-SINSOK GRIP",
+      "FR": "POIGNÉE DV3-SINSOK",
+      "ES": "EMPUÑADURA DV3-SINSOK",
+      "ZH": "DV3-SINSOK 握把",
+      "DE": "DV3-SINSOK-GRIFF"
+    },
+    "SIMPAN-7 GRIP": {
+      "EN": "SIMPAN-7 GRIP",
+      "FR": "POIGNÉE SIMPAN-7",
+      "ES": "EMPUÑADURA SIMPAN-7",
+      "ZH": "SIMPAN-7 握把",
+      "DE": "SIMPAN-7-GRIFF"
+    },
+    "XRK SINGULARITY-13": {
+      "EN": "XRK SINGULARITY-13",
+      "FR": "POIGNÉE XRK SINGULARITY-13",
+      "ES": "EMPUÑADURA XRK SINGULARITY-13",
+      "ZH": "XRK 奇点-13 握把",
+      "DE": "XRK-SINGULARITY-13-GRIFF"
+    },
+    "SCHLAGER KM60-G": {
+      "EN": "SCHLAGER KM60-G",
+      "FR": "POIGNÉE SCHLAGER KM60-G",
+      "ES": "EMPUÑADURA SCHLAGER KM60-G",
+      "ZH": "SCHLAGER KM60-G 握把",
+      "DE": "SCHLAGER-KM60-G-GRIFF"
+    },
+    "FTAC R7 WRAP": {
+      "EN": "FTAC R7 WRAP",
+      "FR": "BANDE FTAC R7",
+      "ES": "CINTA FTAC R7",
+      "ZH": "FTAC R7 缠带",
+      "DE": "FTAC-R7-GRIFFBAND"
+    },
+    "EXP ZBR-904": {
+      "EN": "EXP ZBR-904",
+      "FR": "POIGNÉE EXP ZBR-904",
+      "ES": "EMPUÑADURA EXP ZBR-904",
+      "ZH": "EXP ZBR-904 握把",
+      "DE": "EXP-ZBR-904-GRIFF"
+    },
+    "ASSAULT-L5 GRIP": {
+      "EN": "ASSAULT-L5 GRIP",
+      "FR": "POIGNÉE ASSAULT-L5",
+      "ES": "EMPUÑADURA ASSAULT-L5",
+      "ZH": "突击-L5 握把",
+      "DE": "ASSAULT-L5-GRIFF"
+    },
+    "ASSAULT-L9 WOOD GRIP": {
+      "EN": "ASSAULT-L9 WOOD GRIP",
+      "FR": "POIGNÉE EN BOIS ASSAULT-L9",
+      "ES": "EMPUÑADURA DE MADERA ASSAULT-L9",
+      "ZH": "突击-L9 木质握把",
+      "DE": "ASSAULT-L9-HOLZGRIFF"
+    },
+    "SA WINDER-5 GRIP": {
+      "EN": "SA WINDER-5 GRIP",
+      "FR": "POIGNÉE SA WINDER-5",
+      "ES": "EMPUÑADURA SA WINDER-5",
+      "ZH": "SA 卷绕者-5 握把",
+      "DE": "SA-WINDER-5-GRIFF"
+    },
+    "FSS TCB-1 GRIP": {
+      "EN": "FSS TCB-1 GRIP",
+      "FR": "POIGNÉE FSS TCB-1",
+      "ES": "EMPUÑADURA FSS TCB-1",
+      "ZH": "FSS TCB-1 握把",
+      "DE": "FSS-TCB-1-GRIFF"
+    },
+    "EXP DYNA-3 GRIP": {
+      "EN": "EXP DYNA-3 GRIP",
+      "FR": "POIGNÉE EXP DYNA-3",
+      "ES": "EMPUÑADURA EXP DYNA-3",
+      "ZH": "EXP 动力-3 握把",
+      "DE": "EXP-DYNA-3-GRIFF"
+    },
+    "HANBIT AGRS-1 PRO": {
+      "EN": "HANBIT AGRS-1 PRO",
+      "FR": "POIGNÉE HANBIT AGRS-1 PRO",
+      "ES": "EMPUÑADURA HANBIT AGRS-1 PRO",
+      "ZH": "HANBIT AGRS-1 专业版握把",
+      "DE": "HANBIT-AGRS-1-PRO-GRIFF"
+    },
+    "HANBIT WRAP 76": {
+      "EN": "HANBIT WRAP 76",
+      "FR": "BANDE HANBIT 76",
+      "ES": "CINTA HANBIT 76",
+      "ZH": "HANBIT 76 缠带",
+      "DE": "HANBIT-76-GRIFFBAND"
+    },
+    "SCHLAGER PLM-S9": {
+      "EN": "SCHLAGER PLM-S9",
+      "FR": "POIGNÉE SCHLAGER PLM-S9",
+      "ES": "EMPUÑADURA SCHLAGER PLM-S9",
+      "ZH": "SCHLAGER PLM-S9 握把",
+      "DE": "SCHLAGER-PLM-S9-GRIFF"
+    },
+    "OPS-45 XP GRIP": {
+      "EN": "OPS-45 XP GRIP",
+      "FR": "POIGNÉE OPS-45 XP",
+      "ES": "EMPUÑADURA OPS-45 XP",
+      "ZH": "OPS-45 XP 握把",
+      "DE": "OPS-45-XP-GRIFF"
+    },
+    "BRUEN C-WRAP 60": {
+      "EN": "BRUEN C-WRAP 60",
+      "FR": "BANDE BRUEN C-WRAP 60",
+      "ES": "CINTA BRUEN C-WRAP 60",
+      "ZH": "BRUEN C-缠带 60",
+      "DE": "BRUEN-C-WRAP-60-GRIFFBAND"
+    },
+    "BRUEN R7-TC GRIP": {
+      "EN": "BRUEN R7-TC GRIP",
+      "FR": "POIGNÉE BRUEN R7-TC",
+      "ES": "EMPUÑADURA BRUEN R7-TC",
+      "ZH": "BRUEN R7-TC 握把",
+      "DE": "BRUEN-R7-TC-GRIFF"
+    },
+    "FSS CENTRE GRIP": {
+      "EN": "FSS CENTRE GRIP",
+      "FR": "POIGNÉE FSS CENTRE",
+      "ES": "EMPUÑADURA FSS CENTRE",
+      "ZH": "FSS 中心握把",
+      "DE": "FSS-CENTRE-GRIFF"
+    },
+    "FJX S-TAC GRIP": {
+      "EN": "FJX S-TAC GRIP",
+      "FR": "POIGNÉE FJX S-TAC",
+      "ES": "EMPUÑADURA FJX S-TAC",
+      "ZH": "FJX S-战术握把",
+      "DE": "FJX-S-TAC-GRIFF"
+    },
+    "EXP TRIM-54F": {
+      "EN": "EXP TRIM-54F",
+      "FR": "POIGNÉE EXP TRIM-54F",
+      "ES": "EMPUÑADURA EXP TRIM-54F",
+      "ZH": "EXP TRIM-54F 握把",
+      "DE": "EXP-TRIM-54F-GRIFF"
+    },
+    "CORVUS OP-ONE V.4": {
+      "EN": "CORVUS OP-ONE V.4",
+      "FR": "POIGNÉE CORVUS OP-ONE V.4",
+      "ES": "EMPUÑADURA CORVUS OP-ONE V.4",
+      "ZH": "CORVUS OP-ONE V.4 握把",
+      "DE": "CORVUS-OP-ONE-V.4-GRIFF"
+    },
+    "GL ZERO DROP 6": {
+      "EN": "GL ZERO DROP 6",
+      "FR": "POIGNÉE GL ZERO DROP 6",
+      "ES": "EMPUÑADURA GL ZERO DROP 6",
+      "ZH": "GL 零落差 6 握把",
+      "DE": "GL-ZERO-DROP-6-GRIFF"
+    },
+    "AKIMBO": {
+      "EN": "AKIMBO",
+      "FR": "AKIMBO",
+      "ES": "DUALES",
+      "ZH": "双持",
+      "DE": "AKIMBO"
+    },
+    "XRK M-LINE GRIP": {
+      "EN": "XRK M-LINE GRIP",
+      "FR": "POIGNÉE XRK M-LINE",
+      "ES": "EMPUÑADURA XRK M-LINE",
+      "ZH": "XRK M-线握把",
+      "DE": "XRK-M-LINE-GRIFF"
+    },
+    "SAKIN 87 ASSAULT": {
+      "EN": "SAKIN 87 ASSAULT",
+      "FR": "POIGNÉE D'ASSAUT SAKIN 87",
+      "ES": "EMPUÑADURA DE ASALTO SAKIN 87",
+      "ZH": "SAKIN 87 突击握把",
+      "DE": "SAKIN-87-STURMGRIFF"
+    },
+    "SANG WOOD GRIP": {
+      "EN": "SANG WOOD GRIP",
+      "FR": "POIGNÉE EN BOIS SANG",
+      "ES": "EMPUÑADURA DE MADERA SANG",
+      "ZH": "SANG 木质握把",
+      "DE": "SANG-HOLZGRIFF"
+    },
+    "SHONAY R-WRAP": {
+      "EN": "SHONAY R-WRAP",
+      "FR": "BANDE SHONAY R-WRAP",
+      "ES": "CINTA SHONAY R-WRAP",
+      "ZH": "SHONAY R-缠带",
+      "DE": "SHONAY-R-WRAP-GRIFFBAND"
+    },
+    "XRK RESPONSE GRIP": {
+      "EN": "XRK RESPONSE GRIP",
+      "FR": "POIGNÉE XRK RESPONSE",
+      "ES": "EMPUÑADURA XRK RESPONSE",
+      "ZH": "XRK 响应握把",
+      "DE": "XRK-RESPONSE-GRIFF"
+    },
+    "FTAC GRIDLOCK 45": {
+      "EN": "FTAC GRIDLOCK 45",
+      "FR": "POIGNÉE FTAC GRIDLOCK 45",
+      "ES": "EMPUÑADURA FTAC GRIDLOCK 45",
+      "ZH": "FTAC 僵局 45 握把",
+      "DE": "FTAC-GRIDLOCK-45-GRIFF"
+    },
+    "MAGTAC .45": {
+      "EN": "MAGTAC .45",
+      "FR": "POIGNÉE MAGTAC .45",
+      "ES": "EMPUÑADURA MAGTAC .45",
+      "ZH": "MAGTAC .45 握把",
+      "DE": "MAGTAC-.45-GRIFF"
+    },
+    "BRUEN OPERATOR .50 GRIP": {
+      "EN": "BRUEN OPERATOR .50 GRIP",
+      "FR": "POIGNÉE BRUEN OPERATOR .50",
+      "ES": "EMPUÑADURA BRUEN OPERATOR .50",
+      "ZH": "BRUEN 特遣员 .50 握把",
+      "DE": "BRUEN-OPERATOR-.50-GRIFF"
+    },
+    "TT IRON GUARD KIT": {
+      "EN": "TT IRON GUARD KIT",
+      "FR": "KIT DE POIGNÉE TT IRON GUARD",
+      "ES": "KIT DE EMPUÑADURA TT IRON GUARD",
+      "ZH": "TT 铁卫握把套件",
+      "DE": "TT-IRON-GUARD-GRIFFKIT"
+    },
+    "TT BULKKOT GRIP": {
+      "EN": "TT BULKKOT GRIP",
+      "FR": "POIGNÉE TT BULKKOT",
+      "ES": "EMPUÑADURA TT BULKKOT",
+      "ZH": "TT BULKKOT 握把",
+      "DE": "TT-BULKKOT-GRIFF"
+    },
+    "ZLR TACT-99 GRIP": {
+      "EN": "ZLR TACT-99 GRIP",
+      "FR": "POIGNÉE ZLR TACT-99",
+      "ES": "EMPUÑADURA ZLR TACT-99",
+      "ZH": "ZLR TACT-99 握把",
+      "DE": "ZLR-TACT-99-GRIFF"
+    },
+    "CP37 GRIP": {
+      "EN": "CP37 GRIP",
+      "FR": "POIGNÉE CP37",
+      "ES": "EMPUÑADURA CP37",
+      "ZH": "CP37 握把",
+      "DE": "CP37-GRIFF"
+    },
+    "SA TYRANT GRIP": {
+      "EN": "SA TYRANT GRIP",
+      "FR": "POIGNÉE SA TYRANT",
+      "ES": "EMPUÑADURA SA TYRANT",
+      "ZH": "SA 暴君握把",
+      "DE": "SA-TYRANT-GRIFF"
+    },
+    "CRONEN SHEAR-56": {
+      "EN": "CRONEN SHEAR-56",
+      "FR": "POIGNÉE CRONEN SHEAR-56",
+      "ES": "EMPUÑADURA CRONEN SHEAR-56",
+      "ZH": "CRONEN 剪切-56 握把",
+      "DE": "CRONEN-SHEAR-56-GRIFF"
+    },
+    "CRONEN 56": {
+      "EN": "CRONEN 56",
+      "FR": "POIGNÉE CRONEN 56",
+      "ES": "EMPUÑADURA CRONEN 56",
+      "ZH": "CRONEN 56 握把",
+      "DE": "CRONEN-56-GRIFF"
+    },
+    "A56 STOUT": {
+      "EN": "A56 STOUT",
+      "FR": "POIGNÉE A56 STOUT",
+      "ES": "EMPUÑADURA A56 STOUT",
+      "ZH": "A56 粗壮握把",
+      "DE": "A56-STOUT-GRIFF"
+    },
+    "XRK TAC GRIP": {
+      "EN": "XRK TAC GRIP",
+      "FR": "POIGNÉE XRK TAC",
+      "ES": "EMPUÑADURA XRK TAC",
+      "ZH": "XRK 战术握把",
+      "DE": "XRK-TAC-GRIFF"
+    },
+    "MATUZEK FIRE-PRO": {
+      "EN": "MATUZEK FIRE-PRO",
+      "FR": "POIGNÉE MATUZEK FIRE-PRO",
+      "ES": "EMPUÑADURA MATUZEK FIRE-PRO",
+      "ZH": "MATUZEK 火专握把",
+      "DE": "MATUZEK-FIRE-PRO-GRIFF"
+    },
+    "SAKIN CONTOUR-7": {
+      "EN": "SAKIN CONTOUR-7",
+      "FR": "POIGNÉE SAKIN CONTOUR-7",
+      "ES": "EMPUÑADURA SAKIN CONTOUR-7",
+      "ZH": "SAKIN 轮廓-7 握把",
+      "DE": "SAKIN-CONTOUR-7-GRIFF"
+    },"XRK JUSTICE II GRIP": {
+      "EN": "XRK JUSTICE II GRIP",
+      "FR": "POIGNÉE XRK JUSTICE II",
+      "ES": "EMPUÑADURA XRK JUSTICE II",
+      "ZH": "XRK 正义 II 握把",
+      "DE": "XRK-JUSTICE-II-GRIFF"
+    },
+    "HANBIT H86 GRIP": {
+      "EN": "HANBIT H86 GRIP",
+      "FR": "POIGNÉE HANBIT H86",
+      "ES": "EMPUÑADURA HANBIT H86",
+      "ZH": "HANBIT H86 握把",
+      "DE": "HANBIT-H86-GRIFF"
+    },
+    "FTAC GRIPLORD 80": {
+      "EN": "FTAC GRIPLORD 80",
+      "FR": "POIGNÉE FTAC GRIPLORD 80",
+      "ES": "EMPUÑADURA FTAC GRIPLORD 80",
+      "ZH": "FTAC 握主 80 握把",
+      "DE": "FTAC-GRIPLORD-80-GRIFF"
+    },
+    "ZLR PHASE GRIP": {
+      "EN": "ZLR PHASE GRIP",
+      "FR": "POIGNÉE ZLR PHASE",
+      "ES": "EMPUÑADURA ZLR PHASE",
+      "ZH": "ZLR 相位握把",
+      "DE": "ZLR-PHASE-GRIFF"
+    },
+    "BRACE DX GRIP": {
+      "EN": "BRACE DX GRIP",
+      "FR": "POIGNÉE BRACE DX",
+      "ES": "EMPUÑADURA BRACE DX",
+      "ZH": "BRACE DX 握把",
+      "DE": "BRACE-DX-GRIFF"
+    },
+    "SCHLAGER STB GRIP": {
+      "EN": "SCHLAGER STB GRIP",
+      "FR": "POIGNÉE SCHLAGER STB",
+      "ES": "EMPUÑADURA SCHLAGER STB",
+      "ZH": "SCHLAGER STB 握把",
+      "DE": "SCHLAGER-STB-GRIFF"
+    },
+    "X-VECTOR 793 GRIP": {
+      "EN": "X-VECTOR 793 GRIP",
+      "FR": "POIGNÉE X-VECTOR 793",
+      "ES": "EMPUÑADURA X-VECTOR 793",
+      "ZH": "X-矢量 793 握把",
+      "DE": "X-VECTOR-793-GRIFF"
+    },
+    "MUGI IN-R5 GRIP": {
+      "EN": "MUGI IN-R5 GRIP",
+      "FR": "POIGNÉE MUGI IN-R5",
+      "ES": "EMPUÑADURA MUGI IN-R5",
+      "ZH": "MUGI IN-R5 握把",
+      "DE": "MUGI-IN-R5-GRIFF"
+    },
+    "HYN-MEIPEUL": {
+      "EN": "HYN-MEIPEUL",
+      "FR": "POIGNÉE HYN-MEIPEUL",
+      "ES": "EMPUÑADURA HYN-MEIPEUL",
+      "ZH": "HYN-MEIPEUL 握把",
+      "DE": "HYN-MEIPEUL-GRIFF"
+    },
+    "MUGI OO-YK1 GRIP": {
+      "EN": "MUGI OO-YK1 GRIP",
+      "FR": "POIGNÉE MUGI OO-YK1",
+      "ES": "EMPUÑADURA MUGI OO-YK1",
+      "ZH": "MUGI OO-YK1 握把",
+      "DE": "MUGI-OO-YK1-GRIFF"
+    },
+    "FJX KASTOV GRIP": {
+      "EN": "FJX KASTOV GRIP",
+      "FR": "POIGNÉE FJX KASTOV",
+      "ES": "EMPUÑADURA FJX KASTOV",
+      "ZH": "FJX 卡斯托夫握把",
+      "DE": "FJX-KASTOV-GRIFF"
+    },
+    "HANBIT TECHGRIP": {
+      "EN": "HANBIT TECHGRIP",
+      "FR": "POIGNÉE HANBIT TECHGRIP",
+      "ES": "EMPUÑADURA HANBIT TECHGRIP",
+      "ZH": "HANBIT 科技握把",
+      "DE": "HANBIT-TECHGRIP-GRIFF"
+    },
+    "FJX FURY IV GRIP": {
+      "EN": "FJX FURY IV GRIP",
+      "FR": "POIGNÉE FJX FURY IV",
+      "ES": "EMPUÑADURA FJX FURY IV",
+      "ZH": "FJX 狂怒 IV 握把",
+      "DE": "FJX-FURY-IV-GRIFF"
+    },
+    "SCHLAGER ATTACK-7 GRIP": {
+      "EN": "SCHLAGER ATTACK-7 GRIP",
+      "FR": "POIGNÉE SCHLAGER ATTACK-7",
+      "ES": "EMPUÑADURA SCHLAGER ATTACK-7",
+      "ZH": "SCHLAGER 突袭-7 握把",
+      "DE": "SCHLAGER-ATTACK-7-GRIFF"
+    },
+    "EXP TR-WRAP": {
+      "EN": "EXP TR-WRAP",
+      "FR": "BANDE EXP TR-WRAP",
+      "ES": "CINTA EXP TR-WRAP",
+      "ZH": "EXP TR-缠带",
+      "DE": "EXP-TR-GRIFFBAND"
+    },
+    "GS50 GRIP": {
+      "EN": "GS50 GRIP",
+      "FR": "POIGNÉE GS50",
+      "ES": "EMPUÑADURA GS50",
+      "ZH": "GS50 握把",
+      "DE": "GS50-GRIFF"
+    },
+    "C838 GRIP": {
+      "EN": "C838 GRIP",
+      "FR": "POIGNÉE C838",
+      "ES": "EMPUÑADURA C838",
+      "ZH": "C838 握把",
+      "DE": "C838-GRIFF"
+    },
+    "MATUZEK LOCKGRIP": {
+      "EN": "MATUZEK LOCKGRIP",
+      "FR": "POIGNÉE MATUZEK LOCKGRIP",
+      "ES": "EMPUÑADURA MATUZEK LOCKGRIP",
+      "ZH": "MATUZEK 锁紧握把",
+      "DE": "MATUZEK-LOCKGRIP-GRIFF"
+    },
+    "CRONEN SQL GRIP": {
+      "EN": "CRONEN SQL GRIP",
+      "FR": "POIGNÉE CRONEN SQL",
+      "ES": "EMPUÑADURA CRONEN SQL",
+      "ZH": "CRONEN SQL 握把",
+      "DE": "CRONEN-SQL-GRIFF"
+    },
+    "FSS GRIP 50": {
+      "EN": "FSS GRIP 50",
+      "FR": "POIGNÉE FSS 50",
+      "ES": "EMPUÑADURA FSS 50",
+      "ZH": "FSS 50 握把",
+      "DE": "FSS-50-GRIFF"
+    },
+    "FSS SQ-XT2": {
+      "EN": "FSS SQ-XT2",
+      "FR": "POIGNÉE FSS SQ-XT2",
+      "ES": "EMPUÑADURA FSS SQ-XT2",
+      "ZH": "FSS SQ-XT2 握把",
+      "DE": "FSS-SQ-XT2-GRIFF"
+    },
+    "DEMO STP-1": {
+      "EN": "DEMO STP-1",
+      "FR": "POIGNÉE DEMO STP-1",
+      "ES": "EMPUÑADURA DEMO STP-1",
+      "ZH": "DEMO STP-1 握把",
+      "DE": "DEMO-STP-1-GRIFF"
+    },
+    "BRUEN MOD3": {
+      "EN": "BRUEN MOD3",
+      "FR": "POIGNÉE BRUEN MOD3",
+      "ES": "EMPUÑADURA BRUEN MOD3",
+      "ZH": "BRUEN MOD3 握把",
+      "DE": "BRUEN-MOD3-GRIFF"
+    },
+    "ZLR VELOCI GEN.2": {
+      "EN": "ZLR VELOCI GEN.2",
+      "FR": "POIGNÉE ZLR VELOCI GEN.2",
+      "ES": "EMPUÑADURA ZLR VELOCI GEN.2",
+      "ZH": "ZLR 疾速 2代握把",
+      "DE": "ZLR-VELOCI-GEN.2-GRIFF"
+    },
+    "LM COMBAT GRIP": {
+      "EN": "LM COMBAT GRIP",
+      "FR": "POIGNÉE DE COMBAT LM",
+      "ES": "EMPUÑADURA DE COMBATE LM",
+      "ZH": "LM 战斗握把",
+      "DE": "LM-KAMPFGRIFF"
+    },
+    "V46 R-SKEL GRIP": {
+      "EN": "V46 R-SKEL GRIP",
+      "FR": "POIGNÉE SQUELETTE V46 R",
+      "ES": "EMPUÑADURA ESQUELÉTICA V46 R",
+      "ZH": "V46 R-镂空握把",
+      "DE": "V46-R-SKELETTGRIFF"
+    },
+    "SAKIN RUBBER GRIP": {
+      "EN": "SAKIN RUBBER GRIP",
+      "FR": "POIGNÉE CAOUTCHOUC SAKIN",
+      "ES": "EMPUÑADURA DE GOMA SAKIN",
+      "ZH": "SAKIN 橡胶握把",
+      "DE": "SAKIN-GUMMIGRIFF"
+    },
+    "MATUZEK 532-L GRIP": {
+      "EN": "MATUZEK 532-L GRIP",
+      "FR": "POIGNÉE MATUZEK 532-L",
+      "ES": "EMPUÑADURA MATUZEK 532-L",
+      "ZH": "MATUZEK 532-L 握把",
+      "DE": "MATUZEK-532-L-GRIFF"
+    },
+    "FTAC GUARD5": {
+      "EN": "FTAC GUARD5",
+      "FR": "POIGNÉE FTAC GUARD5",
+      "ES": "EMPUÑADURA FTAC GUARD5",
+      "ZH": "FTAC 护卫5 握把",
+      "DE": "FTAC-GUARD5-GRIFF"
+    },
+    "STRIGA WOOD GRIP": {
+      "EN": "STRIGA WOOD GRIP",
+      "FR": "POIGNÉE EN BOIS STRIGA",
+      "ES": "EMPUÑADURA DE MADERA STRIGA",
+      "ZH": "STRIGA 木质握把",
+      "DE": "STRIGA-HOLZGRIFF"
+    },
+    "BOK-980": {
+      "EN": "BOK-980",
+      "FR": "POIGNÉE BOK-980",
+      "ES": "EMPUÑADURA BOK-980",
+      "ZH": "BOK-980 握把",
+      "DE": "BOK-980-GRIFF"
+    },
+    "MUGI 050-T GRIP": {
+      "EN": "MUGI 050-T GRIP",
+      "FR": "POIGNÉE MUGI 050-T",
+      "ES": "EMPUÑADURA MUGI 050-T",
+      "ZH": "MUGI 050-T 握把",
+      "DE": "MUGI-050-T-GRIFF"
+    },
+    "MUGI-X WRAP": {
+      "EN": "MUGI-X WRAP",
+      "FR": "BANDE MUGI-X",
+      "ES": "CINTA MUGI-X",
+      "ZH": "MUGI-X 缠带",
+      "DE": "MUGI-X-GRIFFBAND"
+    },
+    "XRK BYGONE-39": {
+      "EN": "XRK BYGONE-39",
+      "FR": "POIGNÉE XRK BYGONE-39",
+      "ES": "EMPUÑADURA XRK BYGONE-39",
+      "ZH": "XRK 往昔-39 握把",
+      "DE": "XRK-BYGONE-39-GRIFF"
+    },
+    "BRUEN R12-SH": {
+      "EN": "BRUEN R12-SH",
+      "FR": "POIGNÉE BRUEN R12-SH",
+      "ES": "EMPUÑADURA BRUEN R12-SH",
+      "ZH": "BRUEN R12-SH 握把",
+      "DE": "BRUEN-R12-SH-GRIFF"
+    },
+    "SA 840 GRIP": {
+      "EN": "SA 840 GRIP",
+      "FR": "POIGNÉE SA 840",
+      "ES": "EMPUÑADURA SA 840",
+      "ZH": "SA 840 握把",
+      "DE": "SA-840-GRIFF"
+    },
+    "POM12-F GRIP": {
+      "EN": "POM12-F GRIP",
+      "FR": "POIGNÉE POM12-F",
+      "ES": "EMPUÑADURA POM12-F",
+      "ZH": "POM12-F 握把",
+      "DE": "POM12-F-GRIFF"
+    },
+    "DV3-SINSOK GRIP": {
+      "EN": "DV3-SINSOK GRIP",
+      "FR": "POIGNÉE DV3-SINSOK",
+      "ES": "EMPUÑADURA DV3-SINSOK",
+      "ZH": "DV3-SINSOK 握把",
+      "DE": "DV3-SINSOK-GRIFF"
+    },
+    "SIMPAN-7 GRIP": {
+      "EN": "SIMPAN-7 GRIP",
+      "FR": "POIGNÉE SIMPAN-7",
+      "ES": "EMPUÑADURA SIMPAN-7",
+      "ZH": "SIMPAN-7 握把",
+      "DE": "SIMPAN-7-GRIFF"
+    },
+    "XRK SINGULARITY-13": {
+      "EN": "XRK SINGULARITY-13",
+      "FR": "POIGNÉE XRK SINGULARITY-13",
+      "ES": "EMPUÑADURA XRK SINGULARITY-13",
+      "ZH": "XRK 奇点-13 握把",
+      "DE": "XRK-SINGULARITY-13-GRIFF"
+    },
+    "SCHLAGER KM60-G": {
+      "EN": "SCHLAGER KM60-G",
+      "FR": "POIGNÉE SCHLAGER KM60-G",
+      "ES": "EMPUÑADURA SCHLAGER KM60-G",
+      "ZH": "SCHLAGER KM60-G 握把",
+      "DE": "SCHLAGER-KM60-G-GRIFF"
+    },
+    "FTAC R7 WRAP": {
+      "EN": "FTAC R7 WRAP",
+      "FR": "BANDE FTAC R7",
+      "ES": "CINTA FTAC R7",
+      "ZH": "FTAC R7 缠带",
+      "DE": "FTAC-R7-GRIFFBAND"
+    },
+    "EXP ZBR-904": {
+      "EN": "EXP ZBR-904",
+      "FR": "POIGNÉE EXP ZBR-904",
+      "ES": "EMPUÑADURA EXP ZBR-904",
+      "ZH": "EXP ZBR-904 握把",
+      "DE": "EXP-ZBR-904-GRIFF"
+    },
+    "ASSAULT-L5 GRIP": {
+      "EN": "ASSAULT-L5 GRIP",
+      "FR": "POIGNÉE ASSAULT-L5",
+      "ES": "EMPUÑADURA ASSAULT-L5",
+      "ZH": "突击-L5 握把",
+      "DE": "ASSAULT-L5-GRIFF"
+    },
+    "ASSAULT-L9 WOOD GRIP": {
+      "EN": "ASSAULT-L9 WOOD GRIP",
+      "FR": "POIGNÉE EN BOIS ASSAULT-L9",
+      "ES": "EMPUÑADURA DE MADERA ASSAULT-L9",
+      "ZH": "突击-L9 木质握把",
+      "DE": "ASSAULT-L9-HOLZGRIFF"
+    },
+    "SA WINDER-5 GRIP": {
+      "EN": "SA WINDER-5 GRIP",
+      "FR": "POIGNÉE SA WINDER-5",
+      "ES": "EMPUÑADURA SA WINDER-5",
+      "ZH": "SA 卷绕者-5 握把",
+      "DE": "SA-WINDER-5-GRIFF"
+    },
+    "FSS TCB-1 GRIP": {
+      "EN": "FSS TCB-1 GRIP",
+      "FR": "POIGNÉE FSS TCB-1",
+      "ES": "EMPUÑADURA FSS TCB-1",
+      "ZH": "FSS TCB-1 握把",
+      "DE": "FSS-TCB-1-GRIFF"
+    },
+    "EXP DYNA-3 GRIP": {
+      "EN": "EXP DYNA-3 GRIP",
+      "FR": "POIGNÉE EXP DYNA-3",
+      "ES": "EMPUÑADURA EXP DYNA-3",
+      "ZH": "EXP 动力-3 握把",
+      "DE": "EXP-DYNA-3-GRIFF"
+    },
+    "HANBIT AGRS-1 PRO": {
+      "EN": "HANBIT AGRS-1 PRO",
+      "FR": "POIGNÉE HANBIT AGRS-1 PRO",
+      "ES": "EMPUÑADURA HANBIT AGRS-1 PRO",
+      "ZH": "HANBIT AGRS-1 专业版握把",
+      "DE": "HANBIT-AGRS-1-PRO-GRIFF"
+    },
+    "HANBIT WRAP 76": {
+      "EN": "HANBIT WRAP 76",
+      "FR": "BANDE HANBIT 76",
+      "ES": "CINTA HANBIT 76",
+      "ZH": "HANBIT 76 缠带",
+      "DE": "HANBIT-76-GRIFFBAND"
+    },
+    "SCHLAGER PLM-S9": {
+      "EN": "SCHLAGER PLM-S9",
+      "FR": "POIGNÉE SCHLAGER PLM-S9",
+      "ES": "EMPUÑADURA SCHLAGER PLM-S9",
+      "ZH": "SCHLAGER PLM-S9 握把",
+      "DE": "SCHLAGER-PLM-S9-GRIFF"
+    },
+    "OPS-45 XP GRIP": {
+      "EN": "OPS-45 XP GRIP",
+      "FR": "POIGNÉE OPS-45 XP",
+      "ES": "EMPUÑADURA OPS-45 XP",
+      "ZH": "OPS-45 XP 握把",
+      "DE": "OPS-45-XP-GRIFF"
+    },
+    "BRUEN C-WRAP 60": {
+      "EN": "BRUEN C-WRAP 60",
+      "FR": "BANDE BRUEN C-WRAP 60",
+      "ES": "CINTA BRUEN C-WRAP 60",
+      "ZH": "BRUEN C-缠带 60",
+      "DE": "BRUEN-C-WRAP-60-GRIFFBAND"
+    },
+    "BRUEN R7-TC GRIP": {
+      "EN": "BRUEN R7-TC GRIP",
+      "FR": "POIGNÉE BRUEN R7-TC",
+      "ES": "EMPUÑADURA BRUEN R7-TC",
+      "ZH": "BRUEN R7-TC 握把",
+      "DE": "BRUEN-R7-TC-GRIFF"
+    },
+    "FSS CENTRE GRIP": {
+      "EN": "FSS CENTRE GRIP",
+      "FR": "POIGNÉE FSS CENTRE",
+      "ES": "EMPUÑADURA FSS CENTRE",
+      "ZH": "FSS 中心握把",
+      "DE": "FSS-CENTRE-GRIFF"
+    },
+    "FJX S-TAC GRIP": {
+      "EN": "FJX S-TAC GRIP",
+      "FR": "POIGNÉE FJX S-TAC",
+      "ES": "EMPUÑADURA FJX S-TAC",
+      "ZH": "FJX S-战术握把",
+      "DE": "FJX-S-TAC-GRIFF"
+    },
+    "EXP TRIM-54F": {
+      "EN": "EXP TRIM-54F",
+      "FR": "POIGNÉE EXP TRIM-54F",
+      "ES": "EMPUÑADURA EXP TRIM-54F",
+      "ZH": "EXP TRIM-54F 握把",
+      "DE": "EXP-TRIM-54F-GRIFF"
+    },
+    "CORVUS OP-ONE V.4": {
+      "EN": "CORVUS OP-ONE V.4",
+      "FR": "POIGNÉE CORVUS OP-ONE V.4",
+      "ES": "EMPUÑADURA CORVUS OP-ONE V.4",
+      "ZH": "CORVUS OP-ONE V.4 握把",
+      "DE": "CORVUS-OP-ONE-V.4-GRIFF"
+    },
+    "GL ZERO DROP 6": {
+      "EN": "GL ZERO DROP 6",
+      "FR": "POIGNÉE GL ZERO DROP 6",
+      "ES": "EMPUÑADURA GL ZERO DROP 6",
+      "ZH": "GL 零落差 6 握把",
+      "DE": "GL-ZERO-DROP-6-GRIFF"
+    },
+    "AKIMBO": {
+      "EN": "AKIMBO",
+      "FR": "AKIMBO",
+      "ES": "DUALES",
+      "ZH": "双持",
+      "DE": "AKIMBO"
+    },
+    "XRK M-LINE GRIP": {
+      "EN": "XRK M-LINE GRIP",
+      "FR": "POIGNÉE XRK M-LINE",
+      "ES": "EMPUÑADURA XRK M-LINE",
+      "ZH": "XRK M-线握把",
+      "DE": "XRK-M-LINE-GRIFF"
+    },
+    "SAKIN 87 ASSAULT": {
+      "EN": "SAKIN 87 ASSAULT",
+      "FR": "POIGNÉE D'ASSAUT SAKIN 87",
+      "ES": "EMPUÑADURA DE ASALTO SAKIN 87",
+      "ZH": "SAKIN 87 突击握把",
+      "DE": "SAKIN-87-STURMGRIFF"
+    },
+    "SANG WOOD GRIP": {
+      "EN": "SANG WOOD GRIP",
+      "FR": "POIGNÉE EN BOIS SANG",
+      "ES": "EMPUÑADURA DE MADERA SANG",
+      "ZH": "SANG 木质握把",
+      "DE": "SANG-HOLZGRIFF"
+    },
+    "SHONAY R-WRAP": {
+      "EN": "SHONAY R-WRAP",
+      "FR": "BANDE SHONAY R-WRAP",
+      "ES": "CINTA SHONAY R-WRAP",
+      "ZH": "SHONAY R-缠带",
+      "DE": "SHONAY-R-WRAP-GRIFFBAND"
+    },
+    "XRK RESPONSE GRIP": {
+      "EN": "XRK RESPONSE GRIP",
+      "FR": "POIGNÉE XRK RESPONSE",
+      "ES": "EMPUÑADURA XRK RESPONSE",
+      "ZH": "XRK 响应握把",
+      "DE": "XRK-RESPONSE-GRIFF"
+    },
+    "FTAC GRIDLOCK 45": {
+      "EN": "FTAC GRIDLOCK 45",
+      "FR": "POIGNÉE FTAC GRIDLOCK 45",
+      "ES": "EMPUÑADURA FTAC GRIDLOCK 45",
+      "ZH": "FTAC 僵局 45 握把",
+      "DE": "FTAC-GRIDLOCK-45-GRIFF"
+    },
+    "MAGTAC .45": {
+      "EN": "MAGTAC .45",
+      "FR": "POIGNÉE MAGTAC .45",
+      "ES": "EMPUÑADURA MAGTAC .45",
+      "ZH": "MAGTAC .45 握把",
+      "DE": "MAGTAC-.45-GRIFF"
+    },
+    "BRUEN OPERATOR .50 GRIP": {
+      "EN": "BRUEN OPERATOR .50 GRIP",
+      "FR": "POIGNÉE BRUEN OPERATOR .50",
+      "ES": "EMPUÑADURA BRUEN OPERATOR .50",
+      "ZH": "BRUEN 特遣员 .50 握把",
+      "DE": "BRUEN-OPERATOR-.50-GRIFF"
+    },
+    "TT IRON GUARD KIT": {
+      "EN": "TT IRON GUARD KIT",
+      "FR": "KIT DE POIGNÉE TT IRON GUARD",
+      "ES": "KIT DE EMPUÑADURA TT IRON GUARD",
+      "ZH": "TT 铁卫握把套件",
+      "DE": "TT-IRON-GUARD-GRIFFKIT"
+    },
+    "TT BULKKOT GRIP": {
+      "EN": "TT BULKKOT GRIP",
+      "FR": "POIGNÉE TT BULKKOT",
+      "ES": "EMPUÑADURA TT BULKKOT",
+      "ZH": "TT BULKKOT 握把",
+      "DE": "TT-BULKKOT-GRIFF"
+    },
+    "ZLR TACT-99 GRIP": {
+      "EN": "ZLR TACT-99 GRIP",
+      "FR": "POIGNÉE ZLR TACT-99",
+      "ES": "EMPUÑADURA ZLR TACT-99",
+      "ZH": "ZLR TACT-99 握把",
+      "DE": "ZLR-TACT-99-GRIFF"
+    },
+    "CP37 GRIP": {
+      "EN": "CP37 GRIP",
+      "FR": "POIGNÉE CP37",
+      "ES": "EMPUÑADURA CP37",
+      "ZH": "CP37 握把",
+      "DE": "CP37-GRIFF"
+    },
+    "SA TYRANT GRIP": {
+      "EN": "SA TYRANT GRIP",
+      "FR": "POIGNÉE SA TYRANT",
+      "ES": "EMPUÑADURA SA TYRANT",
+      "ZH": "SA 暴君握把",
+      "DE": "SA-TYRANT-GRIFF"
+    },
+    "CRONEN SHEAR-56": {
+      "EN": "CRONEN SHEAR-56",
+      "FR": "POIGNÉE CRONEN SHEAR-56",
+      "ES": "EMPUÑADURA CRONEN SHEAR-56",
+      "ZH": "CRONEN 剪切-56 握把",
+      "DE": "CRONEN-SHEAR-56-GRIFF"
+    },
+    "CRONEN 56": {
+      "EN": "CRONEN 56",
+      "FR": "POIGNÉE CRONEN 56",
+      "ES": "EMPUÑADURA CRONEN 56",
+      "ZH": "CRONEN 56 握把",
+      "DE": "CRONEN-56-GRIFF"
+    },
+    "A56 STOUT": {
+      "EN": "A56 STOUT",
+      "FR": "POIGNÉE A56 STOUT",
+      "ES": "EMPUÑADURA A56 STOUT",
+      "ZH": "A56 粗壮握把",
+      "DE": "A56-STOUT-GRIFF"
+    },
+    "XRK TAC GRIP": {
+      "EN": "XRK TAC GRIP",
+      "FR": "POIGNÉE XRK TAC",
+      "ES": "EMPUÑADURA XRK TAC",
+      "ZH": "XRK 战术握把",
+      "DE": "XRK-TAC-GRIFF"
+    },
+    "MATUZEK FIRE-PRO": {
+      "EN": "MATUZEK FIRE-PRO",
+      "FR": "POIGNÉE MATUZEK FIRE-PRO",
+      "ES": "EMPUÑADURA MATUZEK FIRE-PRO",
+      "ZH": "MATUZEK 火专握把",
+      "DE": "MATUZEK-FIRE-PRO-GRIFF"
+    },
+    "SAKIN CONTOUR-7": {
+      "EN": "SAKIN CONTOUR-7",
+      "FR": "POIGNÉE SAKIN CONTOUR-7",
+      "ES": "EMPUÑADURA SAKIN CONTOUR-7",
+      "ZH": "SAKIN 轮廓-7 握把",
+      "DE": "SAKIN-CONTOUR-7-GRIFF"
+    },
     "EAM ALACRITY GRIP": {
       "EN": "EAM ALACRITY GRIP",
       "FR": "POIGNÉE ALACRITY EAM",
@@ -3749,6 +4854,76 @@
       "ZH": "阿里的悔恨",
       "DE": "ALIS REUE"
     },
+    "MG-TAC TRIGGER": {
+      "EN": "MG-TAC TRIGGER",
+      "FR": "DÉTENTE MG-TAC",
+      "ES": "GATILLO MG-TAC",
+      "ZH": "MG-战术扳机",
+      "DE": "MG-TAC-ABZUG"
+    },
+    "MIL-56.9 HEAVY TRIGGER": {
+      "EN": "MIL-56.9 HEAVY TRIGGER",
+      "FR": "DÉTENTE LOURDE MIL-56.9",
+      "ES": "GATILLO PESADO MIL-56.9",
+      "ZH": "MIL-56.9 重型扳机",
+      "DE": "SCHWERER MIL-56.9-ABZUG"
+    },
+    "SANG INSTA-F TRIGGER": {
+      "EN": "SANG INSTA-F TRIGGER",
+      "FR": "DÉTENTE SANG INSTA-F",
+      "ES": "GATILLO SANG INSTA-F",
+      "ZH": "SANG 瞬发-F 扳机",
+      "DE": "SANG-INSTA-F-ABZUG"
+    },
+    "XRK SIDESWIPE": {
+      "EN": "XRK SIDESWIPE",
+      "FR": "DÉTENTE XRK SIDESWIPE",
+      "ES": "GATILLO XRK SIDESWIPE",
+      "ZH": "XRK 侧击扳机",
+      "DE": "XRK-SIDESWIPE-ABZUG"
+    },
+    "SANG HIGHMATCH": {
+      "EN": "SANG HIGHMATCH",
+      "FR": "DÉTENTE SANG HIGHMATCH",
+      "ES": "GATILLO SANG HIGHMATCH",
+      "ZH": "SANG 高精比赛扳机",
+      "DE": "SANG-HIGHMATCH-ABZUG"
+    },
+    "P68 TAPPER 9": {
+      "EN": "P68 TAPPER 9",
+      "FR": "DÉTENTE P68 TAPPER 9",
+      "ES": "GATILLO P68 TAPPER 9",
+      "ZH": "P68 点射 9 扳机",
+      "DE": "P68-TAPPER-9-ABZUG"
+    },
+    "KP68 CURVE-H": {
+      "EN": "KP68 CURVE-H",
+      "FR": "DÉTENTE COURBÉE KP68-H",
+      "ES": "GATILLO CURVO KP68-H",
+      "ZH": "KP68 弧形-H 扳机",
+      "DE": "KP68-CURVE-H-ABZUG"
+    },
+    "M357 SHOOTER": {
+      "EN": "M357 SHOOTER",
+      "FR": "DÉTENTE M357 SHOOTER",
+      "ES": "GATILLO M357 SHOOTER",
+      "ZH": "M357 射手扳机",
+      "DE": "M357-SHOOTER-ABZUG"
+    },
+    "M357 LIGHT": {
+      "EN": "M357 LIGHT",
+      "FR": "DÉTENTE LÉGÈRE M357",
+      "ES": "GATILLO LIGERO M357",
+      "ZH": "M357 轻型扳机",
+      "DE": "LEICHTER M357-ABZUG"
+    },
+    "M357 HEAVY": {
+      "EN": "M357 HEAVY",
+      "FR": "DÉTENTE LOURDE M357",
+      "ES": "GATILLO PESADO M357",
+      "ZH": "M357 重型扳机",
+      "DE": "SCHWERER M357-ABZUG"
+    },
     "BASILISK HT-7": {
       "EN": "BASILISK HT-7",
       "FR": "BASILISK HT-7",
@@ -4018,6 +5193,83 @@
       "ES": "COMBAT TAC 5GN",
       "ZH": "5GN战术作战组件",
       "DE": "5GN TAKTISCHE KOMBAT"
+    },
+    "KV-R98 COMB": {
+      "EN": "KV-R98 COMB",
+      "FR": "BUSC KV-R98",
+      "ES": "CARRILLERA KV-R98",
+      "ZH": "KV-R98 贴腮板",
+      "DE": "KV-R98-SCHAFTBACKENAUFLAGE"
+    },
+    "NXK-9F COMB": {
+      "EN": "NXK-9F COMB",
+      "FR": "BUSC NXK-9F",
+      "ES": "CARRILLERA NXK-9F",
+      "ZH": "NXK-9F 贴腮板",
+      "DE": "NXK-9F-SCHAFTBACKENAUFLAGE"
+    },
+    "EXP FCO-44": {
+      "EN": "EXP FCO-44",
+      "FR": "BUSC EXP FCO-44",
+      "ES": "CARRILLERA EXP FCO-44",
+      "ZH": "EXP FCO-44 贴腮板",
+      "DE": "EXP-FCO-44-SCHAFTBACKENAUFLAGE"
+    },
+    "FJX C-BAND": {
+      "EN": "FJX C-BAND",
+      "FR": "BUSC FJX C-BAND",
+      "ES": "CARRILLERA FJX C-BAND",
+      "ZH": "FJX C-绑带贴腮板",
+      "DE": "FJX-C-BAND-SCHAFTBACKENAUFLAGE"
+    },
+    "BRYSON N40 COMB": {
+      "EN": "BRYSON N40 COMB",
+      "FR": "BUSC BRYSON N40",
+      "ES": "CARRILLERA BRYSON N40",
+      "ZH": "BRYSON N40 贴腮板",
+      "DE": "BRYSON-N40-SCHAFTBACKENAUFLAGE"
+    },
+    "BRYSON SIDEWINDER": {
+      "EN": "BRYSON SIDEWINDER",
+      "FR": "BUSC BRYSON SIDEWINDER",
+      "ES": "CARRILLERA BRYSON SIDEWINDER",
+      "ZH": "BRYSON 响尾蛇贴腮板",
+      "DE": "BRYSON-SIDEWINDER-SCHAFTBACKENAUFLAGE"
+    },
+    "LM STOCK SLEEVE": {
+      "EN": "LM STOCK SLEEVE",
+      "FR": "MANCHON DE CROSSE LM",
+      "ES": "FUNDA DE CULATA LM",
+      "ZH": "LM 枪托套",
+      "DE": "LM-SCHAFTÜBERZUG"
+    },
+    "SAKIN V14 TACTICAL": {
+      "EN": "SAKIN V14 TACTICAL",
+      "FR": "BUSC TACTIQUE SAKIN V14",
+      "ES": "CARRILLERA TÁCTICA SAKIN V14",
+      "ZH": "SAKIN V14 战术贴腮板",
+      "DE": "TAKTISCHE SAKIN-V14-SCHAFTBACKENAUFLAGE"
+    },
+    "HAEBANG YNC-45": {
+      "EN": "HAEBANG YNC-45",
+      "FR": "BUSC HAEBANG YNC-45",
+      "ES": "CARRILLERA HAEBANG YNC-45",
+      "ZH": "HAEBANG YNC-45 贴腮板",
+      "DE": "HAEBANG-YNC-45-SCHAFTBACKENAUFLAGE"
+    },
+    "TT TYPE 40 COMB": {
+      "EN": "TT TYPE 40 COMB",
+      "FR": "BUSC TT TYPE 40",
+      "ES": "CARRILLERA TT TIPO 40",
+      "ZH": "TT 40型贴腮板",
+      "DE": "TT-TYP-40-SCHAFTBACKENAUFLAGE"
+    },
+    "HANBIT CHK-1": {
+      "EN": "HANBIT CHK-1",
+      "FR": "BUSC HANBIT CHK-1",
+      "ES": "CARRILLERA HANBIT CHK-1",
+      "ZH": "HANBIT CHK-1 贴腮板",
+      "DE": "HANBIT-CHK-1-SCHAFTBACKENAUFLAGE"
     },
     "BALANCED RISER": {
       "EN": "BALANCED RISER",
@@ -4484,6 +5736,727 @@
       "ES": "ESTRANGULADOR AGENCY",
       "ZH": "AGENCY 收束器",
       "DE": "AGENCY-CHOKE"
+    },
+    "ZLR REVERB90": {
+      "EN": "ZLR REVERB90",
+      "FR": "ZLR REVERB90",
+      "ES": "ZLR REVERB90",
+      "ZH": "ZLR 回响90",
+      "DE": "ZLR REVERB90"
+    },
+    "CORVUS LVL-40": {
+      "EN": "CORVUS LVL-40",
+      "FR": "CORVUS LVL-40",
+      "ES": "CORVUS LVL-40",
+      "ZH": "CORVUS LVL-40",
+      "DE": "CORVUS LVL-40"
+    },
+    "FTAC DOMINION": {
+      "EN": "FTAC DOMINION",
+      "FR": "FTAC DOMINION",
+      "ES": "FTAC DOMINION",
+      "ZH": "FTAC 统治",
+      "DE": "FTAC DOMINION"
+    },
+    "FSS IS40": {
+      "EN": "FSS IS40",
+      "FR": "FSS IS40",
+      "ES": "FSS IS40",
+      "ZH": "FSS IS40",
+      "DE": "FSS IS40"
+    },
+    "XRK MIL-TAC SUPPRESSOR": {
+      "EN": "XRK MIL-TAC SUPPRESSOR",
+      "FR": "SILENCIEUX XRK MIL-TAC",
+      "ES": "SILENCIADOR XRK MIL-TAC",
+      "ZH": "XRK 军用战术消音器",
+      "DE": "XRK-MIL-TAC-SCHALLDÄMPFER"
+    },
+    "FSS IS300": {
+      "EN": "FSS IS300",
+      "FR": "FSS IS300",
+      "ES": "FSS IS300",
+      "ZH": "FSS IS300",
+      "DE": "FSS IS300"
+    },
+    "816 HELICAL": {
+      "EN": "816 HELICAL",
+      "FR": "816 HELICAL",
+      "ES": "816 HELICAL",
+      "ZH": "816 螺旋",
+      "DE": "816 HELICAL"
+    },
+    "TZL-110 V1": {
+      "EN": "TZL-110 V1",
+      "FR": "TZL-110 V1",
+      "ES": "TZL-110 V1",
+      "ZH": "TZL-110 V1",
+      "DE": "TZL-110 V1"
+    },
+    "EXP R3000-V": {
+      "EN": "EXP R3000-V",
+      "FR": "EXP R3000-V",
+      "ES": "EXP R3000-V",
+      "ZH": "EXP R3000-V",
+      "DE": "EXP R3000-V"
+    },
+    "FT HYPERPORT 408": {
+      "EN": "FT HYPERPORT 408",
+      "FR": "FT HYPERPORT 408",
+      "ES": "FT HYPERPORT 408",
+      "ZH": "FT 超级气孔 408",
+      "DE": "FT HYPERPORT 408"
+    },
+    "FIELD TAC 1.4 COMP": {
+      "EN": "FIELD TAC 1.4 COMP",
+      "FR": "COMPENSATEUR FIELD TAC 1.4",
+      "ES": "COMPENSADOR FIELD TAC 1.4",
+      "ZH": "战地战术 1.4 补偿器",
+      "DE": "FIELD-TAC-1.4-KOMPENSATOR"
+    },
+    "IVANOV QR600": {
+      "EN": "IVANOV QR600",
+      "FR": "IVANOV QR600",
+      "ES": "IVANOV QR600",
+      "ZH": "伊万诺夫 QR600",
+      "DE": "IVANOV QR600"
+    },
+    "DS RKT-90": {
+      "EN": "DS RKT-90",
+      "FR": "DS RKT-90",
+      "ES": "DS RKT-90",
+      "ZH": "DS RKT-90",
+      "DE": "DS RKT-90"
+    },
+    "GAUGE-12 MONO": {
+      "EN": "GAUGE-12 MONO",
+      "FR": "SILENCIEUX MONOBLOC CALIBRE 12",
+      "ES": "SILENCIADOR MONOBLOQUE CALIBRE 12",
+      "ZH": "12号口径一体式消音器",
+      "DE": "12-GAUGE-MONO-SCHALLDÄMPFER"
+    },
+    "770 UNDERBITE": {
+      "EN": "770 UNDERBITE",
+      "FR": "770 UNDERBITE",
+      "ES": "770 UNDERBITE",
+      "ZH": "770 地包天",
+      "DE": "770 UNDERBITE"
+    },
+    "USENKO 308-1L": {
+      "EN": "USENKO 308-1L",
+      "FR": "USENKO 308-1L",
+      "ES": "USENKO 308-1L",
+      "ZH": "USENKO 308-1L",
+      "DE": "USENKO 308-1L"
+    },
+    "OCTA-83 COMP": {
+      "EN": "OCTA-83 COMP",
+      "FR": "COMPENSATEUR OCTA-83",
+      "ES": "COMPENSADOR OCTA-83",
+      "ZH": "八角-83 补偿器",
+      "DE": "OCTA-83-KOMPENSATOR"
+    },
+    "BRUEN R12 GEN. 4": {
+      "EN": "BRUEN R12 GEN. 4",
+      "FR": "BRUEN R12 GEN. 4",
+      "ES": "BRUEN R12 GEN. 4",
+      "ZH": "BRUEN R12 4代",
+      "DE": "BRUEN R12 GEN. 4"
+    },
+    "HET-S6 COMP": {
+      "EN": "HET-S6 COMP",
+      "FR": "COMPENSATEUR HET-S6",
+      "ES": "COMPENSADOR HET-S6",
+      "ZH": "HET-S6 补偿器",
+      "DE": "HET-S6-KOMPENSATOR"
+    },
+    "MEIKO 30CAL-SP": {
+      "EN": "MEIKO 30CAL-SP",
+      "FR": "MEIKO 30CAL-SP",
+      "ES": "MEIKO 30CAL-SP",
+      "ZH": "MEIKO .30口径-SP",
+      "DE": "MEIKO 30CAL-SP"
+    },
+    "ZLR COLD ECHO": {
+      "EN": "ZLR COLD ECHO",
+      "FR": "ZLR COLD ECHO",
+      "ES": "ZLR COLD ECHO",
+      "ZH": "ZLR 冷回响",
+      "DE": "ZLR COLD ECHO"
+    },
+    "EXP UNDERTOW GEN. 2": {
+      "EN": "EXP UNDERTOW GEN. 2",
+      "FR": "EXP UNDERTOW GEN. 2",
+      "ES": "EXP UNDERTOW GEN. 2",
+      "ZH": "EXP 暗流 2代",
+      "DE": "EXP UNDERTOW GEN. 2"
+    },
+    "TV BITELOCK": {
+      "EN": "TV BITELOCK",
+      "FR": "TV BITELOCK",
+      "ES": "TV BITELOCK",
+      "ZH": "TV 咬锁",
+      "DE": "TV BITELOCK"
+    },
+    "MATUZEK BLACKVEIL": {
+      "EN": "MATUZEK BLACKVEIL",
+      "FR": "MATUZEK BLACKVEIL",
+      "ES": "MATUZEK BLACKVEIL",
+      "ZH": "MATUZEK 黑纱",
+      "DE": "MATUZEK BLACKVEIL"
+    },
+    "BRYSON BULLHIDE 90": {
+      "EN": "BRYSON BULLHIDE 90",
+      "FR": "BRYSON BULLHIDE 90",
+      "ES": "BRYSON BULLHIDE 90",
+      "ZH": "BRYSON 牛皮 90",
+      "DE": "BRYSON BULLHIDE 90"
+    },
+    "ODEN THUNDER-S": {
+      "EN": "ODEN THUNDER-S",
+      "FR": "ODEN THUNDER-S",
+      "ES": "ODEN THUNDER-S",
+      "ZH": "奥丁 雷霆-S",
+      "DE": "ODEN THUNDER-S"
+    },
+    "K41A2 COMP": {
+      "EN": "K41A2 COMP",
+      "FR": "COMPENSATEUR K41A2",
+      "ES": "COMPENSADOR K41A2",
+      "ZH": "K41A2 补偿器",
+      "DE": "K41A2-KOMPENSATOR"
+    },
+    "VLK SH-S12": {
+      "EN": "VLK SH-S12",
+      "FR": "VLK SH-S12",
+      "ES": "VLK SH-S12",
+      "ZH": "VLK SH-S12",
+      "DE": "VLK SH-S12"
+    },
+    "SCHLAGER OPERATOR-S70": {
+      "EN": "SCHLAGER OPERATOR-S70",
+      "FR": "SCHLAGER OPERATOR-S70",
+      "ES": "SCHLAGER OPERATOR-S70",
+      "ZH": "SCHLAGER 特遣员-S70",
+      "DE": "SCHLAGER OPERATOR-S70"
+    },
+    "TV MULTICAL-77": {
+      "EN": "TV MULTICAL-77",
+      "FR": "TV MULTICAL-77",
+      "ES": "TV MULTICAL-77",
+      "ZH": "TV 多口径-77",
+      "DE": "TV MULTICAL-77"
+    },
+    "BRCH-9 V.2": {
+      "EN": "BRCH-9 V.2",
+      "FR": "BRCH-9 V.2",
+      "ES": "BRCH-9 V.2",
+      "ZH": "BRCH-9 V.2",
+      "DE": "BRCH-9 V.2"
+    },
+    "VGO-11 FLASH": {
+      "EN": "VGO-11 FLASH",
+      "FR": "CACHE-FLAMME VGO-11",
+      "ES": "APAGALLAMAS VGO-11",
+      "ZH": "VGO-11 消焰器",
+      "DE": "VGO-11-MÜNDUNGSFEUERDÄMPFER"
+    },
+    "HAEBANG ORC70": {
+      "EN": "HAEBANG ORC70",
+      "FR": "HAEBANG ORC70",
+      "ES": "HAEBANG ORC70",
+      "ZH": "HAEBANG ORC70",
+      "DE": "HAEBANG ORC70"
+    },
+    "212 LC40 COMP": {
+      "EN": "212 LC40 COMP",
+      "FR": "COMPENSATEUR 212 LC40",
+      "ES": "COMPENSADOR 212 LC40",
+      "ZH": "212 LC40 补偿器",
+      "DE": "212-LC40-KOMPENSATOR"
+    },
+    "TA TACPRO-56": {
+      "EN": "TA TACPRO-56",
+      "FR": "TA TACPRO-56",
+      "ES": "TA TACPRO-56",
+      "ZH": "TA 战术专家-56",
+      "DE": "TA TACPRO-56"
+    },
+    "DEMO IRONSHADE": {
+      "EN": "DEMO IRONSHADE",
+      "FR": "DEMO IRONSHADE",
+      "ES": "DEMO IRONSHADE",
+      "ZH": "DEMO 铁影",
+      "DE": "DEMO IRONSHADE"
+    },
+    "XRK HERDER 40": {
+      "EN": "XRK HERDER 40",
+      "FR": "XRK HERDER 40",
+      "ES": "XRK HERDER 40",
+      "ZH": "XRK 牧人 40",
+      "DE": "XRK HERDER 40"
+    },
+    "FSS CRACKDOWN": {
+      "EN": "FSS CRACKDOWN",
+      "FR": "FSS CRACKDOWN",
+      "ES": "FSS CRACKDOWN",
+      "ZH": "FSS 镇压",
+      "DE": "FSS CRACKDOWN"
+    },
+    "HANBIT CHEVRON": {
+      "EN": "HANBIT CHEVRON",
+      "FR": "HANBIT CHEVRON",
+      "ES": "HANBIT CHEVRON",
+      "ZH": "HANBIT 臂章",
+      "DE": "HANBIT CHEVRON"
+    },
+    "TA LIGHTNING R3M": {
+      "EN": "TA LIGHTNING R3M",
+      "FR": "TA LIGHTNING R3M",
+      "ES": "TA LIGHTNING R3M",
+      "ZH": "TA 闪电 R3M",
+      "DE": "TA LIGHTNING R3M"
+    },
+    "L980-S COMP": {
+      "EN": "L980-S COMP",
+      "FR": "COMPENSATEUR L980-S",
+      "ES": "COMPENSADOR L980-S",
+      "ZH": "L980-S 补偿器",
+      "DE": "L980-S-KOMPENSATOR"
+    },
+    "1/2X28 DUAL PORT": {
+      "EN": "1/2X28 DUAL PORT",
+      "FR": "DOUBLE ÉVENT 1/2X28",
+      "ES": "DOBLE PUERTO 1/2X28",
+      "ZH": "1/2X28 双气孔",
+      "DE": "1/2X28-DOPPELPORT"
+    },
+    "FULL PORT COMP": {
+      "EN": "FULL PORT COMP",
+      "FR": "COMPENSATEUR À PLEIN ÉVENT",
+      "ES": "COMPENSADOR DE PUERTO COMPLETO",
+      "ZH": "全气孔补偿器",
+      "DE": "VOLLPORT-KOMPENSATOR"
+    },
+    "HAEBANG BAM70": {
+      "EN": "HAEBANG BAM70",
+      "FR": "HAEBANG BAM70",
+      "ES": "HAEBANG BAM70",
+      "ZH": "HAEBANG BAM70",
+      "DE": "HAEBANG BAM70"
+    },
+    "330TC2 GRIDLOCK": {
+      "EN": "330TC2 GRIDLOCK",
+      "FR": "330TC2 GRIDLOCK",
+      "ES": "330TC2 GRIDLOCK",
+      "ZH": "330TC2 僵局",
+      "DE": "330TC2 GRIDLOCK"
+    },
+    "FTAC SILENT RECON": {
+      "EN": "FTAC SILENT RECON",
+      "FR": "FTAC SILENT RECON",
+      "ES": "FTAC SILENT RECON",
+      "ZH": "FTAC 静默侦察",
+      "DE": "FTAC SILENT RECON"
+    },
+    "XRK RAMPAGE": {
+      "EN": "XRK RAMPAGE",
+      "FR": "XRK RAMPAGE",
+      "ES": "XRK RAMPAGE",
+      "ZH": "XRK 狂暴",
+      "DE": "XRK RAMPAGE"
+    },
+    "RX-5 OVERSTRIKE": {
+      "EN": "RX-5 OVERSTRIKE",
+      "FR": "RX-5 OVERSTRIKE",
+      "ES": "RX-5 OVERSTRIKE",
+      "ZH": "RX-5 过击",
+      "DE": "RX-5 OVERSTRIKE"
+    },
+    "HAEBANG BULSAE-10": {
+      "EN": "HAEBANG BULSAE-10",
+      "FR": "HAEBANG BULSAE-10",
+      "ES": "HAEBANG BULSAE-10",
+      "ZH": "HAEBANG 不死鸟-10",
+      "DE": "HAEBANG BULSAE-10"
+    },
+    "XRK SPINE RIPPER": {
+      "EN": "XRK SPINE RIPPER",
+      "FR": "XRK SPINE RIPPER",
+      "ES": "XRK SPINE RIPPER",
+      "ZH": "XRK 撕脊者",
+      "DE": "XRK SPINE RIPPER"
+    },
+    "GW SLASHSTOP V1": {
+      "EN": "GW SLASHSTOP V1",
+      "FR": "GW SLASHSTOP V1",
+      "ES": "GW SLASHSTOP V1",
+      "ZH": "GW 斩停 V1",
+      "DE": "GW SLASHSTOP V1"
+    },
+    "TA RIBCAGE GEN.1": {
+      "EN": "TA RIBCAGE GEN.1",
+      "FR": "TA RIBCAGE GEN.1",
+      "ES": "TA RIBCAGE GEN.1",
+      "ZH": "TA 胸廓 1代",
+      "DE": "TA RIBCAGE GEN.1"
+    },
+    "FTAC LTS-707": {
+      "EN": "FTAC LTS-707",
+      "FR": "FTAC LTS-707",
+      "ES": "FTAC LTS-707",
+      "ZH": "FTAC LTS-707",
+      "DE": "FTAC LTS-707"
+    },
+    "SAKIN OMEGA 13": {
+      "EN": "SAKIN OMEGA 13",
+      "FR": "SAKIN OMEGA 13",
+      "ES": "SAKIN OMEGA 13",
+      "ZH": "SAKIN 欧米茄 13",
+      "DE": "SAKIN OMEGA 13"
+    },
+    "EXP FIRELITE 12": {
+      "EN": "EXP FIRELITE 12",
+      "FR": "EXP FIRELITE 12",
+      "ES": "EXP FIRELITE 12",
+      "ZH": "EXP 火光 12",
+      "DE": "EXP FIRELITE 12"
+    },
+    "MUGI-X VIRO": {
+      "EN": "MUGI-X VIRO",
+      "FR": "MUGI-X VIRO",
+      "ES": "MUGI-X VIRO",
+      "ZH": "MUGI-X 病毒",
+      "DE": "MUGI-X VIRO"
+    },
+    "SA ONE TAP": {
+      "EN": "SA ONE TAP",
+      "FR": "SA ONE TAP",
+      "ES": "SA ONE TAP",
+      "ZH": "SA 一击必杀",
+      "DE": "SA ONE TAP"
+    },
+    "GAUGE 12 MONO": {
+      "EN": "GAUGE 12 MONO",
+      "FR": "SILENCIEUX MONOBLOC CALIBRE 12",
+      "ES": "SILENCIADOR MONOBLOQUE CALIBRE 12",
+      "ZH": "12号口径一体式消音器",
+      "DE": "12-GAUGE-MONO-SCHALLDÄMPFER"
+    },
+    "MATUZEK IRONCALL 31": {
+      "EN": "MATUZEK IRONCALL 31",
+      "FR": "MATUZEK IRONCALL 31",
+      "ES": "MATUZEK IRONCALL 31",
+      "ZH": "MATUZEK 铁唤 31",
+      "DE": "MATUZEK IRONCALL 31"
+    },
+    "EXP 450 RTL": {
+      "EN": "EXP 450 RTL",
+      "FR": "EXP 450 RTL",
+      "ES": "EXP 450 RTL",
+      "ZH": "EXP 450 RTL",
+      "DE": "EXP 450 RTL"
+    },
+    "TT SOLGAE F7": {
+      "EN": "TT SOLGAE F7",
+      "FR": "TT SOLGAE F7",
+      "ES": "TT SOLGAE F7",
+      "ZH": "TT SOLGAE F7",
+      "DE": "TT SOLGAE F7"
+    },
+    "TA HONEYPOT 670": {
+      "EN": "TA HONEYPOT 670",
+      "FR": "TA HONEYPOT 670",
+      "ES": "TA HONEYPOT 670",
+      "ZH": "TA 蜜罐 670",
+      "DE": "TA HONEYPOT 670"
+    },
+    "LM DEADSTOP-99": {
+      "EN": "LM DEADSTOP-99",
+      "FR": "LM DEADSTOP-99",
+      "ES": "LM DEADSTOP-99",
+      "ZH": "LM 急停-99",
+      "DE": "LM DEADSTOP-99"
+    },
+    "BL-A5 COMP": {
+      "EN": "BL-A5 COMP",
+      "FR": "COMPENSATEUR BL-A5",
+      "ES": "COMPENSADOR BL-A5",
+      "ZH": "BL-A5 补偿器",
+      "DE": "BL-A5-KOMPENSATOR"
+    },
+    "FSS MOODKILLER": {
+      "EN": "FSS MOODKILLER",
+      "FR": "FSS MOODKILLER",
+      "ES": "FSS MOODKILLER",
+      "ZH": "FSS 扫兴者",
+      "DE": "FSS MOODKILLER"
+    },
+    "FSS DES-TAC70": {
+      "EN": "FSS DES-TAC70",
+      "FR": "FSS DES-TAC70",
+      "ES": "FSS DES-TAC70",
+      "ZH": "FSS DES-TAC70",
+      "DE": "FSS DES-TAC70"
+    },
+    "USENKO 900 BL-X": {
+      "EN": "USENKO 900 BL-X",
+      "FR": "USENKO 900 BL-X",
+      "ES": "USENKO 900 BL-X",
+      "ZH": "USENKO 900 BL-X",
+      "DE": "USENKO 900 BL-X"
+    },
+    "CRONEN JAB-60": {
+      "EN": "CRONEN JAB-60",
+      "FR": "CRONEN JAB-60",
+      "ES": "CRONEN JAB-60",
+      "ZH": "CRONEN 刺拳-60",
+      "DE": "CRONEN JAB-60"
+    },
+    "DS OP-67M FLASH": {
+      "EN": "DS OP-67M FLASH",
+      "FR": "CACHE-FLAMME DS OP-67M",
+      "ES": "APAGALLAMAS DS OP-67M",
+      "ZH": "DS OP-67M 消焰器",
+      "DE": "DS-OP-67M-MÜNDUNGSFEUERDÄMPFER"
+    },
+    "NIL-P 40 COMP": {
+      "EN": "NIL-P 40 COMP",
+      "FR": "COMPENSATEUR NIL-P 40",
+      "ES": "COMPENSADOR NIL-P 40",
+      "ZH": "NIL-P 40 补偿器",
+      "DE": "NIL-P-40-KOMPENSATOR"
+    },
+    "CHEVRON 90 COMP": {
+      "EN": "CHEVRON 90 COMP",
+      "FR": "COMPENSATEUR CHEVRON 90",
+      "ES": "COMPENSADOR CHEVRON 90",
+      "ZH": "臂章 90 补偿器",
+      "DE": "CHEVRON-90-KOMPENSATOR"
+    },
+    "BAL-XC GEN. 0": {
+      "EN": "BAL-XC GEN. 0",
+      "FR": "BAL-XC GEN. 0",
+      "ES": "BAL-XC GEN. 0",
+      "ZH": "BAL-XC 0代",
+      "DE": "BAL-XC GEN. 0"
+    },
+    "FTAC LONESTAR": {
+      "EN": "FTAC LONESTAR",
+      "FR": "FTAC LONESTAR",
+      "ES": "FTAC LONESTAR",
+      "ZH": "FTAC 孤星",
+      "DE": "FTAC LONESTAR"
+    },
+    "EXPEDITE DRILL L4": {
+      "EN": "EXPEDITE DRILL L4",
+      "FR": "EXPEDITE DRILL L4",
+      "ES": "EXPEDITE DRILL L4",
+      "ZH": "EXPEDITE 钻头 L4",
+      "DE": "EXPEDITE DRILL L4"
+    },
+    "SFO PROTO-33": {
+      "EN": "SFO PROTO-33",
+      "FR": "SFO PROTO-33",
+      "ES": "SFO PROTO-33",
+      "ZH": "SFO 原型-33",
+      "DE": "SFO PROTO-33"
+    },
+    "XRK SAVAGE 40": {
+      "EN": "XRK SAVAGE 40",
+      "FR": "XRK SAVAGE 40",
+      "ES": "XRK SAVAGE 40",
+      "ZH": "XRK 野蛮 40",
+      "DE": "XRK SAVAGE 40"
+    },
+    "P4S FLASH-M": {
+      "EN": "P4S FLASH-M",
+      "FR": "CACHE-FLAMME P4S-M",
+      "ES": "APAGALLAMAS P4S-M",
+      "ZH": "P4S-M 消焰器",
+      "DE": "P4S-FLASH-M-MÜNDUNGSFEUERDÄMPFER"
+    },
+    "XRK INTRA-K": {
+      "EN": "XRK INTRA-K",
+      "FR": "XRK INTRA-K",
+      "ES": "XRK INTRA-K",
+      "ZH": "XRK INTRA-K",
+      "DE": "XRK INTRA-K"
+    },
+    "I-COMP .45 AUTO": {
+      "EN": "I-COMP .45 AUTO",
+      "FR": "COMPENSATEUR I-COMP .45 AUTO",
+      "ES": "COMPENSADOR I-COMP .45 AUTO",
+      "ZH": "I-COMP .45 AUTO 补偿器",
+      "DE": "I-COMP-.45-AUTO-KOMPENSATOR"
+    },
+    "XRK SEVERANCE 68": {
+      "EN": "XRK SEVERANCE 68",
+      "FR": "XRK SEVERANCE 68",
+      "ES": "XRK SEVERANCE 68",
+      "ZH": "XRK 断绝 68",
+      "DE": "XRK SEVERANCE 68"
+    },
+    "KP68 FLASH": {
+      "EN": "KP68 FLASH",
+      "FR": "CACHE-FLAMME KP68",
+      "ES": "APAGALLAMAS KP68",
+      "ZH": "KP68 消焰器",
+      "DE": "KP68-MÜNDUNGSFEUERDÄMPFER"
+    },
+    "DEMO MALLET 68": {
+      "EN": "DEMO MALLET 68",
+      "FR": "DEMO MALLET 68",
+      "ES": "DEMO MALLET 68",
+      "ZH": "DEMO 木槌 68",
+      "DE": "DEMO MALLET 68"
+    },
+    "TA SVG-50K": {
+      "EN": "TA SVG-50K",
+      "FR": "TA SVG-50K",
+      "ES": "TA SVG-50K",
+      "ZH": "TA SVG-50K",
+      "DE": "TA SVG-50K"
+    },
+    "PCR90 FLASH HIDER": {
+      "EN": "PCR90 FLASH HIDER",
+      "FR": "CACHE-FLAMME PCR90",
+      "ES": "APAGALLAMAS PCR90",
+      "ZH": "PCR90 消焰器",
+      "DE": "PCR90-MÜNDUNGSFEUERDÄMPFER"
+    },
+    "ZLR IGNI P5": {
+      "EN": "ZLR IGNI P5",
+      "FR": "ZLR IGNI P5",
+      "ES": "ZLR IGNI P5",
+      "ZH": "ZLR 点火 P5",
+      "DE": "ZLR IGNI P5"
+    },
+    "MUGI G30-TAC": {
+      "EN": "MUGI G30-TAC",
+      "FR": "MUGI G30-TAC",
+      "ES": "MUGI G30-TAC",
+      "ZH": "MUGI G30-战术",
+      "DE": "MUGI G30-TAC"
+    },
+    "XRK PORTMASTER V2": {
+      "EN": "XRK PORTMASTER V2",
+      "FR": "XRK PORTMASTER V2",
+      "ES": "XRK PORTMASTER V2",
+      "ZH": "XRK 气孔大师 V2",
+      "DE": "XRK PORTMASTER V2"
+    },
+    "BRUEN RETORT .50": {
+      "EN": "BRUEN RETORT .50",
+      "FR": "BRUEN RETORT .50",
+      "ES": "BRUEN RETORT .50",
+      "ZH": "BRUEN 反击 .50",
+      "DE": "BRUEN RETORT .50"
+    },
+    "FTAC HVY-S50": {
+      "EN": "FTAC HVY-S50",
+      "FR": "FTAC HVY-S50",
+      "ES": "FTAC HVY-S50",
+      "ZH": "FTAC 重型-S50",
+      "DE": "FTAC HVY-S50"
+    },
+    "LM TENDERIZE": {
+      "EN": "LM TENDERIZE",
+      "FR": "LM TENDERIZE",
+      "ES": "LM TENDERIZE",
+      "ZH": "LM 柔化",
+      "DE": "LM TENDERIZE"
+    },
+    "MATUZEK H357-M COMP": {
+      "EN": "MATUZEK H357-M COMP",
+      "FR": "COMPENSATEUR MATUZEK H357-M",
+      "ES": "COMPENSADOR MATUZEK H357-M",
+      "ZH": "MATUZEK H357-M 补偿器",
+      "DE": "MATUZEK-H357-M-KOMPENSATOR"
+    },
+    "XRK .357 COMP": {
+      "EN": "XRK .357 COMP",
+      "FR": "COMPENSATEUR XRK .357",
+      "ES": "COMPENSADOR XRK .357",
+      "ZH": "XRK .357 补偿器",
+      "DE": "XRK-.357-KOMPENSATOR"
+    },
+    "TA DOM-35": {
+      "EN": "TA DOM-35",
+      "FR": "TA DOM-35",
+      "ES": "TA DOM-35",
+      "ZH": "TA DOM-35",
+      "DE": "TA DOM-35"
+    },
+    "MOJAVE FLASH": {
+      "EN": "MOJAVE FLASH",
+      "FR": "CACHE-FLAMME MOJAVE",
+      "ES": "APAGALLAMAS MOJAVE",
+      "ZH": "莫哈韦消焰器",
+      "DE": "MOJAVE-MÜNDUNGSFEUERDÄMPFER"
+    },
+    ".357 BLACKEYE": {
+      "EN": ".357 BLACKEYE",
+      "FR": ".357 BLACKEYE",
+      "ES": ".357 BLACKEYE",
+      "ZH": ".357 黑眼",
+      "DE": ".357 BLACKEYE"
+    },
+    "NIL-RISE 90 COMP": {
+      "EN": "NIL-RISE 90 COMP",
+      "FR": "COMPENSATEUR NIL-RISE 90",
+      "ES": "COMPENSADOR NIL-RISE 90",
+      "ZH": "NIL-RISE 90 补偿器",
+      "DE": "NIL-RISE-90-KOMPENSATOR"
+    },
+    "ZLR TKO-35": {
+      "EN": "ZLR TKO-35",
+      "FR": "ZLR TKO-35",
+      "ES": "ZLR TKO-35",
+      "ZH": "ZLR TKO-35",
+      "DE": "ZLR TKO-35"
+    },
+    "RTR-8 PRO": {
+      "EN": "RTR-8 PRO",
+      "FR": "RTR-8 PRO",
+      "ES": "RTR-8 PRO",
+      "ZH": "RTR-8 专业版",
+      "DE": "RTR-8 PRO"
+    },
+    "EXP FORAGE-LGT": {
+      "EN": "EXP FORAGE-LGT",
+      "FR": "EXP FORAGE-LGT",
+      "ES": "EXP FORAGE-LGT",
+      "ZH": "EXP 搜寻-轻型",
+      "DE": "EXP FORAGE-LGT"
+    },
+    "EXP FORAGE-TAC": {
+      "EN": "EXP FORAGE-TAC",
+      "FR": "EXP FORAGE-TAC",
+      "ES": "EXP FORAGE-TAC",
+      "ZH": "EXP 搜寻-战术",
+      "DE": "EXP FORAGE-TAC"
+    },
+    "EXP FORAGE-HVY": {
+      "EN": "EXP FORAGE-HVY",
+      "FR": "EXP FORAGE-HVY",
+      "ES": "EXP FORAGE-HVY",
+      "ZH": "EXP 搜寻-重型",
+      "DE": "EXP FORAGE-HVY"
+    },
+    "MATUZEK RECOURSE 7": {
+      "EN": "MATUZEK RECOURSE 7",
+      "FR": "MATUZEK RECOURSE 7",
+      "ES": "MATUZEK RECOURSE 7",
+      "ZH": "MATUZEK 追索 7",
+      "DE": "MATUZEK RECOURSE 7"
+    },
+    "OCR-9F": {
+      "EN": "OCR-9F",
+      "FR": "OCR-9F",
+      "ES": "OCR-9F",
+      "ZH": "OCR-9F",
+      "DE": "OCR-9F"
     },
     "VAS 8MM SUPPRESSOR": {
       "EN": "VAS 8MM SUPPRESSOR",
@@ -6964,6 +8937,594 @@
       "ES": "CULATA DE MOVILIDAD 2R",
       "ZH": "2R 机动枪托",
       "DE": "2R-MOBILITÄTSSCHULTERSTÜTZE"
+    },
+    "MEIKO LSP-FOLD": {
+      "EN": "MEIKO LSP-FOLD",
+      "FR": "CROSSE MEIKO LSP-FOLD",
+      "ES": "CULATA MEIKO LSP-FOLD",
+      "ZH": "MEIKO LSP-折叠枪托",
+      "DE": "MEIKO-LSP-FOLD-SCHAFT"
+    },
+    "FR4 RETRACTABLE STOCK": {
+      "EN": "FR4 RETRACTABLE STOCK",
+      "FR": "CROSSE RÉTRACTABLE FR4",
+      "ES": "CULATA RETRÁCTIL FR4",
+      "ZH": "FR4 可伸缩枪托",
+      "DE": "EINZIEHBARER FR4-SCHAFT"
+    },
+    "XRK FIREWRATH STOCK": {
+      "EN": "XRK FIREWRATH STOCK",
+      "FR": "CROSSE XRK FIREWRATH",
+      "ES": "CULATA XRK FIREWRATH",
+      "ZH": "XRK 火怒枪托",
+      "DE": "XRK-FIREWRATH-SCHAFT"
+    },
+    "EXP UMBRAL PRO 7": {
+      "EN": "EXP UMBRAL PRO 7",
+      "FR": "CROSSE EXP UMBRAL PRO 7",
+      "ES": "CULATA EXP UMBRAL PRO 7",
+      "ZH": "EXP 暗影专业 7 枪托",
+      "DE": "EXP-UMBRAL-PRO-7-SCHAFT"
+    },
+    "NO STOCK": {
+      "EN": "NO STOCK",
+      "FR": "SANS CROSSE",
+      "ES": "SIN CULATA",
+      "ZH": "无枪托",
+      "DE": "KEIN SCHAFT"
+    },
+    "ZLR ASP50 STOCK": {
+      "EN": "ZLR ASP50 STOCK",
+      "FR": "CROSSE ZLR ASP50",
+      "ES": "CULATA ZLR ASP50",
+      "ZH": "ZLR ASP50 枪托",
+      "DE": "ZLR-ASP50-SCHAFT"
+    },
+    "DEMO DOZER STOCK": {
+      "EN": "DEMO DOZER STOCK",
+      "FR": "CROSSE DEMO DOZER",
+      "ES": "CULATA DEMO DOZER",
+      "ZH": "DEMO 推土机枪托",
+      "DE": "DEMO-DOZER-SCHAFT"
+    },
+    "DEMO HVR2 STOCK": {
+      "EN": "DEMO HVR2 STOCK",
+      "FR": "CROSSE DEMO HVR2",
+      "ES": "CULATA DEMO HVR2",
+      "ZH": "DEMO HVR2 枪托",
+      "DE": "DEMO-HVR2-SCHAFT"
+    },
+    "PF1 FIXED STOCK": {
+      "EN": "PF1 FIXED STOCK",
+      "FR": "CROSSE FIXE PF1",
+      "ES": "CULATA FIJA PF1",
+      "ZH": "PF1 固定枪托",
+      "DE": "FESTER PF1-SCHAFT"
+    },
+    "HURRICANE STOCK": {
+      "EN": "HURRICANE STOCK",
+      "FR": "CROSSE HURRICANE",
+      "ES": "CULATA HURRICANE",
+      "ZH": "飓风枪托",
+      "DE": "HURRICANE-SCHAFT"
+    },
+    "MUGI BAL-202 STOCK": {
+      "EN": "MUGI BAL-202 STOCK",
+      "FR": "CROSSE MUGI BAL-202",
+      "ES": "CULATA MUGI BAL-202",
+      "ZH": "MUGI BAL-202 枪托",
+      "DE": "MUGI-BAL-202-SCHAFT"
+    },
+    "HYEON STOCKPAD TAC": {
+      "EN": "HYEON STOCKPAD TAC",
+      "FR": "PLAQUE DE CROSSE HYEON TAC",
+      "ES": "CANANA HYEON TAC",
+      "ZH": "HYEON 战术托垫",
+      "DE": "HYEON-TAC-SCHULTERPOLSTER"
+    },
+    "HVY-80 STOCKPAD": {
+      "EN": "HVY-80 STOCKPAD",
+      "FR": "PLAQUE DE CROSSE HVY-80",
+      "ES": "CANANA HVY-80",
+      "ZH": "HVY-80 托垫",
+      "DE": "HVY-80-SCHULTERPOLSTER"
+    },
+    "KASTOV DOGFIGHTER 27": {
+      "EN": "KASTOV DOGFIGHTER 27",
+      "FR": "CROSSE KASTOV DOGFIGHTER 27",
+      "ES": "CULATA KASTOV DOGFIGHTER 27",
+      "ZH": "卡斯托夫 缠斗者 27 枪托",
+      "DE": "KASTOV-DOGFIGHTER-27-SCHAFT"
+    },
+    "HANBIT 655L-M STOCK": {
+      "EN": "HANBIT 655L-M STOCK",
+      "FR": "CROSSE HANBIT 655L-M",
+      "ES": "CULATA HANBIT 655L-M",
+      "ZH": "HANBIT 655L-M 枪托",
+      "DE": "HANBIT-655L-M-SCHAFT"
+    },
+    "KASTOV COMBAT LITE STOCK": {
+      "EN": "KASTOV COMBAT LITE STOCK",
+      "FR": "CROSSE LÉGÈRE DE COMBAT KASTOV",
+      "ES": "CULATA LIGERA DE COMBATE KASTOV",
+      "ZH": "卡斯托夫轻型战斗枪托",
+      "DE": "LEICHTER KASTOV-KAMPFSCHAFT"
+    },
+    "KASTOV RIDGEWOOD 7": {
+      "EN": "KASTOV RIDGEWOOD 7",
+      "FR": "CROSSE KASTOV RIDGEWOOD 7",
+      "ES": "CULATA KASTOV RIDGEWOOD 7",
+      "ZH": "卡斯托夫 山脊木 7 枪托",
+      "DE": "KASTOV-RIDGEWOOD-7-SCHAFT"
+    },
+    "SPETSNAZ S10 STOCK": {
+      "EN": "SPETSNAZ S10 STOCK",
+      "FR": "CROSSE SPETSNAZ S10",
+      "ES": "CULATA SPETSNAZ S10",
+      "ZH": "特种部队 S10 枪托",
+      "DE": "SPETSNAZ-S10-SCHAFT"
+    },
+    "HANBIT BLITZ V.9": {
+      "EN": "HANBIT BLITZ V.9",
+      "FR": "CROSSE HANBIT BLITZ V.9",
+      "ES": "CULATA HANBIT BLITZ V.9",
+      "ZH": "HANBIT 闪电 V.9 枪托",
+      "DE": "HANBIT-BLITZ-V.9-SCHAFT"
+    },
+    "XRK RANGER D4": {
+      "EN": "XRK RANGER D4",
+      "FR": "CROSSE XRK RANGER D4",
+      "ES": "CULATA XRK RANGER D4",
+      "ZH": "XRK 游骑兵 D4 枪托",
+      "DE": "XRK-RANGER-D4-SCHAFT"
+    },
+    "HANBIT MK.3 H70": {
+      "EN": "HANBIT MK.3 H70",
+      "FR": "CROSSE HANBIT MK.3 H70",
+      "ES": "CULATA HANBIT MK.3 H70",
+      "ZH": "HANBIT MK.3 H70 枪托",
+      "DE": "HANBIT-MK.3-H70-SCHAFT"
+    },
+    "HANBIT B56T-L9": {
+      "EN": "HANBIT B56T-L9",
+      "FR": "CROSSE HANBIT B56T-L9",
+      "ES": "CULATA HANBIT B56T-L9",
+      "ZH": "HANBIT B56T-L9 枪托",
+      "DE": "HANBIT-B56T-L9-SCHAFT"
+    },
+    "GL HOX-20 STOCK": {
+      "EN": "GL HOX-20 STOCK",
+      "FR": "CROSSE GL HOX-20",
+      "ES": "CULATA GL HOX-20",
+      "ZH": "GL HOX-20 枪托",
+      "DE": "GL-HOX-20-SCHAFT"
+    },
+    "VLK NVS-32 PAD": {
+      "EN": "VLK NVS-32 PAD",
+      "FR": "PLAQUE DE CROSSE VLK NVS-32",
+      "ES": "CANANA VLK NVS-32",
+      "ZH": "VLK NVS-32 托垫",
+      "DE": "VLK-NVS-32-SCHULTERPOLSTER"
+    },
+    "HAEBANG STAL-W5": {
+      "EN": "HAEBANG STAL-W5",
+      "FR": "CROSSE HAEBANG STAL-W5",
+      "ES": "CULATA HAEBANG STAL-W5",
+      "ZH": "HAEBANG STAL-W5 枪托",
+      "DE": "HAEBANG-STAL-W5-SCHAFT"
+    },
+    "XRK RELAY 7": {
+      "EN": "XRK RELAY 7",
+      "FR": "CROSSE XRK RELAY 7",
+      "ES": "CULATA XRK RELAY 7",
+      "ZH": "XRK 中继 7 枪托",
+      "DE": "XRK-RELAY-7-SCHAFT"
+    },
+    "XRK FTR-30": {
+      "EN": "XRK FTR-30",
+      "FR": "CROSSE XRK FTR-30",
+      "ES": "CULATA XRK FTR-30",
+      "ZH": "XRK FTR-30 枪托",
+      "DE": "XRK-FTR-30-SCHAFT"
+    },
+    "TA HARROW STOCK": {
+      "EN": "TA HARROW STOCK",
+      "FR": "CROSSE TA HARROW",
+      "ES": "CULATA TA HARROW",
+      "ZH": "TA 哈罗枪托",
+      "DE": "TA-HARROW-SCHAFT"
+    },
+    "CRONEN BLACKSTONE-6P": {
+      "EN": "CRONEN BLACKSTONE-6P",
+      "FR": "CROSSE CRONEN BLACKSTONE-6P",
+      "ES": "CULATA CRONEN BLACKSTONE-6P",
+      "ZH": "CRONEN 黑石-6P 枪托",
+      "DE": "CRONEN-BLACKSTONE-6P-SCHAFT"
+    },
+    "EXP G2-44 STOCK": {
+      "EN": "EXP G2-44 STOCK",
+      "FR": "CROSSE EXP G2-44",
+      "ES": "CULATA EXP G2-44",
+      "ZH": "EXP G2-44 枪托",
+      "DE": "EXP-G2-44-SCHAFT"
+    },
+    "DEMO KILO90 STOCK": {
+      "EN": "DEMO KILO90 STOCK",
+      "FR": "CROSSE DEMO KILO90",
+      "ES": "CULATA DEMO KILO90",
+      "ZH": "DEMO KILO90 枪托",
+      "DE": "DEMO-KILO90-SCHAFT"
+    },
+    "GI-80 MILSPEC STOCK": {
+      "EN": "GI-80 MILSPEC STOCK",
+      "FR": "CROSSE MILSPEC GI-80",
+      "ES": "CULATA MILSPEC GI-80",
+      "ZH": "GI-80 军规枪托",
+      "DE": "GI-80-MILSPEC-SCHAFT"
+    },
+    "EXP U-TURN STOCK": {
+      "EN": "EXP U-TURN STOCK",
+      "FR": "CROSSE EXP U-TURN",
+      "ES": "CULATA EXP U-TURN",
+      "ZH": "EXP 急转弯枪托",
+      "DE": "EXP-U-TURN-SCHAFT"
+    },
+    "VEL 46 EXTENDED": {
+      "EN": "VEL 46 EXTENDED",
+      "FR": "CROSSE ÉTENDUE VEL 46",
+      "ES": "CULATA EXTENDIDA VEL 46",
+      "ZH": "VEL 46 加长枪托",
+      "DE": "VERLÄNGERTER VEL-46-SCHAFT"
+    },
+    "EXP LOCKDOWN STOCK": {
+      "EN": "EXP LOCKDOWN STOCK",
+      "FR": "CROSSE EXP LOCKDOWN",
+      "ES": "CULATA EXP LOCKDOWN",
+      "ZH": "EXP 封锁枪托",
+      "DE": "EXP-LOCKDOWN-SCHAFT"
+    },
+    "EXP DEFIANT STOCK": {
+      "EN": "EXP DEFIANT STOCK",
+      "FR": "CROSSE EXP DEFIANT",
+      "ES": "CULATA EXP DEFIANT",
+      "ZH": "EXP 挑衅枪托",
+      "DE": "EXP-DEFIANT-SCHAFT"
+    },
+    "WIRE STOCK": {
+      "EN": "WIRE STOCK",
+      "FR": "CROSSE FILAIRE",
+      "ES": "CULATA DE ALAMBRE",
+      "ZH": "钢丝枪托",
+      "DE": "DRAHTSCHAFT"
+    },
+    "EXP NARROW-LITE": {
+      "EN": "EXP NARROW-LITE",
+      "FR": "CROSSE EXP NARROW-LITE",
+      "ES": "CULATA EXP NARROW-LITE",
+      "ZH": "EXP 窄轻型枪托",
+      "DE": "EXP-NARROW-LITE-SCHAFT"
+    },
+    "EXP CALVARY II STOCK": {
+      "EN": "EXP CALVARY II STOCK",
+      "FR": "CROSSE EXP CALVARY II",
+      "ES": "CULATA EXP CALVARY II",
+      "ZH": "EXP 骑兵 II 枪托",
+      "DE": "EXP-CALVARY-II-SCHAFT"
+    },
+    "MT-LS JINHWA": {
+      "EN": "MT-LS JINHWA",
+      "FR": "CROSSE MT-LS JINHWA",
+      "ES": "CULATA MT-LS JINHWA",
+      "ZH": "MT-LS JINHWA 枪托",
+      "DE": "MT-LS-JINHWA-SCHAFT"
+    },
+    "HANBIT RDW7-F": {
+      "EN": "HANBIT RDW7-F",
+      "FR": "CROSSE HANBIT RDW7-F",
+      "ES": "CULATA HANBIT RDW7-F",
+      "ZH": "HANBIT RDW7-F 枪托",
+      "DE": "HANBIT-RDW7-F-SCHAFT"
+    },
+    "HANBIT JANGGUN-H9": {
+      "EN": "HANBIT JANGGUN-H9",
+      "FR": "CROSSE HANBIT JANGGUN-H9",
+      "ES": "CULATA HANBIT JANGGUN-H9",
+      "ZH": "HANBIT JANGGUN-H9 枪托",
+      "DE": "HANBIT-JANGGUN-H9-SCHAFT"
+    },
+    "MUGI HUL-73.M STOCK": {
+      "EN": "MUGI HUL-73.M STOCK",
+      "FR": "CROSSE MUGI HUL-73.M",
+      "ES": "CULATA MUGI HUL-73.M",
+      "ZH": "MUGI HUL-73.M 枪托",
+      "DE": "MUGI-HUL-73.M-SCHAFT"
+    },
+    "GI MILSPEC STOCK": {
+      "EN": "GI MILSPEC STOCK",
+      "FR": "CROSSE MILSPEC GI",
+      "ES": "CULATA MILSPEC GI",
+      "ZH": "GI 军规枪托",
+      "DE": "GI-MILSPEC-SCHAFT"
+    },
+    "MC1 HARDTAIL": {
+      "EN": "MC1 HARDTAIL",
+      "FR": "CROSSE MC1 HARDTAIL",
+      "ES": "CULATA MC1 HARDTAIL",
+      "ZH": "MC1 硬尾枪托",
+      "DE": "MC1-HARDTAIL-SCHAFT"
+    },
+    "TV XR-14 KILO": {
+      "EN": "TV XR-14 KILO",
+      "FR": "CROSSE TV XR-14 KILO",
+      "ES": "CULATA TV XR-14 KILO",
+      "ZH": "TV XR-14 KILO 枪托",
+      "DE": "TV-XR-14-KILO-SCHAFT"
+    },
+    "ZLR TAC12 PRO": {
+      "EN": "ZLR TAC12 PRO",
+      "FR": "CROSSE ZLR TAC12 PRO",
+      "ES": "CULATA ZLR TAC12 PRO",
+      "ZH": "ZLR TAC12 专业版枪托",
+      "DE": "ZLR-TAC12-PRO-SCHAFT"
+    },
+    "EXP FR67-U0": {
+      "EN": "EXP FR67-U0",
+      "FR": "CROSSE EXP FR67-U0",
+      "ES": "CULATA EXP FR67-U0",
+      "ZH": "EXP FR67-U0 枪托",
+      "DE": "EXP-FR67-U0-SCHAFT"
+    },
+    "MUGI D40 STOCK": {
+      "EN": "MUGI D40 STOCK",
+      "FR": "CROSSE MUGI D40",
+      "ES": "CULATA MUGI D40",
+      "ZH": "MUGI D40 枪托",
+      "DE": "MUGI-D40-SCHAFT"
+    },
+    "MUGI TAC-717 STOCK": {
+      "EN": "MUGI TAC-717 STOCK",
+      "FR": "CROSSE MUGI TAC-717",
+      "ES": "CULATA MUGI TAC-717",
+      "ZH": "MUGI TAC-717 枪托",
+      "DE": "MUGI-TAC-717-SCHAFT"
+    },
+    "MX MAE-IV STOCK": {
+      "EN": "MX MAE-IV STOCK",
+      "FR": "CROSSE MX MAE-IV",
+      "ES": "CULATA MX MAE-IV",
+      "ZH": "MX MAE-IV 枪托",
+      "DE": "MX-MAE-IV-SCHAFT"
+    },
+    "HANBIT TECH50 GEN.5": {
+      "EN": "HANBIT TECH50 GEN.5",
+      "FR": "CROSSE HANBIT TECH50 GEN.5",
+      "ES": "CULATA HANBIT TECH50 GEN.5",
+      "ZH": "HANBIT TECH50 5代枪托",
+      "DE": "HANBIT-TECH50-GEN.5-SCHAFT"
+    },
+    "EXP BULLDOG-9": {
+      "EN": "EXP BULLDOG-9",
+      "FR": "CROSSE EXP BULLDOG-9",
+      "ES": "CULATA EXP BULLDOG-9",
+      "ZH": "EXP 斗牛犬-9 枪托",
+      "DE": "EXP-BULLDOG-9-SCHAFT"
+    },
+    "CHAINSAW GRIP": {
+      "EN": "CHAINSAW GRIP",
+      "FR": "POIGNÉE TRONÇONNEUSE",
+      "ES": "EMPUÑADURA MOTOSIERRA",
+      "ZH": "电锯握把",
+      "DE": "KETTENSÄGEN-GRIFF"
+    },
+    "FTAC RZRO STOCK": {
+      "EN": "FTAC RZRO STOCK",
+      "FR": "CROSSE FTAC RZRO",
+      "ES": "CULATA FTAC RZRO",
+      "ZH": "FTAC RZRO 枪托",
+      "DE": "FTAC-RZRO-SCHAFT"
+    },
+    "ST V.1 WOODGRAIN": {
+      "EN": "ST V.1 WOODGRAIN",
+      "FR": "CROSSE BOIS ST V.1",
+      "ES": "CULATA DE MADERA ST V.1",
+      "ZH": "ST V.1 木纹枪托",
+      "DE": "ST-V.1-HOLZMASERUNG-SCHAFT"
+    },
+    "DEMO BAR-7 STOCK": {
+      "EN": "DEMO BAR-7 STOCK",
+      "FR": "CROSSE DEMO BAR-7",
+      "ES": "CULATA DEMO BAR-7",
+      "ZH": "DEMO BAR-7 枪托",
+      "DE": "DEMO-BAR-7-SCHAFT"
+    },
+    "EXP ARC-7 STOCK": {
+      "EN": "EXP ARC-7 STOCK",
+      "FR": "CROSSE EXP ARC-7",
+      "ES": "CULATA EXP ARC-7",
+      "ZH": "EXP ARC-7 枪托",
+      "DE": "EXP-ARC-7-SCHAFT"
+    },
+    "EXP EXODUS-338 STOCK": {
+      "EN": "EXP EXODUS-338 STOCK",
+      "FR": "CROSSE EXP EXODUS-338",
+      "ES": "CULATA EXP EXODUS-338",
+      "ZH": "EXP 远征-338 枪托",
+      "DE": "EXP-EXODUS-338-SCHAFT"
+    },
+    "SCHLAGER HVOX-80": {
+      "EN": "SCHLAGER HVOX-80",
+      "FR": "CROSSE SCHLAGER HVOX-80",
+      "ES": "CULATA SCHLAGER HVOX-80",
+      "ZH": "SCHLAGER HVOX-80 枪托",
+      "DE": "SCHLAGER-HVOX-80-SCHAFT"
+    },
+    "LM SCOUT VX-9": {
+      "EN": "LM SCOUT VX-9",
+      "FR": "CROSSE LM SCOUT VX-9",
+      "ES": "CULATA LM SCOUT VX-9",
+      "ZH": "LM 侦察兵 VX-9 枪托",
+      "DE": "LM-SCOUT-VX-9-SCHAFT"
+    },
+    "BRUEN MIRELOCK 565": {
+      "EN": "BRUEN MIRELOCK 565",
+      "FR": "CROSSE BRUEN MIRELOCK 565",
+      "ES": "CULATA BRUEN MIRELOCK 565",
+      "ZH": "BRUEN 泥锁 565 枪托",
+      "DE": "BRUEN-MIRELOCK-565-SCHAFT"
+    },
+    "VECTORLITE-80S": {
+      "EN": "VECTORLITE-80S",
+      "FR": "CROSSE VECTORLITE-80S",
+      "ES": "CULATA VECTORLITE-80S",
+      "ZH": "矢量轻型-80S 枪托",
+      "DE": "VECTORLITE-80S-SCHAFT"
+    },
+    "BR7 INVADER": {
+      "EN": "BR7 INVADER",
+      "FR": "CROSSE BR7 INVADER",
+      "ES": "CULATA BR7 INVADER",
+      "ZH": "BR7 入侵者枪托",
+      "DE": "BR7-INVADER-SCHAFT"
+    },
+    "SA DYNAMO-90 STOCK": {
+      "EN": "SA DYNAMO-90 STOCK",
+      "FR": "CROSSE SA DYNAMO-90",
+      "ES": "CULATA SA DYNAMO-90",
+      "ZH": "SA 发电机-90 枪托",
+      "DE": "SA-DYNAMO-90-SCHAFT"
+    },
+    "USENKO SHTURM 76": {
+      "EN": "USENKO SHTURM 76",
+      "FR": "CROSSE USENKO SHTURM 76",
+      "ES": "CULATA USENKO SHTURM 76",
+      "ZH": "USENKO 风暴 76 枪托",
+      "DE": "USENKO-SHTURM-76-SCHAFT"
+    },
+    "LOCKWOOD EAGLE STOCK": {
+      "EN": "LOCKWOOD EAGLE STOCK",
+      "FR": "CROSSE LOCKWOOD EAGLE",
+      "ES": "CULATA LOCKWOOD EAGLE",
+      "ZH": "LOCKWOOD 猎鹰枪托",
+      "DE": "LOCKWOOD-EAGLE-SCHAFT"
+    },
+    "MOSIN PISTOL STOCK": {
+      "EN": "MOSIN PISTOL STOCK",
+      "FR": "CROSSE PISTOLET MOSIN",
+      "ES": "CULATA DE PISTOLA MOSIN",
+      "ZH": "莫辛手枪型枪托",
+      "DE": "MOSIN-PISTOLENSCHAFT"
+    },
+    "HANBIT RTR MK. I": {
+      "EN": "HANBIT RTR MK. I",
+      "FR": "CROSSE HANBIT RTR MK. I",
+      "ES": "CULATA HANBIT RTR MK. I",
+      "ZH": "HANBIT RTR MK. I 枪托",
+      "DE": "HANBIT-RTR-MK.-I-SCHAFT"
+    },
+    "BRUEN KG-7 MK. IV": {
+      "EN": "BRUEN KG-7 MK. IV",
+      "FR": "CROSSE BRUEN KG-7 MK. IV",
+      "ES": "CULATA BRUEN KG-7 MK. IV",
+      "ZH": "BRUEN KG-7 MK. IV 枪托",
+      "DE": "BRUEN-KG-7-MK.-IV-SCHAFT"
+    },
+    "TT G76-RP STOCK": {
+      "EN": "TT G76-RP STOCK",
+      "FR": "CROSSE TT G76-RP",
+      "ES": "CULATA TT G76-RP",
+      "ZH": "TT G76-RP 枪托",
+      "DE": "TT-G76-RP-SCHAFT"
+    },
+    "USENKO V8-LKR": {
+      "EN": "USENKO V8-LKR",
+      "FR": "CROSSE USENKO V8-LKR",
+      "ES": "CULATA USENKO V8-LKR",
+      "ZH": "USENKO V8-LKR 枪托",
+      "DE": "USENKO-V8-LKR-SCHAFT"
+    },
+    "CRONEN STRAND-BG STOCK": {
+      "EN": "CRONEN STRAND-BG STOCK",
+      "FR": "CROSSE CRONEN STRAND-BG",
+      "ES": "CULATA CRONEN STRAND-BG",
+      "ZH": "CRONEN 绞股-BG 枪托",
+      "DE": "CRONEN-STRAND-BG-SCHAFT"
+    },
+    "DEMO IRE-350": {
+      "EN": "DEMO IRE-350",
+      "FR": "CROSSE DEMO IRE-350",
+      "ES": "CULATA DEMO IRE-350",
+      "ZH": "DEMO IRE-350 枪托",
+      "DE": "DEMO-IRE-350-SCHAFT"
+    },
+    "LOCKWOOD MOBILE-1": {
+      "EN": "LOCKWOOD MOBILE-1",
+      "FR": "CROSSE LOCKWOOD MOBILE-1",
+      "ES": "CULATA LOCKWOOD MOBILE-1",
+      "ZH": "LOCKWOOD 机动-1 枪托",
+      "DE": "LOCKWOOD-MOBILE-1-SCHAFT"
+    },
+    "CRONEN SN-PAD50": {
+      "EN": "CRONEN SN-PAD50",
+      "FR": "PLAQUE DE CROSSE CRONEN SN-PAD50",
+      "ES": "CANANA CRONEN SN-PAD50",
+      "ZH": "CRONEN SN-PAD50 托垫",
+      "DE": "CRONEN-SN-PAD50-SCHULTERPOLSTER"
+    },
+    "EXP T50-S HEAVY": {
+      "EN": "EXP T50-S HEAVY",
+      "FR": "CROSSE LOURDE EXP T50-S",
+      "ES": "CULATA PESADA EXP T50-S",
+      "ZH": "EXP T50-S 重型枪托",
+      "DE": "SCHWERER EXP-T50-S-SCHAFT"
+    },
+    "FADE TAC 9L": {
+      "EN": "FADE TAC 9L",
+      "FR": "CROSSE FADE TAC 9L",
+      "ES": "CULATA FADE TAC 9L",
+      "ZH": "消逝战术 9L 枪托",
+      "DE": "FADE-TAC-9L-SCHAFT"
+    },
+    "SPAN-90 STOCK": {
+      "EN": "SPAN-90 STOCK",
+      "FR": "CROSSE SPAN-90",
+      "ES": "CULATA SPAN-90",
+      "ZH": "跨度-90 枪托",
+      "DE": "SPAN-90-SCHAFT"
+    },
+    "FT STALWART MK2": {
+      "EN": "FT STALWART MK2",
+      "FR": "CROSSE FT STALWART MK2",
+      "ES": "CULATA FT STALWART MK2",
+      "ZH": "FT 坚定 MK2 枪托",
+      "DE": "FT-STALWART-MK2-SCHAFT"
+    },
+    "XR-9 TAC V2": {
+      "EN": "XR-9 TAC V2",
+      "FR": "CROSSE XR-9 TAC V2",
+      "ES": "CULATA XR-9 TAC V2",
+      "ZH": "XR-9 战术 V2 枪托",
+      "DE": "XR-9-TAC-V2-SCHAFT"
+    },
+    "XRK SLIGHT STOCK": {
+      "EN": "XRK SLIGHT STOCK",
+      "FR": "CROSSE LÉGÈRE XRK SLIGHT",
+      "ES": "CULATA LIGERA XRK SLIGHT",
+      "ZH": "XRK 轻巧枪托",
+      "DE": "XRK-SLIGHT-SCHAFT"
+    },
+    "XRK FURY-8": {
+      "EN": "XRK FURY-8",
+      "FR": "CROSSE XRK FURY-8",
+      "ES": "CULATA XRK FURY-8",
+      "ZH": "XRK 狂怒-8 枪托",
+      "DE": "XRK-FURY-8-SCHAFT"
+    },
+    "RASH-90 HEAVY STOCK": {
+      "EN": "RASH-90 HEAVY STOCK",
+      "FR": "CROSSE LOURDE RASH-90",
+      "ES": "CULATA PESADA RASH-90",
+      "ZH": "RASH-90 重型枪托",
+      "DE": "SCHWERER RASH-90-SCHAFT"
     },
     "TALISMAN LIGHT STOCK": {
       "EN": "TALISMAN LIGHT STOCK",
@@ -11699,6 +14260,496 @@
       "ZH": ".277 穿甲弹",
       "DE": ".277 PANZERBRECHEND"
     },
+    "5.56 NATO HOLLOW POINT": {
+      "EN": "5.56 NATO HOLLOW POINT",
+      "FR": "5,56 OTAN À POINTE CREUSE",
+      "ES": "5,56 OTAN PUNTA HUECA",
+      "ZH": "5.56 NATO 空尖弹",
+      "DE": "5,56 NATO HOHLSPITZ"
+    },
+    "5.56 NATO OVERPRESSURED": {
+      "EN": "5.56 NATO OVERPRESSURED",
+      "FR": "5,56 OTAN SURPRESSION",
+      "ES": "5,56 OTAN SOBREPRESIÓN",
+      "ZH": "5.56 NATO 超压弹",
+      "DE": "5,56 NATO ÜBERDRUCK"
+    },
+    "6.8X43MM ARMOR PIERCING": {
+      "EN": "6.8X43MM ARMOR PIERCING",
+      "FR": "6,8X43MM PERÇANT",
+      "ES": "6,8X43MM PERFORANTE",
+      "ZH": "6.8X43MM 穿甲弹",
+      "DE": "6,8X43MM PANZERBRECHEND"
+    },
+    "6.8X43MM FRANGIBLE": {
+      "EN": "6.8X43MM FRANGIBLE",
+      "FR": "6,8X43MM FRANGIBLE",
+      "ES": "6,8X43MM FRANGIBLE",
+      "ZH": "6.8X43MM 易碎弹",
+      "DE": "6,8X43MM FRANGIBLE"
+    },
+    "6.8X43MM HOLLOW POINT": {
+      "EN": "6.8X43MM HOLLOW POINT",
+      "FR": "6,8X43MM À POINTE CREUSE",
+      "ES": "6,8X43MM PUNTA HUECA",
+      "ZH": "6.8X43MM 空尖弹",
+      "DE": "6,8X43MM HOHLSPITZ"
+    },
+    "6.8X43MM HIGH VELOCITY": {
+      "EN": "6.8X43MM HIGH VELOCITY",
+      "FR": "6,8X43MM HAUTE VÉLOCITÉ",
+      "ES": "6,8X43MM ALTA VELOCIDAD",
+      "ZH": "6.8X43MM 高初速",
+      "DE": "6,8X43MM HOCHGESCHWINDIGKEIT"
+    },
+    "6.8X43MM OVERPRESSURED": {
+      "EN": "6.8X43MM OVERPRESSURED",
+      "FR": "6,8X43MM SURPRESSION",
+      "ES": "6,8X43MM SOBREPRESIÓN",
+      "ZH": "6.8X43MM 超压弹",
+      "DE": "6,8X43MM ÜBERDRUCK"
+    },
+    "7.62 SOVIET ARMOR PIERCING": {
+      "EN": "7.62 SOVIET ARMOR PIERCING",
+      "FR": "7,62 SOVIÉTIQUE PERÇANT",
+      "ES": "7,62 SOVIÉTICO PERFORANTE",
+      "ZH": "7.62 苏制穿甲弹",
+      "DE": "7,62 SOWJETISCH PANZERBRECHEND"
+    },
+    "7.62 SOVIET FRANGIBLE": {
+      "EN": "7.62 SOVIET FRANGIBLE",
+      "FR": "7,62 SOVIÉTIQUE FRANGIBLE",
+      "ES": "7,62 SOVIÉTICO FRANGIBLE",
+      "ZH": "7.62 苏制易碎弹",
+      "DE": "7,62 SOWJETISCH FRANGIBLE"
+    },
+    "7.62 SOVIET HOLLOW POINT": {
+      "EN": "7.62 SOVIET HOLLOW POINT",
+      "FR": "7,62 SOVIÉTIQUE À POINTE CREUSE",
+      "ES": "7,62 SOVIÉTICO PUNTA HUECA",
+      "ZH": "7.62 苏制空尖弹",
+      "DE": "7,62 SOWJETISCH HOHLSPITZ"
+    },
+    "7.62 SOVIET HIGH VELOCITY": {
+      "EN": "7.62 SOVIET HIGH VELOCITY",
+      "FR": "7,62 SOVIÉTIQUE HAUTE VÉLOCITÉ",
+      "ES": "7,62 SOVIÉTICO ALTA VELOCIDAD",
+      "ZH": "7.62 苏制高初速",
+      "DE": "7,62 SOWJETISCH HOCHGESCHWINDIGKEIT"
+    },
+    "7.62 SOVIET OVERPRESSURED": {
+      "EN": "7.62 SOVIET OVERPRESSURED",
+      "FR": "7,62 SOVIÉTIQUE SURPRESSION",
+      "ES": "7,62 SOVIÉTICO SOBREPRESIÓN",
+      "ZH": "7.62 苏制超压弹",
+      "DE": "7,62 SOWJETISCH ÜBERDRUCK"
+    },
+    "7.62 NATO ARMOR PIERCING": {
+      "EN": "7.62 NATO ARMOR PIERCING",
+      "FR": "7,62 OTAN PERÇANT",
+      "ES": "7,62 OTAN PERFORANTE",
+      "ZH": "7.62 NATO 穿甲弹",
+      "DE": "7,62 NATO PANZERBRECHEND"
+    },
+    "7.62 NATO FRANGIBLE": {
+      "EN": "7.62 NATO FRANGIBLE",
+      "FR": "7,62 OTAN FRANGIBLE",
+      "ES": "7,62 OTAN FRANGIBLE",
+      "ZH": "7.62 NATO 易碎弹",
+      "DE": "7,62 NATO FRANGIBLE"
+    },
+    "7.62 NATO HOLLOW POINT": {
+      "EN": "7.62 NATO HOLLOW POINT",
+      "FR": "7,62 OTAN À POINTE CREUSE",
+      "ES": "7,62 OTAN PUNTA HUECA",
+      "ZH": "7.62 NATO 空尖弹",
+      "DE": "7,62 NATO HOHLSPITZ"
+    },
+    "7.62 NATO HIGH VELOCITY": {
+      "EN": "7.62 NATO HIGH VELOCITY",
+      "FR": "7,62 OTAN HAUTE VÉLOCITÉ",
+      "ES": "7,62 OTAN ALTA VELOCIDAD",
+      "ZH": "7.62 NATO 高初速",
+      "DE": "7,62 NATO HOCHGESCHWINDIGKEIT"
+    },
+    "7.62 NATO OVERPRESSURED": {
+      "EN": "7.62 NATO OVERPRESSURED",
+      "FR": "7,62 OTAN SURPRESSION",
+      "ES": "7,62 OTAN SOBREPRESIÓN",
+      "ZH": "7.62 NATO 超压弹",
+      "DE": "7,62 NATO ÜBERDRUCK"
+    },
+    "12.7X55MM HOLLOW POINT": {
+      "EN": "12.7X55MM HOLLOW POINT",
+      "FR": "12,7X55MM À POINTE CREUSE",
+      "ES": "12,7X55MM PUNTA HUECA",
+      "ZH": "12.7X55MM 空尖弹",
+      "DE": "12,7X55MM HOHLSPITZ"
+    },
+    "12.7X55MM HIGH VELOCITY": {
+      "EN": "12.7X55MM HIGH VELOCITY",
+      "FR": "12,7X55MM HAUTE VÉLOCITÉ",
+      "ES": "12,7X55MM ALTA VELOCIDAD",
+      "ZH": "12.7X55MM 高初速",
+      "DE": "12,7X55MM HOCHGESCHWINDIGKEIT"
+    },
+    "12.7X55MM OVERPRESSURED": {
+      "EN": "12.7X55MM OVERPRESSURED",
+      "FR": "12,7X55MM SURPRESSION",
+      "ES": "12,7X55MM SOBREPRESIÓN",
+      "ZH": "12.7X55MM 超压弹",
+      "DE": "12,7X55MM ÜBERDRUCK"
+    },
+    ".300 BLK FRANGIBLE": {
+      "EN": ".300 BLK FRANGIBLE",
+      "FR": ".300 BLK FRANGIBLE",
+      "ES": ".300 BLK FRANGIBLE",
+      "ZH": ".300 BLK 易碎弹",
+      "DE": ".300 BLK FRANGIBLE"
+    },
+    ".300 BLK HOLLOW POINT": {
+      "EN": ".300 BLK HOLLOW POINT",
+      "FR": ".300 BLK À POINTE CREUSE",
+      "ES": ".300 BLK PUNTA HUECA",
+      "ZH": ".300 BLK 空尖弹",
+      "DE": ".300 BLK HOHLSPITZ"
+    },
+    ".300 BLK OVERPRESSURED": {
+      "EN": ".300 BLK OVERPRESSURED",
+      "FR": ".300 BLK SURPRESSION",
+      "ES": ".300 BLK SOBREPRESIÓN",
+      "ZH": ".300 BLK 超压弹",
+      "DE": ".300 BLK ÜBERDRUCK"
+    },
+    "6.8 WRATH HOLLOW POINT": {
+      "EN": "6.8 WRATH HOLLOW POINT",
+      "FR": "6.8 WRATH À POINTE CREUSE",
+      "ES": "6.8 WRATH PUNTA HUECA",
+      "ZH": "6.8 WRATH 空尖弹",
+      "DE": "6.8 WRATH HOHLSPITZ"
+    },
+    "6.8 WRATH OVERPRESSURED": {
+      "EN": "6.8 WRATH OVERPRESSURED",
+      "FR": "6.8 WRATH SURPRESSION",
+      "ES": "6.8 WRATH SOBREPRESIÓN",
+      "ZH": "6.8 WRATH 超压弹",
+      "DE": "6.8 WRATH ÜBERDRUCK"
+    },
+    "9MM PARABELLUM ARMOR PIERCING": {
+      "EN": "9MM PARABELLUM ARMOR PIERCING",
+      "FR": "9MM PARABELLUM PERÇANT",
+      "ES": "9MM PARABELLUM PERFORANTE",
+      "ZH": "9MM 帕拉贝鲁姆穿甲弹",
+      "DE": "9MM PARABELLUM PANZERBRECHEND"
+    },
+    "9MM PARABELLUM FRANGIBLE": {
+      "EN": "9MM PARABELLUM FRANGIBLE",
+      "FR": "9MM PARABELLUM FRANGIBLE",
+      "ES": "9MM PARABELLUM FRANGIBLE",
+      "ZH": "9MM 帕拉贝鲁姆易碎弹",
+      "DE": "9MM PARABELLUM FRANGIBLE"
+    },
+    "9MM PARABELLUM HIGH VELOCITY": {
+      "EN": "9MM PARABELLUM HIGH VELOCITY",
+      "FR": "9MM PARABELLUM HAUTE VÉLOCITÉ",
+      "ES": "9MM PARABELLUM ALTA VELOCIDAD",
+      "ZH": "9MM 帕拉贝鲁姆高初速",
+      "DE": "9MM PARABELLUM HOCHGESCHWINDIGKEIT"
+    },
+    "9MM PARABELLUM OVERPRESSURED": {
+      "EN": "9MM PARABELLUM OVERPRESSURED",
+      "FR": "9MM PARABELLUM SURPRESSION",
+      "ES": "9MM PARABELLUM SOBREPRESIÓN",
+      "ZH": "9MM 帕拉贝鲁姆超压弹",
+      "DE": "9MM PARABELLUM ÜBERDRUCK"
+    },
+    "4.6X30MM ARMOR PIERCING": {
+      "EN": "4.6X30MM ARMOR PIERCING",
+      "FR": "4,6X30MM PERÇANT",
+      "ES": "4,6X30MM PERFORANTE",
+      "ZH": "4.6X30MM 穿甲弹",
+      "DE": "4,6X30MM PANZERBRECHEND"
+    },
+    "4.6X30MM FRANGIBLE": {
+      "EN": "4.6X30MM FRANGIBLE",
+      "FR": "4,6X30MM FRANGIBLE",
+      "ES": "4,6X30MM FRANGIBLE",
+      "ZH": "4.6X30MM 易碎弹",
+      "DE": "4,6X30MM FRANGIBLE"
+    },
+    "4.6X30MM HOLLOW POINT": {
+      "EN": "4.6X30MM HOLLOW POINT",
+      "FR": "4,6X30MM À POINTE CREUSE",
+      "ES": "4,6X30MM PUNTA HUECA",
+      "ZH": "4.6X30MM 空尖弹",
+      "DE": "4,6X30MM HOHLSPITZ"
+    },
+    "4.6X30MM HIGH VELOCITY": {
+      "EN": "4.6X30MM HIGH VELOCITY",
+      "FR": "4,6X30MM HAUTE VÉLOCITÉ",
+      "ES": "4,6X30MM ALTA VELOCIDAD",
+      "ZH": "4.6X30MM 高初速",
+      "DE": "4,6X30MM HOCHGESCHWINDIGKEIT"
+    },
+    "4.6X30MM OVERPRESSURED": {
+      "EN": "4.6X30MM OVERPRESSURED",
+      "FR": "4,6X30MM SURPRESSION",
+      "ES": "4,6X30MM SOBREPRESIÓN",
+      "ZH": "4.6X30MM 超压弹",
+      "DE": "4,6X30MM ÜBERDRUCK"
+    },
+    "9MM MAKAROV ARMOR PIERCING": {
+      "EN": "9MM MAKAROV ARMOR PIERCING",
+      "FR": "9MM MAKAROV PERÇANT",
+      "ES": "9MM MAKAROV PERFORANTE",
+      "ZH": "9MM 马卡洛夫穿甲弹",
+      "DE": "9MM MAKAROW PANZERBRECHEND"
+    },
+    "9MM MAKAROV FRANGIBLE": {
+      "EN": "9MM MAKAROV FRANGIBLE",
+      "FR": "9MM MAKAROV FRANGIBLE",
+      "ES": "9MM MAKAROV FRANGIBLE",
+      "ZH": "9MM 马卡洛夫易碎弹",
+      "DE": "9MM MAKAROW FRANGIBLE"
+    },
+    "9MM MAKAROV HOLLOW POINT": {
+      "EN": "9MM MAKAROV HOLLOW POINT",
+      "FR": "9MM MAKAROV À POINTE CREUSE",
+      "ES": "9MM MAKAROV PUNTA HUECA",
+      "ZH": "9MM 马卡洛夫空尖弹",
+      "DE": "9MM MAKAROW HOHLSPITZ"
+    },
+    "9MM MAKAROV OVERPRESSURED": {
+      "EN": "9MM MAKAROV OVERPRESSURED",
+      "FR": "9MM MAKAROV SURPRESSION",
+      "ES": "9MM MAKAROV SOBREPRESIÓN",
+      "ZH": "9MM 马卡洛夫超压弹",
+      "DE": "9MM MAKAROW ÜBERDRUCK"
+    },
+    "7.62X TOKAREV ARMOR PIERCING": {
+      "EN": "7.62X TOKAREV ARMOR PIERCING",
+      "FR": "7,62X TOKAREV PERÇANT",
+      "ES": "7,62X TOKAREV PERFORANTE",
+      "ZH": "7.62X 托卡列夫穿甲弹",
+      "DE": "7,62X TOKAREW PANZERBRECHEND"
+    },
+    "7.62X TOKAREV FRANGIBLE": {
+      "EN": "7.62X TOKAREV FRANGIBLE",
+      "FR": "7,62X TOKAREV FRANGIBLE",
+      "ES": "7,62X TOKAREV FRANGIBLE",
+      "ZH": "7.62X 托卡列夫易碎弹",
+      "DE": "7,62X TOKAREW FRANGIBLE"
+    },
+    "7.62X TOKAREV HOLLOW POINT": {
+      "EN": "7.62X TOKAREV HOLLOW POINT",
+      "FR": "7,62X TOKAREV À POINTE CREUSE",
+      "ES": "7,62X TOKAREV PUNTA HUECA",
+      "ZH": "7.62X 托卡列夫空尖弹",
+      "DE": "7,62X TOKAREW HOHLSPITZ"
+    },
+    "7.62X TOKAREV HIGH VELOCITY": {
+      "EN": "7.62X TOKAREV HIGH VELOCITY",
+      "FR": "7,62X TOKAREV HAUTE VÉLOCITÉ",
+      "ES": "7,62X TOKAREV ALTA VELOCIDAD",
+      "ZH": "7.62X 托卡列夫高初速",
+      "DE": "7,62X TOKAREW HOCHGESCHWINDIGKEIT"
+    },
+    "7.62X TOKAREV OVERPRESSURED": {
+      "EN": "7.62X TOKAREV OVERPRESSURED",
+      "FR": "7,62X TOKAREV SURPRESSION",
+      "ES": "7,62X TOKAREV SOBREPRESIÓN",
+      "ZH": "7.62X 托卡列夫超压弹",
+      "DE": "7,62X TOKAREW ÜBERDRUCK"
+    },
+    "5.8X21MM ARMOR PIERCING": {
+      "EN": "5.8X21MM ARMOR PIERCING",
+      "FR": "5,8X21MM PERÇANT",
+      "ES": "5,8X21MM PERFORANTE",
+      "ZH": "5.8X21MM 穿甲弹",
+      "DE": "5,8X21MM PANZERBRECHEND"
+    },
+    "5.8X21MM FRANGIBLE": {
+      "EN": "5.8X21MM FRANGIBLE",
+      "FR": "5,8X21MM FRANGIBLE",
+      "ES": "5,8X21MM FRANGIBLE",
+      "ZH": "5.8X21MM 易碎弹",
+      "DE": "5,8X21MM FRANGIBLE"
+    },
+    "5.8X21MM HOLLOW POINT": {
+      "EN": "5.8X21MM HOLLOW POINT",
+      "FR": "5,8X21MM À POINTE CREUSE",
+      "ES": "5,8X21MM PUNTA HUECA",
+      "ZH": "5.8X21MM 空尖弹",
+      "DE": "5,8X21MM HOHLSPITZ"
+    },
+    "5.8X21MM OVERPRESSURED": {
+      "EN": "5.8X21MM OVERPRESSURED",
+      "FR": "5,8X21MM SURPRESSION",
+      "ES": "5,8X21MM SOBREPRESIÓN",
+      "ZH": "5.8X21MM 超压弹",
+      "DE": "5,8X21MM ÜBERDRUCK"
+    },
+    "12G SLUG ROUNDS": {
+      "EN": "12G SLUG ROUNDS",
+      "FR": "CARTOUCHES À BALLE 12G",
+      "ES": "CARTUCHOS DE BALA 12G",
+      "ZH": "12号口径独头弹药",
+      "DE": "12G FLINTLAUFGESCHOSS-MUNITION"
+    },
+    "7.62X54MMR HOLLOW POINT": {
+      "EN": "7.62X54MMR HOLLOW POINT",
+      "FR": "7,62X54MMR À POINTE CREUSE",
+      "ES": "7,62X54MMR PUNTA HUECA",
+      "ZH": "7.62X54MMR 空尖弹",
+      "DE": "7,62X54MMR HOHLSPITZ"
+    },
+    "7.62X54MMR OVERPRESSURED": {
+      "EN": "7.62X54MMR OVERPRESSURED",
+      "FR": "7,62X54MMR SURPRESSION",
+      "ES": "7,62X54MMR SOBREPRESIÓN",
+      "ZH": "7.62X54MMR 超压弹",
+      "DE": "7,62X54MMR ÜBERDRUCK"
+    },
+    ".338 MAGNUM HOLLOW POINT": {
+      "EN": ".338 MAGNUM HOLLOW POINT",
+      "FR": ".338 MAGNUM À POINTE CREUSE",
+      "ES": ".338 MAGNUM PUNTA HUECA",
+      "ZH": ".338 马格南空尖弹",
+      "DE": ".338 MAGNUM HOHLSPITZ"
+    },
+    ".338 MAGNUM HIGH VELOCITY": {
+      "EN": ".338 MAGNUM HIGH VELOCITY",
+      "FR": ".338 MAGNUM HAUTE VÉLOCITÉ",
+      "ES": ".338 MAGNUM ALTA VELOCIDAD",
+      "ZH": ".338 马格南高初速",
+      "DE": ".338 MAGNUM HOCHGESCHWINDIGKEIT"
+    },
+    ".338 MAGNUM OVERPRESSURED": {
+      "EN": ".338 MAGNUM OVERPRESSURED",
+      "FR": ".338 MAGNUM SURPRESSION",
+      "ES": ".338 MAGNUM SOBREPRESIÓN",
+      "ZH": ".338 马格南超压弹",
+      "DE": ".338 MAGNUM ÜBERDRUCK"
+    },
+    "8.6MM BLACKOUT ARMOR PIERCING": {
+      "EN": "8.6MM BLACKOUT ARMOR PIERCING",
+      "FR": "8,6MM BLACKOUT PERÇANT",
+      "ES": "8,6MM BLACKOUT PERFORANTE",
+      "ZH": "8.6MM BLACKOUT 穿甲弹",
+      "DE": "8,6MM BLACKOUT PANZERBRECHEND"
+    },
+    "8.6MM BLACKOUT FRANGIBLE": {
+      "EN": "8.6MM BLACKOUT FRANGIBLE",
+      "FR": "8,6MM BLACKOUT FRANGIBLE",
+      "ES": "8,6MM BLACKOUT FRANGIBLE",
+      "ZH": "8.6MM BLACKOUT 易碎弹",
+      "DE": "8,6MM BLACKOUT FRANGIBLE"
+    },
+    "8.6MM BLACKOUT HOLLOW POINT": {
+      "EN": "8.6MM BLACKOUT HOLLOW POINT",
+      "FR": "8,6MM BLACKOUT À POINTE CREUSE",
+      "ES": "8,6MM BLACKOUT PUNTA HUECA",
+      "ZH": "8.6MM BLACKOUT 空尖弹",
+      "DE": "8,6MM BLACKOUT HOHLSPITZ"
+    },
+    ".57 CAL ARMOR PIERCING": {
+      "EN": ".57 CAL ARMOR PIERCING",
+      "FR": "CAL .57 PERÇANT",
+      "ES": "CAL .57 PERFORANTE",
+      "ZH": ".57 口径穿甲弹",
+      "DE": ".57 KAL. PANZERBRECHEND"
+    },
+    ".57 CAL FRANGIBLE": {
+      "EN": ".57 CAL FRANGIBLE",
+      "FR": "CAL .57 FRANGIBLE",
+      "ES": "CAL .57 FRANGIBLE",
+      "ZH": ".57 口径易碎弹",
+      "DE": ".57 KAL. FRANGIBLE"
+    },
+    ".57 CAL HIGH VELOCITY": {
+      "EN": ".57 CAL HIGH VELOCITY",
+      "FR": "CAL .57 HAUTE VÉLOCITÉ",
+      "ES": "CAL .57 ALTA VELOCIDAD",
+      "ZH": ".57 口径高初速",
+      "DE": ".57 KAL. HOCHGESCHWINDIGKEIT"
+    },
+    "9MM PARABELLUM HOLLOW POINT": {
+      "EN": "9MM PARABELLUM HOLLOW POINT",
+      "FR": "9MM PARABELLUM À POINTE CREUSE",
+      "ES": "9MM PARABELLUM PUNTA HUECA",
+      "ZH": "9MM 帕拉贝鲁姆空尖弹",
+      "DE": "9MM PARABELLUM HOHLSPITZ"
+    },
+    ".45 AUTO HOLLOW POINT": {
+      "EN": ".45 AUTO HOLLOW POINT",
+      "FR": ".45 AUTO À POINTE CREUSE",
+      "ES": ".45 AUTO PUNTA HUECA",
+      "ZH": ".45 AUTO 空尖弹",
+      "DE": ".45 AUTO HOHLSPITZ"
+    },
+    ".45 AUTO OVERPRESSURED": {
+      "EN": ".45 AUTO OVERPRESSURED",
+      "FR": ".45 AUTO SURPRESSION",
+      "ES": ".45 AUTO SOBREPRESIÓN",
+      "ZH": ".45 AUTO 超压弹",
+      "DE": ".45 AUTO ÜBERDRUCK"
+    },
+    ".50 PISTOL HOLLOW POINT": {
+      "EN": ".50 PISTOL HOLLOW POINT",
+      "FR": ".50 PISTOLET À POINTE CREUSE",
+      "ES": ".50 PISTOLA PUNTA HUECA",
+      "ZH": ".50 手枪空尖弹",
+      "DE": ".50 PISTOLE HOHLSPITZ"
+    },
+    ".50 PISTOL HIGH VELOCITY": {
+      "EN": ".50 PISTOL HIGH VELOCITY",
+      "FR": ".50 PISTOLET HAUTE VÉLOCITÉ",
+      "ES": ".50 PISTOLA ALTA VELOCIDAD",
+      "ZH": ".50 手枪高初速",
+      "DE": ".50 PISTOLE HOCHGESCHWINDIGKEIT"
+    },
+    ".50 PISTOL OVERPRESSURED": {
+      "EN": ".50 PISTOL OVERPRESSURED",
+      "FR": ".50 PISTOLET SURPRESSION",
+      "ES": ".50 PISTOLA SOBREPRESIÓN",
+      "ZH": ".50 手枪超压弹",
+      "DE": ".50 PISTOLE ÜBERDRUCK"
+    },
+    ".357 MAGNUM ARMOR PIERCING": {
+      "EN": ".357 MAGNUM ARMOR PIERCING",
+      "FR": ".357 MAGNUM PERÇANT",
+      "ES": ".357 MAGNUM PERFORANTE",
+      "ZH": ".357 马格南穿甲弹",
+      "DE": ".357 MAGNUM PANZERBRECHEND"
+    },
+    ".357 MAGNUM FRANGIBLE": {
+      "EN": ".357 MAGNUM FRANGIBLE",
+      "FR": ".357 MAGNUM FRANGIBLE",
+      "ES": ".357 MAGNUM FRANGIBLE",
+      "ZH": ".357 马格南易碎弹",
+      "DE": ".357 MAGNUM FRANGIBLE"
+    },
+    ".357 MAGNUM HOLLOW POINT": {
+      "EN": ".357 MAGNUM HOLLOW POINT",
+      "FR": ".357 MAGNUM À POINTE CREUSE",
+      "ES": ".357 MAGNUM PUNTA HUECA",
+      "ZH": ".357 马格南空尖弹",
+      "DE": ".357 MAGNUM HOHLSPITZ"
+    },
+    ".357 MAGNUM OVERPRESSURED": {
+      "EN": ".357 MAGNUM OVERPRESSURED",
+      "FR": ".357 MAGNUM SURPRESSION",
+      "ES": ".357 MAGNUM SOBREPRESIÓN",
+      "ZH": ".357 马格南超压弹",
+      "DE": ".357 MAGNUM ÜBERDRUCK"
+    },
+    ".357 MAGNUM SNAKE SHOT": {
+      "EN": ".357 MAGNUM SNAKE SHOT",
+      "FR": ".357 MAGNUM SNAKE SHOT",
+      "ES": ".357 MAGNUM SNAKE SHOT",
+      "ZH": ".357 马格南蛇弹",
+      "DE": ".357 MAGNUM SNAKE SHOT"
+    },
     ".338 MAGNUM ARMOR PIERCING": {
       "EN": ".338 MAGNUM ARMOR PIERCING",
       "FR": ".338 MAGNUM PERÇANT",
@@ -13813,20 +16864,6 @@
       "ZH": "燃烧",
       "DE": "BRAND"
     },
-    "LM CRONUS GRIP": {
-      "EN": "LM CRONUS GRIP",
-      "FR": "POIGNÉE LM CRONUS",
-      "ES": "EMPUÑADURA LM CRONUS",
-      "ZH": "LM CRONUS 握把",
-      "DE": "LM CRONUS-GRIFF"
-    },
-    "LMK64 GRIP": {
-      "EN": "LMK64 GRIP",
-      "FR": "POIGNÉE LMK64",
-      "ES": "EMPUÑADURA LMK64",
-      "ZH": "LMK64 握把",
-      "DE": "LMK64 GRIFF"
-    },
     "OVERPRESSED +P": {
       "EN": "OVERPRESSED +P",
       "FR": "SURPRESSION +P",
@@ -13847,13 +16884,6 @@
       "ES": "PUNTA REDONDA",
       "ZH": "圆头",
       "DE": "RUNDKOPF"
-    },
-    "S-GRIP ZERO": {
-      "EN": "S-GRIP ZERO",
-      "FR": "POIGNÉE S-GRIP ZÉRO",
-      "ES": "EMPUÑADURA S-GRIP ZERO",
-      "ZH": "S-GRIP ZERO 握把",
-      "DE": "S-GRIP ZERO GRIFF"
     }
   },
   "GUARD": {
@@ -13863,6 +16893,41 @@
       "ES": "PROTECTOR DE DISPARO AZ-40",
       "ZH": "AZ-40 射击防护罩",
       "DE": "AZ-40 SCHUSSSCHUTZ"
+    },
+    "DEMO SERVICE-12G": {
+      "EN": "DEMO SERVICE-12G",
+      "FR": "GARDE-MAIN DEMO SERVICE-12G",
+      "ES": "GUARDAMANO DEMO SERVICE-12G",
+      "ZH": "DEMO 勤务-12G 护木",
+      "DE": "DEMO-SERVICE-12G-HANDSCHUTZ"
+    },
+    "RUSHLINE L-WATT20": {
+      "EN": "RUSHLINE L-WATT20",
+      "FR": "GARDE-MAIN RUSHLINE L-WATT20",
+      "ES": "GUARDAMANO RUSHLINE L-WATT20",
+      "ZH": "冲线 L-WATT20 护木",
+      "DE": "RUSHLINE-L-WATT20-HANDSCHUTZ"
+    },
+    "XRK WARLORD 700": {
+      "EN": "XRK WARLORD 700",
+      "FR": "GARDE-MAIN XRK WARLORD 700",
+      "ES": "GUARDAMANO XRK WARLORD 700",
+      "ZH": "XRK 军阀 700 护木",
+      "DE": "XRK-WARLORD-700-HANDSCHUTZ"
+    },
+    "TA RATION-424": {
+      "EN": "TA RATION-424",
+      "FR": "GARDE-MAIN TA RATION-424",
+      "ES": "GUARDAMANO TA RATION-424",
+      "ZH": "TA 定量-424 护木",
+      "DE": "TA-RATION-424-HANDSCHUTZ"
+    },
+    "TA OPERATOR-6": {
+      "EN": "TA OPERATOR-6",
+      "FR": "GARDE-MAIN TA OPERATOR-6",
+      "ES": "GUARDAMANO TA OPERATOR-6",
+      "ZH": "TA 特遣员-6 护木",
+      "DE": "TA-OPERATOR-6-HANDSCHUTZ"
     },
     "AZAROV T15": {
       "EN": "AZAROV T15",
@@ -14041,6 +17106,69 @@
       "ES": "PERNOS BLASTCAP 20\"",
       "ZH": "BLASTCAP 20英寸螺栓",
       "DE": "BLASTCAP 20\"-BOLZEN"
+    },
+    "ZLR COMPETITION-B6": {
+      "EN": "ZLR COMPETITION-B6",
+      "FR": "CULASSE ZLR COMPETITION-B6",
+      "ES": "CERROJO ZLR COMPETITION-B6",
+      "ZH": "ZLR 竞赛-B6 枪机",
+      "DE": "ZLR-COMPETITION-B6-VERSCHLUSS"
+    },
+    "U12G MATCH 9": {
+      "EN": "U12G MATCH 9",
+      "FR": "CULASSE U12G MATCH 9",
+      "ES": "CERROJO U12G MATCH 9",
+      "ZH": "U12G 比赛 9 枪机",
+      "DE": "U12G-MATCH-9-VERSCHLUSS"
+    },
+    "XRK QUAD-80": {
+      "EN": "XRK QUAD-80",
+      "FR": "CULASSE XRK QUAD-80",
+      "ES": "CERROJO XRK QUAD-80",
+      "ZH": "XRK 四联-80 枪机",
+      "DE": "XRK-QUAD-80-VERSCHLUSS"
+    },
+    "L-STRIKE BOLT": {
+      "EN": "L-STRIKE BOLT",
+      "FR": "CULASSE L-STRIKE",
+      "ES": "CERROJO L-STRIKE",
+      "ZH": "L-打击枪机",
+      "DE": "L-STRIKE-VERSCHLUSS"
+    },
+    "NK HEV-3 BOLT": {
+      "EN": "NK HEV-3 BOLT",
+      "FR": "CULASSE NK HEV-3",
+      "ES": "CERROJO NK HEV-3",
+      "ZH": "NK HEV-3 枪机",
+      "DE": "NK-HEV-3-VERSCHLUSS"
+    },
+    "LIGHTIFRE-5 QUICK BOLT": {
+      "EN": "LIGHTIFRE-5 QUICK BOLT",
+      "FR": "CULASSE RAPIDE LIGHTIFRE-5",
+      "ES": "CERROJO RÁPIDO LIGHTIFRE-5",
+      "ZH": "LIGHTIFRE-5 快速枪机",
+      "DE": "LIGHTIFRE-5-SCHNELLVERSCHLUSS"
+    },
+    "VX86 HEAVY BOLT": {
+      "EN": "VX86 HEAVY BOLT",
+      "FR": "CULASSE LOURDE VX86",
+      "ES": "CERROJO PESADO VX86",
+      "ZH": "VX86 重型枪机",
+      "DE": "SCHWERER VX86-VERSCHLUSS"
+    },
+    "TV-LIGHT 7 BOLT": {
+      "EN": "TV-LIGHT 7 BOLT",
+      "FR": "CULASSE LÉGÈRE TV-LIGHT 7",
+      "ES": "CERROJO LIGERO TV-LIGHT 7",
+      "ZH": "TV-轻型 7 枪机",
+      "DE": "TV-LIGHT-7-VERSCHLUSS"
+    },
+    "MN-BCH3 HEAVY BOLT": {
+      "EN": "MN-BCH3 HEAVY BOLT",
+      "FR": "CULASSE LOURDE MN-BCH3",
+      "ES": "CERROJO PESADO MN-BCH3",
+      "ZH": "MN-BCH3 重型枪机",
+      "DE": "SCHWERER MN-BCH3-VERSCHLUSS"
     },
     "BRIGHTBLAZE 20\" BOLTS": {
       "EN": "BRIGHTBLAZE 20\" BOLTS",
@@ -14225,6 +17353,321 @@
       "ES": "MIRA PRISMATECH TURBO 4X + RETÍCULA COVERT",
       "ZH": "PRISMATECH TURBO 4X 瞄准镜 + COVERT 分划板",
       "DE": "PRISMATECH TURBO 4X VISIER + COVERT-ABSEHEN"
+    },
+    "SLIMLINE ELITE": {
+      "EN": "SLIMLINE ELITE",
+      "FR": "VISEUR SLIMLINE ELITE",
+      "ES": "MIRA SLIMLINE ELITE",
+      "ZH": "纤薄精英瞄准镜",
+      "DE": "SLIMLINE-ELITE-VISIER"
+    },
+    "IOTA-D": {
+      "EN": "IOTA-D",
+      "FR": "VISEUR IOTA-D",
+      "ES": "MIRA IOTA-D",
+      "ZH": "IOTA-D 瞄准镜",
+      "DE": "IOTA-D-VISIER"
+    },
+    "ZLR TYPE C": {
+      "EN": "ZLR TYPE C",
+      "FR": "VISEUR ZLR TYPE C",
+      "ES": "MIRA ZLR TIPO C",
+      "ZH": "ZLR C型瞄准镜",
+      "DE": "ZLR-TYP-C-VISIER"
+    },
+    "SZ PRIMA-4 DOT": {
+      "EN": "SZ PRIMA-4 DOT",
+      "FR": "POINT ROUGE SZ PRIMA-4",
+      "ES": "PUNTO ROJO SZ PRIMA-4",
+      "ZH": "SZ PRIMA-4 红点瞄准镜",
+      "DE": "SZ-PRIMA-4-PUNKT-VISIER"
+    },
+    "SZ MICRO D-3": {
+      "EN": "SZ MICRO D-3",
+      "FR": "VISEUR SZ MICRO D-3",
+      "ES": "MIRA SZ MICRO D-3",
+      "ZH": "SZ 微型 D-3 瞄准镜",
+      "DE": "SZ-MICRO-D-3-VISIER"
+    },
+    "VLK TRIMMER": {
+      "EN": "VLK TRIMMER",
+      "FR": "VISEUR VLK TRIMMER",
+      "ES": "MIRA VLK TRIMMER",
+      "ZH": "VLK 修剪者瞄准镜",
+      "DE": "VLK-TRIMMER-VISIER"
+    },
+    "SZ SRE-7": {
+      "EN": "SZ SRE-7",
+      "FR": "VISEUR SZ SRE-7",
+      "ES": "MIRA SZ SRE-7",
+      "ZH": "SZ SRE-7 瞄准镜",
+      "DE": "SZ-SRE-7-VISIER"
+    },
+    "FJX 708 PRO": {
+      "EN": "FJX 708 PRO",
+      "FR": "VISEUR FJX 708 PRO",
+      "ES": "MIRA FJX 708 PRO",
+      "ZH": "FJX 708 专业版瞄准镜",
+      "DE": "FJX-708-PRO-VISIER"
+    },
+    "SZ LONEWOLF HOLO": {
+      "EN": "SZ LONEWOLF HOLO",
+      "FR": "VISEUR HOLO SZ LONEWOLF",
+      "ES": "MIRA HOLO SZ LONEWOLF",
+      "ZH": "SZ 独狼全息瞄准镜",
+      "DE": "SZ-LONEWOLF-HOLO-VISIER"
+    },
+    "SZ ECHELON HOLO": {
+      "EN": "SZ ECHELON HOLO",
+      "FR": "VISEUR HOLO SZ ECHELON",
+      "ES": "MIRA HOLO SZ ECHELON",
+      "ZH": "SZ 梯队全息瞄准镜",
+      "DE": "SZ-ECHELON-HOLO-VISIER"
+    },
+    "SZ HELIOS HOLO": {
+      "EN": "SZ HELIOS HOLO",
+      "FR": "VISEUR HOLO SZ HELIOS",
+      "ES": "MIRA HOLO SZ HELIOS",
+      "ZH": "SZ 赫利俄斯全息瞄准镜",
+      "DE": "SZ-HELIOS-HOLO-VISIER"
+    },
+    "KV CORSAC HOLO": {
+      "EN": "KV CORSAC HOLO",
+      "FR": "VISEUR HOLO KV CORSAC",
+      "ES": "MIRA HOLO KV CORSAC",
+      "ZH": "KV 沙狐全息瞄准镜",
+      "DE": "KV-CORSAC-HOLO-VISIER"
+    },
+    "BRUEN THRM-60 OPTIC": {
+      "EN": "BRUEN THRM-60 OPTIC",
+      "FR": "LUNETTE THERMIQUE BRUEN THRM-60",
+      "ES": "MIRA TÉRMICA BRUEN THRM-60",
+      "ZH": "BRUEN THRM-60 热成像瞄准镜",
+      "DE": "BRUEN-THRM-60-VISIER"
+    },
+    "CRONEN R808": {
+      "EN": "CRONEN R808",
+      "FR": "VISEUR CRONEN R808",
+      "ES": "MIRA CRONEN R808",
+      "ZH": "CRONEN R808 瞄准镜",
+      "DE": "CRONEN-R808-VISIER"
+    },
+    "GL K230": {
+      "EN": "GL K230",
+      "FR": "VISEUR GL K230",
+      "ES": "MIRA GL K230",
+      "ZH": "GL K230 瞄准镜",
+      "DE": "GL-K230-VISIER"
+    },
+    "CORIO BISECT": {
+      "EN": "CORIO BISECT",
+      "FR": "VISEUR CORIO BISECT",
+      "ES": "MIRA CORIO BISECT",
+      "ZH": "CORIO 平分瞄准镜",
+      "DE": "CORIO-BISECT-VISIER"
+    },
+    "SZ LONEWOLF FLIP": {
+      "EN": "SZ LONEWOLF FLIP",
+      "FR": "VISEUR BASCULANT SZ LONEWOLF",
+      "ES": "MIRA ABATIBLE SZ LONEWOLF",
+      "ZH": "SZ 独狼翻转瞄准镜",
+      "DE": "SZ-LONEWOLF-KLAPPVISIER"
+    },
+    "SCHLAGER NIGHT VIEW PRO": {
+      "EN": "SCHLAGER NIGHT VIEW PRO",
+      "FR": "LUNETTE NOCTURNE SCHLAGER PRO",
+      "ES": "MIRA NOCTURNA SCHLAGER PRO",
+      "ZH": "SCHLAGER 夜视专业版瞄准镜",
+      "DE": "SCHLAGER-NACHTSICHT-PRO-VISIER"
+    },
+    "SCHLAGER 7X": {
+      "EN": "SCHLAGER 7X",
+      "FR": "LUNETTE SCHLAGER 7X",
+      "ES": "MIRA SCHLAGER 7X",
+      "ZH": "SCHLAGER 7倍瞄准镜",
+      "DE": "SCHLAGER-7X-VISIER"
+    },
+    "VLK RIZE-40": {
+      "EN": "VLK RIZE-40",
+      "FR": "LUNETTE VLK RIZE-40",
+      "ES": "MIRA VLK RIZE-40",
+      "ZH": "VLK RIZE-40 瞄准镜",
+      "DE": "VLK-RIZE-40-VISIER"
+    },
+    "RVX9 THERMO": {
+      "EN": "RVX9 THERMO",
+      "FR": "LUNETTE THERMIQUE RVX9",
+      "ES": "MIRA TÉRMICA RVX9",
+      "ZH": "RVX9 热成像瞄准镜",
+      "DE": "RVX9-THERMOVISIER"
+    },
+    "LOCUS PX3 CANTED": {
+      "EN": "LOCUS PX3 CANTED",
+      "FR": "VISEUR INCLINÉ LOCUS PX3",
+      "ES": "MIRA INCLINADA LOCUS PX3",
+      "ZH": "LOCUS PX3 侧倾瞄准镜",
+      "DE": "SCHRÄGES LOCUS-PX3-VISIER"
+    },
+    "SCHLAGER DOGFIGHT GI": {
+      "EN": "SCHLAGER DOGFIGHT GI",
+      "FR": "VISEUR SCHLAGER DOGFIGHT GI",
+      "ES": "MIRA SCHLAGER DOGFIGHT GI",
+      "ZH": "SCHLAGER 缠斗 GI 瞄准镜",
+      "DE": "SCHLAGER-DOGFIGHT-GI-VISIER"
+    },
+    "CRONEN ZERO-K": {
+      "EN": "CRONEN ZERO-K",
+      "FR": "VISEUR CRONEN ZERO-K",
+      "ES": "MIRA CRONEN ZERO-K",
+      "ZH": "CRONEN 零点-K 瞄准镜",
+      "DE": "CRONEN-ZERO-K-VISIER"
+    },
+    "BRUEN CLASH-40": {
+      "EN": "BRUEN CLASH-40",
+      "FR": "VISEUR BRUEN CLASH-40",
+      "ES": "MIRA BRUEN CLASH-40",
+      "ZH": "BRUEN 冲突-40 瞄准镜",
+      "DE": "BRUEN-CLASH-40-VISIER"
+    },
+    "Z-DOT 9": {
+      "EN": "Z-DOT 9",
+      "FR": "POINT ROUGE Z-DOT 9",
+      "ES": "PUNTO ROJO Z-DOT 9",
+      "ZH": "Z-红点 9 瞄准镜",
+      "DE": "Z-DOT-9-VISIER"
+    },
+    "ZLR SWORDFISH": {
+      "EN": "ZLR SWORDFISH",
+      "FR": "VISEUR ZLR SWORDFISH",
+      "ES": "MIRA ZLR SWORDFISH",
+      "ZH": "ZLR 剑鱼瞄准镜",
+      "DE": "ZLR-SWORDFISH-VISIER"
+    },
+    "GM LOWE-55": {
+      "EN": "GM LOWE-55",
+      "FR": "LUNETTE GM LOWE-55",
+      "ES": "MIRA GM LOWE-55",
+      "ZH": "GM LOWE-55 瞄准镜",
+      "DE": "GM-LOWE-55-VISIER"
+    },
+    "CORIO-D51 SCOPE": {
+      "EN": "CORIO-D51 SCOPE",
+      "FR": "LUNETTE CORIO-D51",
+      "ES": "MIRA CORIO-D51",
+      "ZH": "CORIO-D51 狙击镜",
+      "DE": "CORIO-D51-ZIELFERNROHR"
+    },
+    "EXPEDITE 308 DR2": {
+      "EN": "EXPEDITE 308 DR2",
+      "FR": "LUNETTE EXPEDITE 308 DR2",
+      "ES": "MIRA EXPEDITE 308 DR2",
+      "ZH": "EXPEDITE 308 DR2 瞄准镜",
+      "DE": "EXPEDITE-308-DR2-VISIER"
+    },
+    "LUCA STORMWATCH": {
+      "EN": "LUCA STORMWATCH",
+      "FR": "LUNETTE LUCA STORMWATCH",
+      "ES": "MIRA LUCA STORMWATCH",
+      "ZH": "LUCA 风暴守望瞄准镜",
+      "DE": "LUCA-STORMWATCH-VISIER"
+    },
+    "CORVUS AVIS-0": {
+      "EN": "CORVUS AVIS-0",
+      "FR": "LUNETTE CORVUS AVIS-0",
+      "ES": "MIRA CORVUS AVIS-0",
+      "ZH": "CORVUS AVIS-0 瞄准镜",
+      "DE": "CORVUS-AVIS-0-VISIER"
+    },
+    "SCHLAGER INDIGO-RF": {
+      "EN": "SCHLAGER INDIGO-RF",
+      "FR": "LUNETTE TÉLÉMÈTRE SCHLAGER INDIGO-RF",
+      "ES": "MIRA TELÉMETRO SCHLAGER INDIGO-RF",
+      "ZH": "SCHLAGER 靛蓝测距瞄准镜",
+      "DE": "SCHLAGER-INDIGO-RF-VISIER"
+    },
+    "SZ CNT-R6 OPTIC": {
+      "EN": "SZ CNT-R6 OPTIC",
+      "FR": "LUNETTE SZ CNT-R6",
+      "ES": "MIRA SZ CNT-R6",
+      "ZH": "SZ CNT-R6 瞄准镜",
+      "DE": "SZ-CNT-R6-VISIER"
+    },
+    "VLK 1940-R 9X": {
+      "EN": "VLK 1940-R 9X",
+      "FR": "LUNETTE VLK 1940-R 9X",
+      "ES": "MIRA VLK 1940-R 9X",
+      "ZH": "VLK 1940-R 9倍瞄准镜",
+      "DE": "VLK-1940-R-9X-ZIELFERNROHR"
+    },
+    "SZ MN-SCOUT 9X": {
+      "EN": "SZ MN-SCOUT 9X",
+      "FR": "LUNETTE SZ MN-SCOUT 9X",
+      "ES": "MIRA SZ MN-SCOUT 9X",
+      "ZH": "SZ MN-侦察兵 9倍瞄准镜",
+      "DE": "SZ-MN-SCOUT-9X-ZIELFERNROHR"
+    },
+    "SCHLAGER BIGSKY": {
+      "EN": "SCHLAGER BIGSKY",
+      "FR": "LUNETTE SCHLAGER BIGSKY",
+      "ES": "MIRA SCHLAGER BIGSKY",
+      "ZH": "SCHLAGER 苍穹瞄准镜",
+      "DE": "SCHLAGER-BIGSKY-ZIELFERNROHR"
+    },
+    "BRUEN MAESTRO": {
+      "EN": "BRUEN MAESTRO",
+      "FR": "LUNETTE BRUEN MAESTRO",
+      "ES": "MIRA BRUEN MAESTRO",
+      "ZH": "BRUEN 大师瞄准镜",
+      "DE": "BRUEN-MAESTRO-ZIELFERNROHR"
+    },
+    "SZ CASTAWAY": {
+      "EN": "SZ CASTAWAY",
+      "FR": "LUNETTE SZ CASTAWAY",
+      "ES": "MIRA SZ CASTAWAY",
+      "ZH": "SZ 漂流者瞄准镜",
+      "DE": "SZ-CASTAWAY-ZIELFERNROHR"
+    },
+    "CUSTOM IRONSIGHTS": {
+      "EN": "CUSTOM IRONSIGHTS",
+      "FR": "MIRE MÉTALLIQUE PERSONNALISÉE",
+      "ES": "MIRAS DE HIERRO PERSONALIZADAS",
+      "ZH": "定制机械瞄具",
+      "DE": "ANGEPASSTE KIMME UND KORN"
+    },
+    "ASTAROTH .57 11.2 SCOPE": {
+      "EN": "ASTAROTH .57 11.2 SCOPE",
+      "FR": "LUNETTE ASTAROTH .57 11,2X",
+      "ES": "MIRA ASTAROTH .57 11,2X",
+      "ZH": "阿斯塔罗斯 .57 11.2倍狙击镜",
+      "DE": "ASTAROTH-.57-11,2X-ZIELFERNROHR"
+    },
+    "SIGNAL 50 11.2X SCOPE": {
+      "EN": "SIGNAL 50 11.2X SCOPE",
+      "FR": "LUNETTE SIGNAL 50 11,2X",
+      "ES": "MIRA SIGNAL 50 11,2X",
+      "ZH": "信号 50 11.2倍狙击镜",
+      "DE": "SIGNAL-50-11,2X-ZIELFERNROHR"
+    },
+    "GW LOWE-55": {
+      "EN": "GW LOWE-55",
+      "FR": "LUNETTE GW LOWE-55",
+      "ES": "MIRA GW LOWE-55",
+      "ZH": "GW LOWE-55 瞄准镜",
+      "DE": "GW-LOWE-55-VISIER"
+    },
+    "KG-7 VULCAN 11.2X SCOPE": {
+      "EN": "KG-7 VULCAN 11.2X SCOPE",
+      "FR": "LUNETTE KG-7 VULCAN 11,2X",
+      "ES": "MIRA KG-7 VULCAN 11,2X",
+      "ZH": "KG-7 火神 11.2倍狙击镜",
+      "DE": "KG-7-VULCAN-11,2X-ZIELFERNROHR"
+    },
+    "BRUEN FIELD-OP": {
+      "EN": "BRUEN FIELD-OP",
+      "FR": "VISEUR BRUEN FIELD-OP",
+      "ES": "MIRA BRUEN FIELD-OP",
+      "ZH": "BRUEN 战地行动瞄准镜",
+      "DE": "BRUEN-FIELD-OP-VISIER"
     },
     "SIGHT": {
       "EN": "SIGHT",
@@ -16014,6 +19457,1504 @@
       "ES": ".357 LARGO",
       "ZH": ".357 加长型",
       "DE": ".357 LANG"
+    },
+    "HANBIT COMBAT-S 264MM": {
+      "EN": "HANBIT COMBAT-S 264MM",
+      "FR": "CANON HANBIT COMBAT-S 264 MM",
+      "ES": "CAÑÓN HANBIT COMBAT-S 264 MM",
+      "ZH": "HANBIT COMBAT-S 264毫米枪管",
+      "DE": "HANBIT-COMBAT-S-264MM-LAUF"
+    },
+    "SA K556 16\"": {
+      "EN": "SA K556 16\"",
+      "FR": "CANON SA K556 16\"",
+      "ES": "CAÑÓN SA K556 16\"",
+      "ZH": "SA K556 16英寸枪管",
+      "DE": "SA-K556-16\"-LAUF"
+    },
+    "SA H86 465MM": {
+      "EN": "SA H86 465MM",
+      "FR": "CANON SA H86 465 MM",
+      "ES": "CAÑÓN SA H86 465 MM",
+      "ZH": "SA H86 465毫米枪管",
+      "DE": "SA-H86-465MM-LAUF"
+    },
+    "HANBIT RK8 406MM": {
+      "EN": "HANBIT RK8 406MM",
+      "FR": "CANON HANBIT RK8 406 MM",
+      "ES": "CAÑÓN HANBIT RK8 406 MM",
+      "ZH": "HANBIT RK8 406毫米枪管",
+      "DE": "HANBIT-RK8-406MM-LAUF"
+    },
+    "HANBIT LIGHTNING-7 465MM": {
+      "EN": "HANBIT LIGHTNING-7 465MM",
+      "FR": "CANON HANBIT LIGHTNING-7 465 MM",
+      "ES": "CAÑÓN HANBIT LIGHTNING-7 465 MM",
+      "ZH": "HANBIT 闪电-7 465毫米枪管",
+      "DE": "HANBIT-LIGHTNING-7-465MM-LAUF"
+    },
+    "HAN 86 SILENCED 413MM": {
+      "EN": "HAN 86 SILENCED 413MM",
+      "FR": "CANON SILENCIEUX HAN 86 413 MM",
+      "ES": "CAÑÓN SILENCIADO HAN 86 413 MM",
+      "ZH": "HAN 86 消音413毫米枪管",
+      "DE": "SCHALLGEDÄMPFTER HAN-86-413MM-LAUF"
+    },
+    "ZLR DRIFT 16.5\"": {
+      "EN": "ZLR DRIFT 16.5\"",
+      "FR": "CANON ZLR DRIFT 16,5\"",
+      "ES": "CAÑÓN ZLR DRIFT 16,5\"",
+      "ZH": "ZLR 漂移 16.5英寸枪管",
+      "DE": "ZLR-DRIFT-16,5\"-LAUF"
+    },
+    "11.5\" SHORTLINE BARREL": {
+      "EN": "11.5\" SHORTLINE BARREL",
+      "FR": "CANON SHORTLINE 11,5\"",
+      "ES": "CAÑÓN SHORTLINE 11,5\"",
+      "ZH": "11.5英寸短线枪管",
+      "DE": "11,5\"-SHORTLINE-LAUF"
+    },
+    "18\" LE CROSSWIND": {
+      "EN": "18\" LE CROSSWIND",
+      "FR": "CANON LE CROSSWIND 18\"",
+      "ES": "CAÑÓN LE CROSSWIND 18\"",
+      "ZH": "18英寸 LE 侧风枪管",
+      "DE": "18\"-LE-CROSSWIND-LAUF"
+    },
+    "16\" HIGHMARK BARREL": {
+      "EN": "16\" HIGHMARK BARREL",
+      "FR": "CANON HIGHMARK 16\"",
+      "ES": "CAÑÓN HIGHMARK 16\"",
+      "ZH": "16英寸高标枪管",
+      "DE": "16\"-HIGHMARK-LAUF"
+    },
+    "FT CANNONADE 7\"": {
+      "EN": "FT CANNONADE 7\"",
+      "FR": "CANON FT CANNONADE 7\"",
+      "ES": "CAÑÓN FT CANNONADE 7\"",
+      "ZH": "FT 炮击 7英寸枪管",
+      "DE": "FT-CANNONADE-7\"-LAUF"
+    },
+    "MUGI NULLIFIER 482MM": {
+      "EN": "MUGI NULLIFIER 482MM",
+      "FR": "CANON MUGI NULLIFIER 482 MM",
+      "ES": "CAÑÓN MUGI NULLIFIER 482 MM",
+      "ZH": "MUGI 归零者 482毫米枪管",
+      "DE": "MUGI-NULLIFIER-482MM-LAUF"
+    },
+    "MUGI HWANDO-Z3 521MM": {
+      "EN": "MUGI HWANDO-Z3 521MM",
+      "FR": "CANON MUGI HWANDO-Z3 521 MM",
+      "ES": "CAÑÓN MUGI HWANDO-Z3 521 MM",
+      "ZH": "MUGI HWANDO-Z3 521毫米枪管",
+      "DE": "MUGI-HWANDO-Z3-521MM-LAUF"
+    },
+    "MUGI SEUNGRI-OP 609MM": {
+      "EN": "MUGI SEUNGRI-OP 609MM",
+      "FR": "CANON MUGI SEUNGRI-OP 609 MM",
+      "ES": "CAÑÓN MUGI SEUNGRI-OP 609 MM",
+      "ZH": "MUGI SEUNGRI-OP 609毫米枪管",
+      "DE": "MUGI-SEUNGRI-OP-609MM-LAUF"
+    },
+    "MUGI INGOEM 559MM": {
+      "EN": "MUGI INGOEM 559MM",
+      "FR": "CANON MUGI INGOEM 559 MM",
+      "ES": "CAÑÓN MUGI INGOEM 559 MM",
+      "ZH": "MUGI INGOEM 559毫米枪管",
+      "DE": "MUGI-INGOEM-559MM-LAUF"
+    },
+    "TT 414-R HIGHTAC": {
+      "EN": "TT 414-R HIGHTAC",
+      "FR": "CANON TT 414-R HIGHTAC",
+      "ES": "CAÑÓN TT 414-R HIGHTAC",
+      "ZH": "TT 414-R 高战术枪管",
+      "DE": "TT-414-R-HIGHTAC-LAUF"
+    },
+    "BCS-K 589MM BARREL": {
+      "EN": "BCS-K 589MM BARREL",
+      "FR": "CANON BCS-K 589 MM",
+      "ES": "CAÑÓN BCS-K 589 MM",
+      "ZH": "BCS-K 589毫米枪管",
+      "DE": "BCS-K-589MM-LAUF"
+    },
+    "HAEBANG MT-414MM": {
+      "EN": "HAEBANG MT-414MM",
+      "FR": "CANON HAEBANG MT-414 MM",
+      "ES": "CAÑÓN HAEBANG MT-414 MM",
+      "ZH": "HAEBANG MT-414毫米枪管",
+      "DE": "HAEBANG-MT-414MM-LAUF"
+    },
+    "FJX GHOSTFIRE 16.3\"": {
+      "EN": "FJX GHOSTFIRE 16.3\"",
+      "FR": "CANON FJX GHOSTFIRE 16,3\"",
+      "ES": "CAÑÓN FJX GHOSTFIRE 16,3\"",
+      "ZH": "FJX 鬼火 16.3英寸枪管",
+      "DE": "FJX-GHOSTFIRE-16,3\"-LAUF"
+    },
+    "SO PILOT-RX 11\"": {
+      "EN": "SO PILOT-RX 11\"",
+      "FR": "CANON SO PILOT-RX 11\"",
+      "ES": "CAÑÓN SO PILOT-RX 11\"",
+      "ZH": "SO 领航员-RX 11英寸枪管",
+      "DE": "SO-PILOT-RX-11\"-LAUF"
+    },
+    "EXP HASTE 8OL 14\"": {
+      "EN": "EXP HASTE 8OL 14\"",
+      "FR": "CANON EXP HASTE 8OL 14\"",
+      "ES": "CAÑÓN EXP HASTE 8OL 14\"",
+      "ZH": "EXP 疾速 8OL 14英寸枪管",
+      "DE": "EXP-HASTE-8OL-14\"-LAUF"
+    },
+    "EXP RAID TAC 18.5\"": {
+      "EN": "EXP RAID TAC 18.5\"",
+      "FR": "CANON EXP RAID TAC 18,5\"",
+      "ES": "CAÑÓN EXP RAID TAC 18,5\"",
+      "ZH": "EXP 突袭战术 18.5英寸枪管",
+      "DE": "EXP-RAID-TAC-18,5\"-LAUF"
+    },
+    "SO 898F 19\"": {
+      "EN": "SO 898F 19\"",
+      "FR": "CANON SO 898F 19\"",
+      "ES": "CAÑÓN SO 898F 19\"",
+      "ZH": "SO 898F 19英寸枪管",
+      "DE": "SO-898F-19\"-LAUF"
+    },
+    "STONEWALL-12 BARREL": {
+      "EN": "STONEWALL-12 BARREL",
+      "FR": "CANON STONEWALL-12",
+      "ES": "CAÑÓN STONEWALL-12",
+      "ZH": "石墙-12 枪管",
+      "DE": "STONEWALL-12-LAUF"
+    },
+    "GL BLOCK-12": {
+      "EN": "GL BLOCK-12",
+      "FR": "CANON GL BLOCK-12",
+      "ES": "CAÑÓN GL BLOCK-12",
+      "ZH": "GL 封锁-12 枪管",
+      "DE": "GL-BLOCK-12-LAUF"
+    },
+    "ROCKFALL-900 BARREL": {
+      "EN": "ROCKFALL-900 BARREL",
+      "FR": "CANON ROCKFALL-900",
+      "ES": "CAÑÓN ROCKFALL-900",
+      "ZH": "落石-900 枪管",
+      "DE": "ROCKFALL-900-LAUF"
+    },
+    "XRK 09-RTAC PRO": {
+      "EN": "XRK 09-RTAC PRO",
+      "FR": "CANON XRK 09-RTAC PRO",
+      "ES": "CAÑÓN XRK 09-RTAC PRO",
+      "ZH": "XRK 09-RTAC 专业版枪管",
+      "DE": "XRK-09-RTAC-PRO-LAUF"
+    },
+    "SA DMN-L 30\"": {
+      "EN": "SA DMN-L 30\"",
+      "FR": "CANON SA DMN-L 30\"",
+      "ES": "CAÑÓN SA DMN-L 30\"",
+      "ZH": "SA DMN-L 30英寸枪管",
+      "DE": "SA-DMN-L-30\"-LAUF"
+    },
+    "CRONEN DC-FORGE 40": {
+      "EN": "CRONEN DC-FORGE 40",
+      "FR": "CANON CRONEN DC-FORGE 40",
+      "ES": "CAÑÓN CRONEN DC-FORGE 40",
+      "ZH": "CRONEN DC-锻造 40 枪管",
+      "DE": "CRONEN-DC-FORGE-40-LAUF"
+    },
+    "MATUZEK S5-BRACE": {
+      "EN": "MATUZEK S5-BRACE",
+      "FR": "CANON MATUZEK S5-BRACE",
+      "ES": "CAÑÓN MATUZEK S5-BRACE",
+      "ZH": "MATUZEK S5-支架枪管",
+      "DE": "MATUZEK-S5-BRACE-LAUF"
+    },
+    "DAWNSTRIKE OP 16.5\"": {
+      "EN": "DAWNSTRIKE OP 16.5\"",
+      "FR": "CANON DAWNSTRIKE OP 16,5\"",
+      "ES": "CAÑÓN DAWNSTRIKE OP 16,5\"",
+      "ZH": "破晓行动 16.5英寸枪管",
+      "DE": "DAWNSTRIKE-OP-16,5\"-LAUF"
+    },
+    "CRONEN EAGLEHAWK 19\"": {
+      "EN": "CRONEN EAGLEHAWK 19\"",
+      "FR": "CANON CRONEN EAGLEHAWK 19\"",
+      "ES": "CAÑÓN CRONEN EAGLEHAWK 19\"",
+      "ZH": "CRONEN 鹰隼 19英寸枪管",
+      "DE": "CRONEN-EAGLEHAWK-19\"-LAUF"
+    },
+    "BRYSON LONGHORN 20\"": {
+      "EN": "BRYSON LONGHORN 20\"",
+      "FR": "CANON BRYSON LONGHORN 20\"",
+      "ES": "CAÑÓN BRYSON LONGHORN 20\"",
+      "ZH": "BRYSON 长角 20英寸枪管",
+      "DE": "BRYSON-LONGHORN-20\"-LAUF"
+    },
+    "FJX SYPHER 27\"": {
+      "EN": "FJX SYPHER 27\"",
+      "FR": "CANON FJX SYPHER 27\"",
+      "ES": "CAÑÓN FJX SYPHER 27\"",
+      "ZH": "FJX 密码 27英寸枪管",
+      "DE": "FJX-SYPHER-27\"-LAUF"
+    },
+    "ZLR MAG-Z 9\"": {
+      "EN": "ZLR MAG-Z 9\"",
+      "FR": "CANON ZLR MAG-Z 9\"",
+      "ES": "CAÑÓN ZLR MAG-Z 9\"",
+      "ZH": "ZLR MAG-Z 9英寸枪管",
+      "DE": "ZLR-MAG-Z-9\"-LAUF"
+    },
+    "RT OUTRIDE-X 8\"": {
+      "EN": "RT OUTRIDE-X 8\"",
+      "FR": "CANON RT OUTRIDE-X 8\"",
+      "ES": "CAÑÓN RT OUTRIDE-X 8\"",
+      "ZH": "RT 超越-X 8英寸枪管",
+      "DE": "RT-OUTRIDE-X-8\"-LAUF"
+    },
+    "ZLR CARBON-900": {
+      "EN": "ZLR CARBON-900",
+      "FR": "CANON ZLR CARBON-900",
+      "ES": "CAÑÓN ZLR CARBON-900",
+      "ZH": "ZLR 碳素-900 枪管",
+      "DE": "ZLR-CARBON-900-LAUF"
+    },
+    "RB-B V2 BARREL": {
+      "EN": "RB-B V2 BARREL",
+      "FR": "CANON RB-B V2",
+      "ES": "CAÑÓN RB-B V2",
+      "ZH": "RB-B V2 枪管",
+      "DE": "RB-B-V2-LAUF"
+    },
+    "V8-45 SERIES 11": {
+      "EN": "V8-45 SERIES 11",
+      "FR": "CANON V8-45 SÉRIE 11",
+      "ES": "CAÑÓN V8-45 SERIE 11",
+      "ZH": "V8-45 11系列枪管",
+      "DE": "V8-45-SERIE-11-LAUF"
+    },
+    "XRK TANGO 380 BARREL": {
+      "EN": "XRK TANGO 380 BARREL",
+      "FR": "CANON XRK TANGO 380",
+      "ES": "CAÑÓN XRK TANGO 380",
+      "ZH": "XRK 探戈 380 枪管",
+      "DE": "XRK-TANGO-380-LAUF"
+    },
+    "DS 9X18 PRO": {
+      "EN": "DS 9X18 PRO",
+      "FR": "CANON DS 9X18 PRO",
+      "ES": "CAÑÓN DS 9X18 PRO",
+      "ZH": "DS 9X18 专业版枪管",
+      "DE": "DS-9X18-PRO-LAUF"
+    },
+    "GW SENDER 500": {
+      "EN": "GW SENDER 500",
+      "FR": "CANON GW SENDER 500",
+      "ES": "CAÑÓN GW SENDER 500",
+      "ZH": "GW 发送者 500 枪管",
+      "DE": "GW-SENDER-500-LAUF"
+    },
+    "BALLISTARC DREADLINE 80": {
+      "EN": "BALLISTARC DREADLINE 80",
+      "FR": "CANON BALLISTARC DREADLINE 80",
+      "ES": "CAÑÓN BALLISTARC DREADLINE 80",
+      "ZH": "BALLISTARC 死线 80 枪管",
+      "DE": "BALLISTARC-DREADLINE-80-LAUF"
+    },
+    "TT BANSEOK-24N": {
+      "EN": "TT BANSEOK-24N",
+      "FR": "CANON TT BANSEOK-24N",
+      "ES": "CAÑÓN TT BANSEOK-24N",
+      "ZH": "TT BANSEOK-24N 枪管",
+      "DE": "TT-BANSEOK-24N-LAUF"
+    },
+    "HANBIT RDR-TIGER 50": {
+      "EN": "HANBIT RDR-TIGER 50",
+      "FR": "CANON HANBIT RDR-TIGER 50",
+      "ES": "CAÑÓN HANBIT RDR-TIGER 50",
+      "ZH": "HANBIT RDR-猛虎 50 枪管",
+      "DE": "HANBIT-RDR-TIGER-50-LAUF"
+    },
+    "HANBIT RDR-TIGER 50-XL": {
+      "EN": "HANBIT RDR-TIGER 50-XL",
+      "FR": "CANON HANBIT RDR-TIGER 50-XL",
+      "ES": "CAÑÓN HANBIT RDR-TIGER 50-XL",
+      "ZH": "HANBIT RDR-猛虎 50-XL 枪管",
+      "DE": "HANBIT-RDR-TIGER-50-XL-LAUF"
+    },
+    "HANBIT CHUMMUK-INTR": {
+      "EN": "HANBIT CHUMMUK-INTR",
+      "FR": "CANON HANBIT CHUMMUK-INTR",
+      "ES": "CAÑÓN HANBIT CHUMMUK-INTR",
+      "ZH": "HANBIT CHUMMUK-INTR 枪管",
+      "DE": "HANBIT-CHUMMUK-INTR-LAUF"
+    },
+    "MUGI HYU-90 228MM": {
+      "EN": "MUGI HYU-90 228MM",
+      "FR": "CANON MUGI HYU-90 228 MM",
+      "ES": "CAÑÓN MUGI HYU-90 228 MM",
+      "ZH": "MUGI HYU-90 228毫米枪管",
+      "DE": "MUGI-HYU-90-228MM-LAUF"
+    },
+    "DOKSA 4F 305MM": {
+      "EN": "DOKSA 4F 305MM",
+      "FR": "CANON DOKSA 4F 305 MM",
+      "ES": "CAÑÓN DOKSA 4F 305 MM",
+      "ZH": "DOKSA 4F 305毫米枪管",
+      "DE": "DOKSA-4F-305MM-LAUF"
+    },
+    "LX3-V 409MM": {
+      "EN": "LX3-V 409MM",
+      "FR": "CANON LX3-V 409 MM",
+      "ES": "CAÑÓN LX3-V 409 MM",
+      "ZH": "LX3-V 409毫米枪管",
+      "DE": "LX3-V-409MM-LAUF"
+    },
+    "EUNMIL 898 355MM": {
+      "EN": "EUNMIL 898 355MM",
+      "FR": "CANON EUNMIL 898 355 MM",
+      "ES": "CAÑÓN EUNMIL 898 355 MM",
+      "ZH": "EUNMIL 898 355毫米枪管",
+      "DE": "EUNMIL-898-355MM-LAUF"
+    },
+    "ZLR L48 SIEGE 13\"": {
+      "EN": "ZLR L48 SIEGE 13\"",
+      "FR": "CANON ZLR L48 SIEGE 13\"",
+      "ES": "CAÑÓN ZLR L48 SIEGE 13\"",
+      "ZH": "ZLR L48 围攻 13英寸枪管",
+      "DE": "ZLR-L48-SIEGE-13\"-LAUF"
+    },
+    "HAEBANG 635R-7": {
+      "EN": "HAEBANG 635R-7",
+      "FR": "CANON HAEBANG 635R-7",
+      "ES": "CAÑÓN HAEBANG 635R-7",
+      "ZH": "HAEBANG 635R-7 枪管",
+      "DE": "HAEBANG-635R-7-LAUF"
+    },
+    "ZLR 12GA PORTED 21\"": {
+      "EN": "ZLR 12GA PORTED 21\"",
+      "FR": "CANON COMPENSÉ ZLR 12GA 21\"",
+      "ES": "CAÑÓN CON COMPENSADOR ZLR 12GA 21\"",
+      "ZH": "ZLR 12号口径开孔 21英寸枪管",
+      "DE": "ZLR-12GA-PORTED-21\"-LAUF"
+    },
+    "ZLR ROGUE 90 25\"": {
+      "EN": "ZLR ROGUE 90 25\"",
+      "FR": "CANON ZLR ROGUE 90 25\"",
+      "ES": "CAÑÓN ZLR ROGUE 90 25\"",
+      "ZH": "ZLR 游侠 90 25英寸枪管",
+      "DE": "ZLR-ROGUE-90-25\"-LAUF"
+    },
+    "MUGI CHUJEOK-800": {
+      "EN": "MUGI CHUJEOK-800",
+      "FR": "CANON MUGI CHUJEOK-800",
+      "ES": "CAÑÓN MUGI CHUJEOK-800",
+      "ZH": "MUGI CHUJEOK-800 枪管",
+      "DE": "MUGI-CHUJEOK-800-LAUF"
+    },
+    "NK GANGTA-12G": {
+      "EN": "NK GANGTA-12G",
+      "FR": "CANON NK GANGTA-12G",
+      "ES": "CAÑÓN NK GANGTA-12G",
+      "ZH": "NK GANGTA-12G 枪管",
+      "DE": "NK-GANGTA-12G-LAUF"
+    },
+    "NK RETRIBUTION-X BARREL": {
+      "EN": "NK RETRIBUTION-X BARREL",
+      "FR": "CANON NK RETRIBUTION-X",
+      "ES": "CAÑÓN NK RETRIBUTION-X",
+      "ZH": "NK 报应-X 枪管",
+      "DE": "NK-RETRIBUTION-X-LAUF"
+    },
+    "FTAC MOD3-LK 15\"": {
+      "EN": "FTAC MOD3-LK 15\"",
+      "FR": "CANON FTAC MOD3-LK 15\"",
+      "ES": "CAÑÓN FTAC MOD3-LK 15\"",
+      "ZH": "FTAC MOD3-LK 15英寸枪管",
+      "DE": "FTAC-MOD3-LK-15\"-LAUF"
+    },
+    "TT SEONGUN 508MM": {
+      "EN": "TT SEONGUN 508MM",
+      "FR": "CANON TT SEONGUN 508 MM",
+      "ES": "CAÑÓN TT SEONGUN 508 MM",
+      "ZH": "TT SEONGUN 508毫米枪管",
+      "DE": "TT-SEONGUN-508MM-LAUF"
+    },
+    "TA NA-VCX 18\"": {
+      "EN": "TA NA-VCX 18\"",
+      "FR": "CANON TA NA-VCX 18\"",
+      "ES": "CAÑÓN TA NA-VCX 18\"",
+      "ZH": "TA NA-VCX 18英寸枪管",
+      "DE": "TA-NA-VCX-18\"-LAUF"
+    },
+    "TA SUSTAIN-99 20\"": {
+      "EN": "TA SUSTAIN-99 20\"",
+      "FR": "CANON TA SUSTAIN-99 20\"",
+      "ES": "CAÑÓN TA SUSTAIN-99 20\"",
+      "ZH": "TA 持续-99 20英寸枪管",
+      "DE": "TA-SUSTAIN-99-20\"-LAUF"
+    },
+    "RSS-40F 12\"": {
+      "EN": "RSS-40F 12\"",
+      "FR": "CANON RSS-40F 12\"",
+      "ES": "CAÑÓN RSS-40F 12\"",
+      "ZH": "RSS-40F 12英寸枪管",
+      "DE": "RSS-40F-12\"-LAUF"
+    },
+    "SA FIRERUSH 23.8\"": {
+      "EN": "SA FIRERUSH 23.8\"",
+      "FR": "CANON SA FIRERUSH 23,8\"",
+      "ES": "CAÑÓN SA FIRERUSH 23,8\"",
+      "ZH": "SA 火冲 23.8英寸枪管",
+      "DE": "SA-FIRERUSH-23,8\"-LAUF"
+    },
+    "HAEBANG ET-90 772MM": {
+      "EN": "HAEBANG ET-90 772MM",
+      "FR": "CANON HAEBANG ET-90 772 MM",
+      "ES": "CAÑÓN HAEBANG ET-90 772 MM",
+      "ZH": "HAEBANG ET-90 772毫米枪管",
+      "DE": "HAEBANG-ET-90-772MM-LAUF"
+    },
+    "SA SENTINEL 30.4\"": {
+      "EN": "SA SENTINEL 30.4\"",
+      "FR": "CANON SA SENTINEL 30,4\"",
+      "ES": "CAÑÓN SA SENTINEL 30,4\"",
+      "ZH": "SA 哨兵 30.4英寸枪管",
+      "DE": "SA-SENTINEL-30,4\"-LAUF"
+    },
+    "SA TRAILPOINT 16.3\"": {
+      "EN": "SA TRAILPOINT 16.3\"",
+      "FR": "CANON SA TRAILPOINT 16,3\"",
+      "ES": "CAÑÓN SA TRAILPOINT 16,3\"",
+      "ZH": "SA 踪迹点 16.3英寸枪管",
+      "DE": "SA-TRAILPOINT-16,3\"-LAUF"
+    },
+    "SA SLIPSTREAM 14.3\"": {
+      "EN": "SA SLIPSTREAM 14.3\"",
+      "FR": "CANON SA SLIPSTREAM 14,3\"",
+      "ES": "CAÑÓN SA SLIPSTREAM 14,3\"",
+      "ZH": "SA 滑流 14.3英寸枪管",
+      "DE": "SA-SLIPSTREAM-14,3\"-LAUF"
+    },
+    "EXP .388 XL 24.5\"": {
+      "EN": "EXP .388 XL 24.5\"",
+      "FR": "CANON EXP .388 XL 24,5\"",
+      "ES": "CAÑÓN EXP .388 XL 24,5\"",
+      "ZH": "EXP .388 XL 24.5英寸枪管",
+      "DE": "EXP-.388-XL-24,5\"-LAUF"
+    },
+    "SA TRIDENT 24.5\"": {
+      "EN": "SA TRIDENT 24.5\"",
+      "FR": "CANON SA TRIDENT 24,5\"",
+      "ES": "CAÑÓN SA TRIDENT 24,5\"",
+      "ZH": "SA 三叉戟 24.5英寸枪管",
+      "DE": "SA-TRIDENT-24,5\"-LAUF"
+    },
+    "BRUEN IRONHIDE 76": {
+      "EN": "BRUEN IRONHIDE 76",
+      "FR": "CANON BRUEN IRONHIDE 76",
+      "ES": "CAÑÓN BRUEN IRONHIDE 76",
+      "ZH": "BRUEN 铁皮 76 枪管",
+      "DE": "BRUEN-IRONHIDE-76-LAUF"
+    },
+    "LM CLAS 6 HBL": {
+      "EN": "LM CLAS 6 HBL",
+      "FR": "CANON LOURD LM CLAS 6",
+      "ES": "CAÑÓN PESADO LM CLAS 6",
+      "ZH": "LM CLAS 6 重型枪管",
+      "DE": "LM-CLAS-6-HBL-LAUF"
+    },
+    "BRUEN REAPER-X": {
+      "EN": "BRUEN REAPER-X",
+      "FR": "CANON BRUEN REAPER-X",
+      "ES": "CAÑÓN BRUEN REAPER-X",
+      "ZH": "BRUEN 收割者-X 枪管",
+      "DE": "BRUEN-REAPER-X-LAUF"
+    },
+    "EXP RIPPER 7.75\"": {
+      "EN": "EXP RIPPER 7.75\"",
+      "FR": "CANON EXP RIPPER 7,75\"",
+      "ES": "CAÑÓN EXP RIPPER 7,75\"",
+      "ZH": "EXP 撕裂者 7.75英寸枪管",
+      "DE": "EXP-RIPPER-7,75\"-LAUF"
+    },
+    "EXP CROSSTAC 22\"": {
+      "EN": "EXP CROSSTAC 22\"",
+      "FR": "CANON EXP CROSSTAC 22\"",
+      "ES": "CAÑÓN EXP CROSSTAC 22\"",
+      "ZH": "EXP 交叉战术 22英寸枪管",
+      "DE": "EXP-CROSSTAC-22\"-LAUF"
+    },
+    "EXP SHADOW-70 14\"": {
+      "EN": "EXP SHADOW-70 14\"",
+      "FR": "CANON EXP SHADOW-70 14\"",
+      "ES": "CAÑÓN EXP SHADOW-70 14\"",
+      "ZH": "EXP 暗影-70 14英寸枪管",
+      "DE": "EXP-SHADOW-70-14\"-LAUF"
+    },
+    "EXP FOLD-50 20\"": {
+      "EN": "EXP FOLD-50 20\"",
+      "FR": "CANON EXP FOLD-50 20\"",
+      "ES": "CAÑÓN EXP FOLD-50 20\"",
+      "ZH": "EXP 折叠-50 20英寸枪管",
+      "DE": "EXP-FOLD-50-20\"-LAUF"
+    },
+    "MOSIN S762 BARREL": {
+      "EN": "MOSIN S762 BARREL",
+      "FR": "CANON MOSIN S762",
+      "ES": "CAÑÓN MOSIN S762",
+      "ZH": "莫辛 S762 枪管",
+      "DE": "MOSIN-S762-LAUF"
+    },
+    "762 DOZOR BARREL": {
+      "EN": "762 DOZOR BARREL",
+      "FR": "CANON 762 DOZOR",
+      "ES": "CAÑÓN 762 DOZOR",
+      "ZH": "762 巡逻者枪管",
+      "DE": "762-DOZOR-LAUF"
+    },
+    "MOSIN KD25 BARREL": {
+      "EN": "MOSIN KD25 BARREL",
+      "FR": "CANON MOSIN KD25",
+      "ES": "CAÑÓN MOSIN KD25",
+      "ZH": "莫辛 KD25 枪管",
+      "DE": "MOSIN-KD25-LAUF"
+    },
+    "SA LYR-762 BARREL": {
+      "EN": "SA LYR-762 BARREL",
+      "FR": "CANON SA LYR-762",
+      "ES": "CAÑÓN SA LYR-762",
+      "ZH": "SA LYR-762 枪管",
+      "DE": "SA-LYR-762-LAUF"
+    },
+    "TT BAEM 12\"": {
+      "EN": "TT BAEM 12\"",
+      "FR": "CANON TT BAEM 12\"",
+      "ES": "CAÑÓN TT BAEM 12\"",
+      "ZH": "TT BAEM 12英寸枪管",
+      "DE": "TT-BAEM-12\"-LAUF"
+    },
+    "HAEBANG NASEON V.5 26\"": {
+      "EN": "HAEBANG NASEON V.5 26\"",
+      "FR": "CANON HAEBANG NASEON V.5 26\"",
+      "ES": "CAÑÓN HAEBANG NASEON V.5 26\"",
+      "ZH": "HAEBANG NASEON V.5 26英寸枪管",
+      "DE": "HAEBANG-NASEON-V.5-26\"-LAUF"
+    },
+    "HAEBANG RMT762 29\"": {
+      "EN": "HAEBANG RMT762 29\"",
+      "FR": "CANON HAEBANG RMT762 29\"",
+      "ES": "CAÑÓN HAEBANG RMT762 29\"",
+      "ZH": "HAEBANG RMT762 29英寸枪管",
+      "DE": "HAEBANG-RMT762-29\"-LAUF"
+    },
+    "TT X541-2 26\"": {
+      "EN": "TT X541-2 26\"",
+      "FR": "CANON TT X541-2 26\"",
+      "ES": "CAÑÓN TT X541-2 26\"",
+      "ZH": "TT X541-2 26英寸枪管",
+      "DE": "TT-X541-2-26\"-LAUF"
+    },
+    "FTAC CROSSWIND 30\"": {
+      "EN": "FTAC CROSSWIND 30\"",
+      "FR": "CANON FTAC CROSSWIND 30\"",
+      "ES": "CAÑÓN FTAC CROSSWIND 30\"",
+      "ZH": "FTAC 侧风 30英寸枪管",
+      "DE": "FTAC-CROSSWIND-30\"-LAUF"
+    },
+    "FTAC HARBINGER 45\"": {
+      "EN": "FTAC HARBINGER 45\"",
+      "FR": "CANON FTAC HARBINGER 45\"",
+      "ES": "CAÑÓN FTAC HARBINGER 45\"",
+      "ZH": "FTAC 先驱 45英寸枪管",
+      "DE": "FTAC-HARBINGER-45\"-LAUF"
+    },
+    "MATUZEK MONUMENT 32\"": {
+      "EN": "MATUZEK MONUMENT 32\"",
+      "FR": "CANON MATUZEK MONUMENT 32\"",
+      "ES": "CAÑÓN MATUZEK MONUMENT 32\"",
+      "ZH": "MATUZEK 纪念碑 32英寸枪管",
+      "DE": "MATUZEK-MONUMENT-32\"-LAUF"
+    },
+    "S50-SB GEN.2 22\"": {
+      "EN": "S50-SB GEN.2 22\"",
+      "FR": "CANON S50-SB GEN.2 22\"",
+      "ES": "CAÑÓN S50-SB GEN.2 22\"",
+      "ZH": "S50-SB 2代 22英寸枪管",
+      "DE": "S50-SB-GEN.2-22\"-LAUF"
+    },
+    "TV ICARUS 50 24.5\"": {
+      "EN": "TV ICARUS 50 24.5\"",
+      "FR": "CANON TV ICARUS 50 24,5\"",
+      "ES": "CAÑÓN TV ICARUS 50 24,5\"",
+      "ZH": "TV 伊卡洛斯 50 24.5英寸枪管",
+      "DE": "TV-ICARUS-50-24,5\"-LAUF"
+    },
+    "MR50 TYRANT 29\"": {
+      "EN": "MR50 TYRANT 29\"",
+      "FR": "CANON MR50 TYRANT 29\"",
+      "ES": "CAÑÓN MR50 TYRANT 29\"",
+      "ZH": "MR50 暴君 29英寸枪管",
+      "DE": "MR50-TYRANT-29\"-LAUF"
+    },
+    "TV GUARDDOG 50CAL 27\"": {
+      "EN": "TV GUARDDOG 50CAL 27\"",
+      "FR": "CANON TV GUARDDOG 50CAL 27\"",
+      "ES": "CAÑÓN TV GUARDDOG 50CAL 27\"",
+      "ZH": "TV 护卫犬 .50口径 27英寸枪管",
+      "DE": "TV-GUARDDOG-50CAL-27\"-LAUF"
+    },
+    "HANBIT SK ELITE 9": {
+      "EN": "HANBIT SK ELITE 9",
+      "FR": "CANON HANBIT SK ELITE 9",
+      "ES": "CAÑÓN HANBIT SK ELITE 9",
+      "ZH": "HANBIT SK 精英 9 枪管",
+      "DE": "HANBIT-SK-ELITE-9-LAUF"
+    },
+    "TT CP-MM BARREL": {
+      "EN": "TT CP-MM BARREL",
+      "FR": "CANON TT CP-MM",
+      "ES": "CAÑÓN TT CP-MM",
+      "ZH": "TT CP-MM 枪管",
+      "DE": "TT-CP-MM-LAUF"
+    },
+    "XRK VANTAGE BARREL": {
+      "EN": "XRK VANTAGE BARREL",
+      "FR": "CANON XRK VANTAGE",
+      "ES": "CAÑÓN XRK VANTAGE",
+      "ZH": "XRK 优势枪管",
+      "DE": "XRK-VANTAGE-LAUF"
+    },
+    "SA OMNI 5.5\"": {
+      "EN": "SA OMNI 5.5\"",
+      "FR": "CANON SA OMNI 5,5\"",
+      "ES": "CAÑÓN SA OMNI 5,5\"",
+      "ZH": "SA 全能 5.5英寸枪管",
+      "DE": "SA-OMNI-5,5\"-LAUF"
+    },
+    "BALLISTARC GMA6 6\"": {
+      "EN": "BALLISTARC GMA6 6\"",
+      "FR": "CANON BALLISTARC GMA6 6\"",
+      "ES": "CAÑÓN BALLISTARC GMA6 6\"",
+      "ZH": "BALLISTARC GMA6 6英寸枪管",
+      "DE": "BALLISTARC-GMA6-6\"-LAUF"
+    },
+    "XRK DOC-40 6\"": {
+      "EN": "XRK DOC-40 6\"",
+      "FR": "CANON XRK DOC-40 6\"",
+      "ES": "CAÑÓN XRK DOC-40 6\"",
+      "ZH": "XRK DOC-40 6英寸枪管",
+      "DE": "XRK-DOC-40-6\"-LAUF"
+    },
+    "TA WARLORD": {
+      "EN": "TA WARLORD",
+      "FR": "CANON TA WARLORD",
+      "ES": "CAÑÓN TA WARLORD",
+      "ZH": "TA 军阀枪管",
+      "DE": "TA-WARLORD-LAUF"
+    },
+    "FT RECKONER": {
+      "EN": "FT RECKONER",
+      "FR": "CANON FT RECKONER",
+      "ES": "CAÑÓN FT RECKONER",
+      "ZH": "FT 清算者枪管",
+      "DE": "FT-RECKONER-LAUF"
+    },
+    "MATUZEK MONARCH": {
+      "EN": "MATUZEK MONARCH",
+      "FR": "CANON MATUZEK MONARCH",
+      "ES": "CAÑÓN MATUZEK MONARCH",
+      "ZH": "MATUZEK 君主枪管",
+      "DE": "MATUZEK-MONARCH-LAUF"
+    },
+    "BRYSON SNUB 2\"": {
+      "EN": "BRYSON SNUB 2\"",
+      "FR": "CANON COURT BRYSON 2\"",
+      "ES": "CAÑÓN CHATO BRYSON 2\"",
+      "ZH": "BRYSON 短鼻 2英寸枪管",
+      "DE": "BRYSON-SNUB-2\"-LAUF"
+    },
+    "MATUZEK DEPUTY 3.5\"": {
+      "EN": "MATUZEK DEPUTY 3.5\"",
+      "FR": "CANON MATUZEK DEPUTY 3,5\"",
+      "ES": "CAÑÓN MATUZEK DEPUTY 3,5\"",
+      "ZH": "MATUZEK 副警长 3.5英寸枪管",
+      "DE": "MATUZEK-DEPUTY-3,5\"-LAUF"
+    },
+    "XRK GREYWOLF 7.5\"": {
+      "EN": "XRK GREYWOLF 7.5\"",
+      "FR": "CANON XRK GREYWOLF 7,5\"",
+      "ES": "CAÑÓN XRK GREYWOLF 7,5\"",
+      "ZH": "XRK 灰狼 7.5英寸枪管",
+      "DE": "XRK-GREYWOLF-7,5\"-LAUF"
+    },
+    "RG5 HARK 10\"": {
+      "EN": "RG5 HARK 10\"",
+      "FR": "CANON RG5 HARK 10\"",
+      "ES": "CAÑÓN RG5 HARK 10\"",
+      "ZH": "RG5 聆听 10英寸枪管",
+      "DE": "RG5-HARK-10\"-LAUF"
+    },
+    "GKL-700 14\"": {
+      "EN": "GKL-700 14\"",
+      "FR": "CANON GKL-700 14\"",
+      "ES": "CAÑÓN GKL-700 14\"",
+      "ZH": "GKL-700 14英寸枪管",
+      "DE": "GKL-700-14\"-LAUF"
+    },
+    "IO-556 TAC 18\"": {
+      "EN": "IO-556 TAC 18\"",
+      "FR": "CANON IO-556 TAC 18\"",
+      "ES": "CAÑÓN IO-556 TAC 18\"",
+      "ZH": "IO-556 战术 18英寸枪管",
+      "DE": "IO-556-TAC-18\"-LAUF"
+    },
+    "HANBIT COMBAT-S 264MM": {
+      "EN": "HANBIT COMBAT-S 264MM",
+      "FR": "CANON HANBIT COMBAT-S 264 MM",
+      "ES": "CAÑÓN HANBIT COMBAT-S 264 MM",
+      "ZH": "HANBIT COMBAT-S 264毫米枪管",
+      "DE": "HANBIT-COMBAT-S-264MM-LAUF"
+    },
+    "SA K556 16\"": {
+      "EN": "SA K556 16\"",
+      "FR": "CANON SA K556 16\"",
+      "ES": "CAÑÓN SA K556 16\"",
+      "ZH": "SA K556 16英寸枪管",
+      "DE": "SA-K556-16\"-LAUF"
+    },
+    "SA H86 465MM": {
+      "EN": "SA H86 465MM",
+      "FR": "CANON SA H86 465 MM",
+      "ES": "CAÑÓN SA H86 465 MM",
+      "ZH": "SA H86 465毫米枪管",
+      "DE": "SA-H86-465MM-LAUF"
+    },
+    "HANBIT RK8 406MM": {
+      "EN": "HANBIT RK8 406MM",
+      "FR": "CANON HANBIT RK8 406 MM",
+      "ES": "CAÑÓN HANBIT RK8 406 MM",
+      "ZH": "HANBIT RK8 406毫米枪管",
+      "DE": "HANBIT-RK8-406MM-LAUF"
+    },
+    "HANBIT LIGHTNING-7 465MM": {
+      "EN": "HANBIT LIGHTNING-7 465MM",
+      "FR": "CANON HANBIT LIGHTNING-7 465 MM",
+      "ES": "CAÑÓN HANBIT LIGHTNING-7 465 MM",
+      "ZH": "HANBIT 闪电-7 465毫米枪管",
+      "DE": "HANBIT-LIGHTNING-7-465MM-LAUF"
+    },
+    "HAN 86 SILENCED 413MM": {
+      "EN": "HAN 86 SILENCED 413MM",
+      "FR": "CANON SILENCIEUX HAN 86 413 MM",
+      "ES": "CAÑÓN SILENCIADO HAN 86 413 MM",
+      "ZH": "HAN 86 消音413毫米枪管",
+      "DE": "SCHALLGEDÄMPFTER HAN-86-413MM-LAUF"
+    },
+    "ZLR DRIFT 16.5\"": {
+      "EN": "ZLR DRIFT 16.5\"",
+      "FR": "CANON ZLR DRIFT 16,5\"",
+      "ES": "CAÑÓN ZLR DRIFT 16,5\"",
+      "ZH": "ZLR 漂移 16.5英寸枪管",
+      "DE": "ZLR-DRIFT-16,5\"-LAUF"
+    },
+    "11.5\" SHORTLINE BARREL": {
+      "EN": "11.5\" SHORTLINE BARREL",
+      "FR": "CANON SHORTLINE 11,5\"",
+      "ES": "CAÑÓN SHORTLINE 11,5\"",
+      "ZH": "11.5英寸短线枪管",
+      "DE": "11,5\"-SHORTLINE-LAUF"
+    },
+    "18\" LE CROSSWIND": {
+      "EN": "18\" LE CROSSWIND",
+      "FR": "CANON LE CROSSWIND 18\"",
+      "ES": "CAÑÓN LE CROSSWIND 18\"",
+      "ZH": "18英寸 LE 侧风枪管",
+      "DE": "18\"-LE-CROSSWIND-LAUF"
+    },
+    "16\" HIGHMARK BARREL": {
+      "EN": "16\" HIGHMARK BARREL",
+      "FR": "CANON HIGHMARK 16\"",
+      "ES": "CAÑÓN HIGHMARK 16\"",
+      "ZH": "16英寸高标枪管",
+      "DE": "16\"-HIGHMARK-LAUF"
+    },
+    "FT CANNONADE 7\"": {
+      "EN": "FT CANNONADE 7\"",
+      "FR": "CANON FT CANNONADE 7\"",
+      "ES": "CAÑÓN FT CANNONADE 7\"",
+      "ZH": "FT 炮击 7英寸枪管",
+      "DE": "FT-CANNONADE-7\"-LAUF"
+    },
+    "MUGI NULLIFIER 482MM": {
+      "EN": "MUGI NULLIFIER 482MM",
+      "FR": "CANON MUGI NULLIFIER 482 MM",
+      "ES": "CAÑÓN MUGI NULLIFIER 482 MM",
+      "ZH": "MUGI 归零者 482毫米枪管",
+      "DE": "MUGI-NULLIFIER-482MM-LAUF"
+    },
+    "MUGI HWANDO-Z3 521MM": {
+      "EN": "MUGI HWANDO-Z3 521MM",
+      "FR": "CANON MUGI HWANDO-Z3 521 MM",
+      "ES": "CAÑÓN MUGI HWANDO-Z3 521 MM",
+      "ZH": "MUGI HWANDO-Z3 521毫米枪管",
+      "DE": "MUGI-HWANDO-Z3-521MM-LAUF"
+    },
+    "MUGI SEUNGRI-OP 609MM": {
+      "EN": "MUGI SEUNGRI-OP 609MM",
+      "FR": "CANON MUGI SEUNGRI-OP 609 MM",
+      "ES": "CAÑÓN MUGI SEUNGRI-OP 609 MM",
+      "ZH": "MUGI SEUNGRI-OP 609毫米枪管",
+      "DE": "MUGI-SEUNGRI-OP-609MM-LAUF"
+    },
+    "MUGI INGOEM 559MM": {
+      "EN": "MUGI INGOEM 559MM",
+      "FR": "CANON MUGI INGOEM 559 MM",
+      "ES": "CAÑÓN MUGI INGOEM 559 MM",
+      "ZH": "MUGI INGOEM 559毫米枪管",
+      "DE": "MUGI-INGOEM-559MM-LAUF"
+    },
+    "TT 414-R HIGHTAC": {
+      "EN": "TT 414-R HIGHTAC",
+      "FR": "CANON TT 414-R HIGHTAC",
+      "ES": "CAÑÓN TT 414-R HIGHTAC",
+      "ZH": "TT 414-R 高战术枪管",
+      "DE": "TT-414-R-HIGHTAC-LAUF"
+    },
+    "BCS-K 589MM BARREL": {
+      "EN": "BCS-K 589MM BARREL",
+      "FR": "CANON BCS-K 589 MM",
+      "ES": "CAÑÓN BCS-K 589 MM",
+      "ZH": "BCS-K 589毫米枪管",
+      "DE": "BCS-K-589MM-LAUF"
+    },
+    "HAEBANG MT-414MM": {
+      "EN": "HAEBANG MT-414MM",
+      "FR": "CANON HAEBANG MT-414 MM",
+      "ES": "CAÑÓN HAEBANG MT-414 MM",
+      "ZH": "HAEBANG MT-414毫米枪管",
+      "DE": "HAEBANG-MT-414MM-LAUF"
+    },
+    "FJX GHOSTFIRE 16.3\"": {
+      "EN": "FJX GHOSTFIRE 16.3\"",
+      "FR": "CANON FJX GHOSTFIRE 16,3\"",
+      "ES": "CAÑÓN FJX GHOSTFIRE 16,3\"",
+      "ZH": "FJX 鬼火 16.3英寸枪管",
+      "DE": "FJX-GHOSTFIRE-16,3\"-LAUF"
+    },
+    "SO PILOT-RX 11\"": {
+      "EN": "SO PILOT-RX 11\"",
+      "FR": "CANON SO PILOT-RX 11\"",
+      "ES": "CAÑÓN SO PILOT-RX 11\"",
+      "ZH": "SO 领航员-RX 11英寸枪管",
+      "DE": "SO-PILOT-RX-11\"-LAUF"
+    },
+    "EXP HASTE 8OL 14\"": {
+      "EN": "EXP HASTE 8OL 14\"",
+      "FR": "CANON EXP HASTE 8OL 14\"",
+      "ES": "CAÑÓN EXP HASTE 8OL 14\"",
+      "ZH": "EXP 疾速 8OL 14英寸枪管",
+      "DE": "EXP-HASTE-8OL-14\"-LAUF"
+    },
+    "EXP RAID TAC 18.5\"": {
+      "EN": "EXP RAID TAC 18.5\"",
+      "FR": "CANON EXP RAID TAC 18,5\"",
+      "ES": "CAÑÓN EXP RAID TAC 18,5\"",
+      "ZH": "EXP 突袭战术 18.5英寸枪管",
+      "DE": "EXP-RAID-TAC-18,5\"-LAUF"
+    },
+    "SO 898F 19\"": {
+      "EN": "SO 898F 19\"",
+      "FR": "CANON SO 898F 19\"",
+      "ES": "CAÑÓN SO 898F 19\"",
+      "ZH": "SO 898F 19英寸枪管",
+      "DE": "SO-898F-19\"-LAUF"
+    },
+    "STONEWALL-12 BARREL": {
+      "EN": "STONEWALL-12 BARREL",
+      "FR": "CANON STONEWALL-12",
+      "ES": "CAÑÓN STONEWALL-12",
+      "ZH": "石墙-12 枪管",
+      "DE": "STONEWALL-12-LAUF"
+    },
+    "GL BLOCK-12": {
+      "EN": "GL BLOCK-12",
+      "FR": "CANON GL BLOCK-12",
+      "ES": "CAÑÓN GL BLOCK-12",
+      "ZH": "GL 封锁-12 枪管",
+      "DE": "GL-BLOCK-12-LAUF"
+    },
+    "ROCKFALL-900 BARREL": {
+      "EN": "ROCKFALL-900 BARREL",
+      "FR": "CANON ROCKFALL-900",
+      "ES": "CAÑÓN ROCKFALL-900",
+      "ZH": "落石-900 枪管",
+      "DE": "ROCKFALL-900-LAUF"
+    },
+    "XRK 09-RTAC PRO": {
+      "EN": "XRK 09-RTAC PRO",
+      "FR": "CANON XRK 09-RTAC PRO",
+      "ES": "CAÑÓN XRK 09-RTAC PRO",
+      "ZH": "XRK 09-RTAC 专业版枪管",
+      "DE": "XRK-09-RTAC-PRO-LAUF"
+    },
+    "SA DMN-L 30\"": {
+      "EN": "SA DMN-L 30\"",
+      "FR": "CANON SA DMN-L 30\"",
+      "ES": "CAÑÓN SA DMN-L 30\"",
+      "ZH": "SA DMN-L 30英寸枪管",
+      "DE": "SA-DMN-L-30\"-LAUF"
+    },
+    "CRONEN DC-FORGE 40": {
+      "EN": "CRONEN DC-FORGE 40",
+      "FR": "CANON CRONEN DC-FORGE 40",
+      "ES": "CAÑÓN CRONEN DC-FORGE 40",
+      "ZH": "CRONEN DC-锻造 40 枪管",
+      "DE": "CRONEN-DC-FORGE-40-LAUF"
+    },
+    "MATUZEK S5-BRACE": {
+      "EN": "MATUZEK S5-BRACE",
+      "FR": "CANON MATUZEK S5-BRACE",
+      "ES": "CAÑÓN MATUZEK S5-BRACE",
+      "ZH": "MATUZEK S5-支架枪管",
+      "DE": "MATUZEK-S5-BRACE-LAUF"
+    },
+    "DAWNSTRIKE OP 16.5\"": {
+      "EN": "DAWNSTRIKE OP 16.5\"",
+      "FR": "CANON DAWNSTRIKE OP 16,5\"",
+      "ES": "CAÑÓN DAWNSTRIKE OP 16,5\"",
+      "ZH": "破晓行动 16.5英寸枪管",
+      "DE": "DAWNSTRIKE-OP-16,5\"-LAUF"
+    },
+    "CRONEN EAGLEHAWK 19\"": {
+      "EN": "CRONEN EAGLEHAWK 19\"",
+      "FR": "CANON CRONEN EAGLEHAWK 19\"",
+      "ES": "CAÑÓN CRONEN EAGLEHAWK 19\"",
+      "ZH": "CRONEN 鹰隼 19英寸枪管",
+      "DE": "CRONEN-EAGLEHAWK-19\"-LAUF"
+    },
+    "BRYSON LONGHORN 20\"": {
+      "EN": "BRYSON LONGHORN 20\"",
+      "FR": "CANON BRYSON LONGHORN 20\"",
+      "ES": "CAÑÓN BRYSON LONGHORN 20\"",
+      "ZH": "BRYSON 长角 20英寸枪管",
+      "DE": "BRYSON-LONGHORN-20\"-LAUF"
+    },
+    "FJX SYPHER 27\"": {
+      "EN": "FJX SYPHER 27\"",
+      "FR": "CANON FJX SYPHER 27\"",
+      "ES": "CAÑÓN FJX SYPHER 27\"",
+      "ZH": "FJX 密码 27英寸枪管",
+      "DE": "FJX-SYPHER-27\"-LAUF"
+    },
+    "ZLR MAG-Z 9\"": {
+      "EN": "ZLR MAG-Z 9\"",
+      "FR": "CANON ZLR MAG-Z 9\"",
+      "ES": "CAÑÓN ZLR MAG-Z 9\"",
+      "ZH": "ZLR MAG-Z 9英寸枪管",
+      "DE": "ZLR-MAG-Z-9\"-LAUF"
+    },
+    "RT OUTRIDE-X 8\"": {
+      "EN": "RT OUTRIDE-X 8\"",
+      "FR": "CANON RT OUTRIDE-X 8\"",
+      "ES": "CAÑÓN RT OUTRIDE-X 8\"",
+      "ZH": "RT 超越-X 8英寸枪管",
+      "DE": "RT-OUTRIDE-X-8\"-LAUF"
+    },
+    "ZLR CARBON-900": {
+      "EN": "ZLR CARBON-900",
+      "FR": "CANON ZLR CARBON-900",
+      "ES": "CAÑÓN ZLR CARBON-900",
+      "ZH": "ZLR 碳素-900 枪管",
+      "DE": "ZLR-CARBON-900-LAUF"
+    },
+    "RB-B V2 BARREL": {
+      "EN": "RB-B V2 BARREL",
+      "FR": "CANON RB-B V2",
+      "ES": "CAÑÓN RB-B V2",
+      "ZH": "RB-B V2 枪管",
+      "DE": "RB-B-V2-LAUF"
+    },
+    "V8-45 SERIES 11": {
+      "EN": "V8-45 SERIES 11",
+      "FR": "CANON V8-45 SÉRIE 11",
+      "ES": "CAÑÓN V8-45 SERIE 11",
+      "ZH": "V8-45 11系列枪管",
+      "DE": "V8-45-SERIE-11-LAUF"
+    },
+    "XRK TANGO 380 BARREL": {
+      "EN": "XRK TANGO 380 BARREL",
+      "FR": "CANON XRK TANGO 380",
+      "ES": "CAÑÓN XRK TANGO 380",
+      "ZH": "XRK 探戈 380 枪管",
+      "DE": "XRK-TANGO-380-LAUF"
+    },
+    "DS 9X18 PRO": {
+      "EN": "DS 9X18 PRO",
+      "FR": "CANON DS 9X18 PRO",
+      "ES": "CAÑÓN DS 9X18 PRO",
+      "ZH": "DS 9X18 专业版枪管",
+      "DE": "DS-9X18-PRO-LAUF"
+    },
+    "GW SENDER 500": {
+      "EN": "GW SENDER 500",
+      "FR": "CANON GW SENDER 500",
+      "ES": "CAÑÓN GW SENDER 500",
+      "ZH": "GW 发送者 500 枪管",
+      "DE": "GW-SENDER-500-LAUF"
+    },
+    "BALLISTARC DREADLINE 80": {
+      "EN": "BALLISTARC DREADLINE 80",
+      "FR": "CANON BALLISTARC DREADLINE 80",
+      "ES": "CAÑÓN BALLISTARC DREADLINE 80",
+      "ZH": "BALLISTARC 死线 80 枪管",
+      "DE": "BALLISTARC-DREADLINE-80-LAUF"
+    },
+    "TT BANSEOK-24N": {
+      "EN": "TT BANSEOK-24N",
+      "FR": "CANON TT BANSEOK-24N",
+      "ES": "CAÑÓN TT BANSEOK-24N",
+      "ZH": "TT BANSEOK-24N 枪管",
+      "DE": "TT-BANSEOK-24N-LAUF"
+    },
+    "HANBIT RDR-TIGER 50": {
+      "EN": "HANBIT RDR-TIGER 50",
+      "FR": "CANON HANBIT RDR-TIGER 50",
+      "ES": "CAÑÓN HANBIT RDR-TIGER 50",
+      "ZH": "HANBIT RDR-猛虎 50 枪管",
+      "DE": "HANBIT-RDR-TIGER-50-LAUF"
+    },
+    "HANBIT RDR-TIGER 50-XL": {
+      "EN": "HANBIT RDR-TIGER 50-XL",
+      "FR": "CANON HANBIT RDR-TIGER 50-XL",
+      "ES": "CAÑÓN HANBIT RDR-TIGER 50-XL",
+      "ZH": "HANBIT RDR-猛虎 50-XL 枪管",
+      "DE": "HANBIT-RDR-TIGER-50-XL-LAUF"
+    },
+    "HANBIT CHUMMUK-INTR": {
+      "EN": "HANBIT CHUMMUK-INTR",
+      "FR": "CANON HANBIT CHUMMUK-INTR",
+      "ES": "CAÑÓN HANBIT CHUMMUK-INTR",
+      "ZH": "HANBIT CHUMMUK-INTR 枪管",
+      "DE": "HANBIT-CHUMMUK-INTR-LAUF"
+    },
+    "MUGI HYU-90 228MM": {
+      "EN": "MUGI HYU-90 228MM",
+      "FR": "CANON MUGI HYU-90 228 MM",
+      "ES": "CAÑÓN MUGI HYU-90 228 MM",
+      "ZH": "MUGI HYU-90 228毫米枪管",
+      "DE": "MUGI-HYU-90-228MM-LAUF"
+    },
+    "DOKSA 4F 305MM": {
+      "EN": "DOKSA 4F 305MM",
+      "FR": "CANON DOKSA 4F 305 MM",
+      "ES": "CAÑÓN DOKSA 4F 305 MM",
+      "ZH": "DOKSA 4F 305毫米枪管",
+      "DE": "DOKSA-4F-305MM-LAUF"
+    },
+    "LX3-V 409MM": {
+      "EN": "LX3-V 409MM",
+      "FR": "CANON LX3-V 409 MM",
+      "ES": "CAÑÓN LX3-V 409 MM",
+      "ZH": "LX3-V 409毫米枪管",
+      "DE": "LX3-V-409MM-LAUF"
+    },
+    "EUNMIL 898 355MM": {
+      "EN": "EUNMIL 898 355MM",
+      "FR": "CANON EUNMIL 898 355 MM",
+      "ES": "CAÑÓN EUNMIL 898 355 MM",
+      "ZH": "EUNMIL 898 355毫米枪管",
+      "DE": "EUNMIL-898-355MM-LAUF"
+    },
+    "ZLR L48 SIEGE 13\"": {
+      "EN": "ZLR L48 SIEGE 13\"",
+      "FR": "CANON ZLR L48 SIEGE 13\"",
+      "ES": "CAÑÓN ZLR L48 SIEGE 13\"",
+      "ZH": "ZLR L48 围攻 13英寸枪管",
+      "DE": "ZLR-L48-SIEGE-13\"-LAUF"
+    },
+    "HAEBANG 635R-7": {
+      "EN": "HAEBANG 635R-7",
+      "FR": "CANON HAEBANG 635R-7",
+      "ES": "CAÑÓN HAEBANG 635R-7",
+      "ZH": "HAEBANG 635R-7 枪管",
+      "DE": "HAEBANG-635R-7-LAUF"
+    },
+    "ZLR 12GA PORTED 21\"": {
+      "EN": "ZLR 12GA PORTED 21\"",
+      "FR": "CANON COMPENSÉ ZLR 12GA 21\"",
+      "ES": "CAÑÓN CON COMPENSADOR ZLR 12GA 21\"",
+      "ZH": "ZLR 12号口径开孔 21英寸枪管",
+      "DE": "ZLR-12GA-PORTED-21\"-LAUF"
+    },
+    "ZLR ROGUE 90 25\"": {
+      "EN": "ZLR ROGUE 90 25\"",
+      "FR": "CANON ZLR ROGUE 90 25\"",
+      "ES": "CAÑÓN ZLR ROGUE 90 25\"",
+      "ZH": "ZLR 游侠 90 25英寸枪管",
+      "DE": "ZLR-ROGUE-90-25\"-LAUF"
+    },
+    "MUGI CHUJEOK-800": {
+      "EN": "MUGI CHUJEOK-800",
+      "FR": "CANON MUGI CHUJEOK-800",
+      "ES": "CAÑÓN MUGI CHUJEOK-800",
+      "ZH": "MUGI CHUJEOK-800 枪管",
+      "DE": "MUGI-CHUJEOK-800-LAUF"
+    },
+    "NK GANGTA-12G": {
+      "EN": "NK GANGTA-12G",
+      "FR": "CANON NK GANGTA-12G",
+      "ES": "CAÑÓN NK GANGTA-12G",
+      "ZH": "NK GANGTA-12G 枪管",
+      "DE": "NK-GANGTA-12G-LAUF"
+    },
+    "NK RETRIBUTION-X BARREL": {
+      "EN": "NK RETRIBUTION-X BARREL",
+      "FR": "CANON NK RETRIBUTION-X",
+      "ES": "CAÑÓN NK RETRIBUTION-X",
+      "ZH": "NK 报应-X 枪管",
+      "DE": "NK-RETRIBUTION-X-LAUF"
+    },
+    "FTAC MOD3-LK 15\"": {
+      "EN": "FTAC MOD3-LK 15\"",
+      "FR": "CANON FTAC MOD3-LK 15\"",
+      "ES": "CAÑÓN FTAC MOD3-LK 15\"",
+      "ZH": "FTAC MOD3-LK 15英寸枪管",
+      "DE": "FTAC-MOD3-LK-15\"-LAUF"
+    },
+    "TT SEONGUN 508MM": {
+      "EN": "TT SEONGUN 508MM",
+      "FR": "CANON TT SEONGUN 508 MM",
+      "ES": "CAÑÓN TT SEONGUN 508 MM",
+      "ZH": "TT SEONGUN 508毫米枪管",
+      "DE": "TT-SEONGUN-508MM-LAUF"
+    },
+    "TA NA-VCX 18\"": {
+      "EN": "TA NA-VCX 18\"",
+      "FR": "CANON TA NA-VCX 18\"",
+      "ES": "CAÑÓN TA NA-VCX 18\"",
+      "ZH": "TA NA-VCX 18英寸枪管",
+      "DE": "TA-NA-VCX-18\"-LAUF"
+    },
+    "TA SUSTAIN-99 20\"": {
+      "EN": "TA SUSTAIN-99 20\"",
+      "FR": "CANON TA SUSTAIN-99 20\"",
+      "ES": "CAÑÓN TA SUSTAIN-99 20\"",
+      "ZH": "TA 持续-99 20英寸枪管",
+      "DE": "TA-SUSTAIN-99-20\"-LAUF"
+    },
+    "RSS-40F 12\"": {
+      "EN": "RSS-40F 12\"",
+      "FR": "CANON RSS-40F 12\"",
+      "ES": "CAÑÓN RSS-40F 12\"",
+      "ZH": "RSS-40F 12英寸枪管",
+      "DE": "RSS-40F-12\"-LAUF"
+    },
+    "SA FIRERUSH 23.8\"": {
+      "EN": "SA FIRERUSH 23.8\"",
+      "FR": "CANON SA FIRERUSH 23,8\"",
+      "ES": "CAÑÓN SA FIRERUSH 23,8\"",
+      "ZH": "SA 火冲 23.8英寸枪管",
+      "DE": "SA-FIRERUSH-23,8\"-LAUF"
+    },
+    "HAEBANG ET-90 772MM": {
+      "EN": "HAEBANG ET-90 772MM",
+      "FR": "CANON HAEBANG ET-90 772 MM",
+      "ES": "CAÑÓN HAEBANG ET-90 772 MM",
+      "ZH": "HAEBANG ET-90 772毫米枪管",
+      "DE": "HAEBANG-ET-90-772MM-LAUF"
+    },
+    "SA SENTINEL 30.4\"": {
+      "EN": "SA SENTINEL 30.4\"",
+      "FR": "CANON SA SENTINEL 30,4\"",
+      "ES": "CAÑÓN SA SENTINEL 30,4\"",
+      "ZH": "SA 哨兵 30.4英寸枪管",
+      "DE": "SA-SENTINEL-30,4\"-LAUF"
+    },
+    "SA TRAILPOINT 16.3\"": {
+      "EN": "SA TRAILPOINT 16.3\"",
+      "FR": "CANON SA TRAILPOINT 16,3\"",
+      "ES": "CAÑÓN SA TRAILPOINT 16,3\"",
+      "ZH": "SA 踪迹点 16.3英寸枪管",
+      "DE": "SA-TRAILPOINT-16,3\"-LAUF"
+    },
+    "SA SLIPSTREAM 14.3\"": {
+      "EN": "SA SLIPSTREAM 14.3\"",
+      "FR": "CANON SA SLIPSTREAM 14,3\"",
+      "ES": "CAÑÓN SA SLIPSTREAM 14,3\"",
+      "ZH": "SA 滑流 14.3英寸枪管",
+      "DE": "SA-SLIPSTREAM-14,3\"-LAUF"
+    },
+    "EXP .388 XL 24.5\"": {
+      "EN": "EXP .388 XL 24.5\"",
+      "FR": "CANON EXP .388 XL 24,5\"",
+      "ES": "CAÑÓN EXP .388 XL 24,5\"",
+      "ZH": "EXP .388 XL 24.5英寸枪管",
+      "DE": "EXP-.388-XL-24,5\"-LAUF"
+    },
+    "SA TRIDENT 24.5\"": {
+      "EN": "SA TRIDENT 24.5\"",
+      "FR": "CANON SA TRIDENT 24,5\"",
+      "ES": "CAÑÓN SA TRIDENT 24,5\"",
+      "ZH": "SA 三叉戟 24.5英寸枪管",
+      "DE": "SA-TRIDENT-24,5\"-LAUF"
+    },
+    "BRUEN IRONHIDE 76": {
+      "EN": "BRUEN IRONHIDE 76",
+      "FR": "CANON BRUEN IRONHIDE 76",
+      "ES": "CAÑÓN BRUEN IRONHIDE 76",
+      "ZH": "BRUEN 铁皮 76 枪管",
+      "DE": "BRUEN-IRONHIDE-76-LAUF"
+    },
+    "LM CLAS 6 HBL": {
+      "EN": "LM CLAS 6 HBL",
+      "FR": "CANON LOURD LM CLAS 6",
+      "ES": "CAÑÓN PESADO LM CLAS 6",
+      "ZH": "LM CLAS 6 重型枪管",
+      "DE": "LM-CLAS-6-HBL-LAUF"
+    },
+    "BRUEN REAPER-X": {
+      "EN": "BRUEN REAPER-X",
+      "FR": "CANON BRUEN REAPER-X",
+      "ES": "CAÑÓN BRUEN REAPER-X",
+      "ZH": "BRUEN 收割者-X 枪管",
+      "DE": "BRUEN-REAPER-X-LAUF"
+    },
+    "EXP RIPPER 7.75\"": {
+      "EN": "EXP RIPPER 7.75\"",
+      "FR": "CANON EXP RIPPER 7,75\"",
+      "ES": "CAÑÓN EXP RIPPER 7,75\"",
+      "ZH": "EXP 撕裂者 7.75英寸枪管",
+      "DE": "EXP-RIPPER-7,75\"-LAUF"
+    },
+    "EXP CROSSTAC 22\"": {
+      "EN": "EXP CROSSTAC 22\"",
+      "FR": "CANON EXP CROSSTAC 22\"",
+      "ES": "CAÑÓN EXP CROSSTAC 22\"",
+      "ZH": "EXP 交叉战术 22英寸枪管",
+      "DE": "EXP-CROSSTAC-22\"-LAUF"
+    },
+    "EXP SHADOW-70 14\"": {
+      "EN": "EXP SHADOW-70 14\"",
+      "FR": "CANON EXP SHADOW-70 14\"",
+      "ES": "CAÑÓN EXP SHADOW-70 14\"",
+      "ZH": "EXP 暗影-70 14英寸枪管",
+      "DE": "EXP-SHADOW-70-14\"-LAUF"
+    },
+    "EXP FOLD-50 20\"": {
+      "EN": "EXP FOLD-50 20\"",
+      "FR": "CANON EXP FOLD-50 20\"",
+      "ES": "CAÑÓN EXP FOLD-50 20\"",
+      "ZH": "EXP 折叠-50 20英寸枪管",
+      "DE": "EXP-FOLD-50-20\"-LAUF"
+    },
+    "MOSIN S762 BARREL": {
+      "EN": "MOSIN S762 BARREL",
+      "FR": "CANON MOSIN S762",
+      "ES": "CAÑÓN MOSIN S762",
+      "ZH": "莫辛 S762 枪管",
+      "DE": "MOSIN-S762-LAUF"
+    },
+    "762 DOZOR BARREL": {
+      "EN": "762 DOZOR BARREL",
+      "FR": "CANON 762 DOZOR",
+      "ES": "CAÑÓN 762 DOZOR",
+      "ZH": "762 巡逻者枪管",
+      "DE": "762-DOZOR-LAUF"
+    },
+    "MOSIN KD25 BARREL": {
+      "EN": "MOSIN KD25 BARREL",
+      "FR": "CANON MOSIN KD25",
+      "ES": "CAÑÓN MOSIN KD25",
+      "ZH": "莫辛 KD25 枪管",
+      "DE": "MOSIN-KD25-LAUF"
+    },
+    "SA LYR-762 BARREL": {
+      "EN": "SA LYR-762 BARREL",
+      "FR": "CANON SA LYR-762",
+      "ES": "CAÑÓN SA LYR-762",
+      "ZH": "SA LYR-762 枪管",
+      "DE": "SA-LYR-762-LAUF"
+    },
+    "TT BAEM 12\"": {
+      "EN": "TT BAEM 12\"",
+      "FR": "CANON TT BAEM 12\"",
+      "ES": "CAÑÓN TT BAEM 12\"",
+      "ZH": "TT BAEM 12英寸枪管",
+      "DE": "TT-BAEM-12\"-LAUF"
+    },
+    "HAEBANG NASEON V.5 26\"": {
+      "EN": "HAEBANG NASEON V.5 26\"",
+      "FR": "CANON HAEBANG NASEON V.5 26\"",
+      "ES": "CAÑÓN HAEBANG NASEON V.5 26\"",
+      "ZH": "HAEBANG NASEON V.5 26英寸枪管",
+      "DE": "HAEBANG-NASEON-V.5-26\"-LAUF"
+    },
+    "HAEBANG RMT762 29\"": {
+      "EN": "HAEBANG RMT762 29\"",
+      "FR": "CANON HAEBANG RMT762 29\"",
+      "ES": "CAÑÓN HAEBANG RMT762 29\"",
+      "ZH": "HAEBANG RMT762 29英寸枪管",
+      "DE": "HAEBANG-RMT762-29\"-LAUF"
+    },
+    "TT X541-2 26\"": {
+      "EN": "TT X541-2 26\"",
+      "FR": "CANON TT X541-2 26\"",
+      "ES": "CAÑÓN TT X541-2 26\"",
+      "ZH": "TT X541-2 26英寸枪管",
+      "DE": "TT-X541-2-26\"-LAUF"
+    },
+    "FTAC CROSSWIND 30\"": {
+      "EN": "FTAC CROSSWIND 30\"",
+      "FR": "CANON FTAC CROSSWIND 30\"",
+      "ES": "CAÑÓN FTAC CROSSWIND 30\"",
+      "ZH": "FTAC 侧风 30英寸枪管",
+      "DE": "FTAC-CROSSWIND-30\"-LAUF"
+    },
+    "FTAC HARBINGER 45\"": {
+      "EN": "FTAC HARBINGER 45\"",
+      "FR": "CANON FTAC HARBINGER 45\"",
+      "ES": "CAÑÓN FTAC HARBINGER 45\"",
+      "ZH": "FTAC 先驱 45英寸枪管",
+      "DE": "FTAC-HARBINGER-45\"-LAUF"
+    },
+    "MATUZEK MONUMENT 32\"": {
+      "EN": "MATUZEK MONUMENT 32\"",
+      "FR": "CANON MATUZEK MONUMENT 32\"",
+      "ES": "CAÑÓN MATUZEK MONUMENT 32\"",
+      "ZH": "MATUZEK 纪念碑 32英寸枪管",
+      "DE": "MATUZEK-MONUMENT-32\"-LAUF"
+    },
+    "S50-SB GEN.2 22\"": {
+      "EN": "S50-SB GEN.2 22\"",
+      "FR": "CANON S50-SB GEN.2 22\"",
+      "ES": "CAÑÓN S50-SB GEN.2 22\"",
+      "ZH": "S50-SB 2代 22英寸枪管",
+      "DE": "S50-SB-GEN.2-22\"-LAUF"
+    },
+    "TV ICARUS 50 24.5\"": {
+      "EN": "TV ICARUS 50 24.5\"",
+      "FR": "CANON TV ICARUS 50 24,5\"",
+      "ES": "CAÑÓN TV ICARUS 50 24,5\"",
+      "ZH": "TV 伊卡洛斯 50 24.5英寸枪管",
+      "DE": "TV-ICARUS-50-24,5\"-LAUF"
+    },
+    "MR50 TYRANT 29\"": {
+      "EN": "MR50 TYRANT 29\"",
+      "FR": "CANON MR50 TYRANT 29\"",
+      "ES": "CAÑÓN MR50 TYRANT 29\"",
+      "ZH": "MR50 暴君 29英寸枪管",
+      "DE": "MR50-TYRANT-29\"-LAUF"
+    },
+    "TV GUARDDOG 50CAL 27\"": {
+      "EN": "TV GUARDDOG 50CAL 27\"",
+      "FR": "CANON TV GUARDDOG 50CAL 27\"",
+      "ES": "CAÑÓN TV GUARDDOG 50CAL 27\"",
+      "ZH": "TV 护卫犬 .50口径 27英寸枪管",
+      "DE": "TV-GUARDDOG-50CAL-27\"-LAUF"
+    },
+    "HANBIT SK ELITE 9": {
+      "EN": "HANBIT SK ELITE 9",
+      "FR": "CANON HANBIT SK ELITE 9",
+      "ES": "CAÑÓN HANBIT SK ELITE 9",
+      "ZH": "HANBIT SK 精英 9 枪管",
+      "DE": "HANBIT-SK-ELITE-9-LAUF"
+    },
+    "TT CP-MM BARREL": {
+      "EN": "TT CP-MM BARREL",
+      "FR": "CANON TT CP-MM",
+      "ES": "CAÑÓN TT CP-MM",
+      "ZH": "TT CP-MM 枪管",
+      "DE": "TT-CP-MM-LAUF"
+    },
+    "XRK VANTAGE BARREL": {
+      "EN": "XRK VANTAGE BARREL",
+      "FR": "CANON XRK VANTAGE",
+      "ES": "CAÑÓN XRK VANTAGE",
+      "ZH": "XRK 优势枪管",
+      "DE": "XRK-VANTAGE-LAUF"
+    },
+    "SA OMNI 5.5\"": {
+      "EN": "SA OMNI 5.5\"",
+      "FR": "CANON SA OMNI 5,5\"",
+      "ES": "CAÑÓN SA OMNI 5,5\"",
+      "ZH": "SA 全能 5.5英寸枪管",
+      "DE": "SA-OMNI-5,5\"-LAUF"
+    },
+    "BALLISTARC GMA6 6\"": {
+      "EN": "BALLISTARC GMA6 6\"",
+      "FR": "CANON BALLISTARC GMA6 6\"",
+      "ES": "CAÑÓN BALLISTARC GMA6 6\"",
+      "ZH": "BALLISTARC GMA6 6英寸枪管",
+      "DE": "BALLISTARC-GMA6-6\"-LAUF"
+    },
+    "XRK DOC-40 6\"": {
+      "EN": "XRK DOC-40 6\"",
+      "FR": "CANON XRK DOC-40 6\"",
+      "ES": "CAÑÓN XRK DOC-40 6\"",
+      "ZH": "XRK DOC-40 6英寸枪管",
+      "DE": "XRK-DOC-40-6\"-LAUF"
+    },
+    "TA WARLORD": {
+      "EN": "TA WARLORD",
+      "FR": "CANON TA WARLORD",
+      "ES": "CAÑÓN TA WARLORD",
+      "ZH": "TA 军阀枪管",
+      "DE": "TA-WARLORD-LAUF"
+    },
+    "FT RECKONER": {
+      "EN": "FT RECKONER",
+      "FR": "CANON FT RECKONER",
+      "ES": "CAÑÓN FT RECKONER",
+      "ZH": "FT 清算者枪管",
+      "DE": "FT-RECKONER-LAUF"
+    },
+    "MATUZEK MONARCH": {
+      "EN": "MATUZEK MONARCH",
+      "FR": "CANON MATUZEK MONARCH",
+      "ES": "CAÑÓN MATUZEK MONARCH",
+      "ZH": "MATUZEK 君主枪管",
+      "DE": "MATUZEK-MONARCH-LAUF"
+    },
+    "BRYSON SNUB 2\"": {
+      "EN": "BRYSON SNUB 2\"",
+      "FR": "CANON COURT BRYSON 2\"",
+      "ES": "CAÑÓN CHATO BRYSON 2\"",
+      "ZH": "BRYSON 短鼻 2英寸枪管",
+      "DE": "BRYSON-SNUB-2\"-LAUF"
+    },
+    "MATUZEK DEPUTY 3.5\"": {
+      "EN": "MATUZEK DEPUTY 3.5\"",
+      "FR": "CANON MATUZEK DEPUTY 3,5\"",
+      "ES": "CAÑÓN MATUZEK DEPUTY 3,5\"",
+      "ZH": "MATUZEK 副警长 3.5英寸枪管",
+      "DE": "MATUZEK-DEPUTY-3,5\"-LAUF"
+    },
+    "XRK GREYWOLF 7.5\"": {
+      "EN": "XRK GREYWOLF 7.5\"",
+      "FR": "CANON XRK GREYWOLF 7,5\"",
+      "ES": "CAÑÓN XRK GREYWOLF 7,5\"",
+      "ZH": "XRK 灰狼 7.5英寸枪管",
+      "DE": "XRK-GREYWOLF-7,5\"-LAUF"
+    },
+    "RG5 HARK 10\"": {
+      "EN": "RG5 HARK 10\"",
+      "FR": "CANON RG5 HARK 10\"",
+      "ES": "CAÑÓN RG5 HARK 10\"",
+      "ZH": "RG5 聆听 10英寸枪管",
+      "DE": "RG5-HARK-10\"-LAUF"
+    },
+    "GKL-700 14\"": {
+      "EN": "GKL-700 14\"",
+      "FR": "CANON GKL-700 14\"",
+      "ES": "CAÑÓN GKL-700 14\"",
+      "ZH": "GKL-700 14英寸枪管",
+      "DE": "GKL-700-14\"-LAUF"
+    },
+    "IO-556 TAC 18\"": {
+      "EN": "IO-556 TAC 18\"",
+      "FR": "CANON IO-556 TAC 18\"",
+      "ES": "CAÑÓN IO-556 TAC 18\"",
+      "ZH": "IO-556 战术 18英寸枪管",
+      "DE": "IO-556-TAC-18\"-LAUF"
     },
     "18.5\" MFS FALLEN ANGEL BARREL": {
       "EN": "18.5\" MFS FALLEN ANGEL BARREL",
@@ -23737,6 +28678,174 @@
       "ZH": "1MW 阿耳忒弥斯激光",
       "DE": "1 MW ARTEMIS-LASER"
     },
+    "SZ GEN.6 PEQ": {
+      "EN": "SZ GEN.6 PEQ",
+      "FR": "LASER SZ GEN.6 PEQ",
+      "ES": "LÁSER SZ GEN.6 PEQ",
+      "ZH": "SZ 6代 PEQ 镭射",
+      "DE": "SZ-GEN.6-PEQ-LASER"
+    },
+    "SA LAZ-500": {
+      "EN": "SA LAZ-500",
+      "FR": "LASER SA LAZ-500",
+      "ES": "LÁSER SA LAZ-500",
+      "ZH": "SA LAZ-500 镭射",
+      "DE": "SA-LAZ-500-LASER"
+    },
+    "BRUEN 22-LPW": {
+      "EN": "BRUEN 22-LPW",
+      "FR": "LASER BRUEN 22-LPW",
+      "ES": "LÁSER BRUEN 22-LPW",
+      "ZH": "BRUEN 22-LPW 镭射",
+      "DE": "BRUEN-22-LPW-LASER"
+    },
+    "STOVL IRX-6": {
+      "EN": "STOVL IRX-6",
+      "FR": "LASER STOVL IRX-6",
+      "ES": "LÁSER STOVL IRX-6",
+      "ZH": "STOVL IRX-6 镭射",
+      "DE": "STOVL-IRX-6-LASER"
+    },
+    "EXPEDITE INTRA-5B": {
+      "EN": "EXPEDITE INTRA-5B",
+      "FR": "LASER EXPEDITE INTRA-5B",
+      "ES": "LÁSER EXPEDITE INTRA-5B",
+      "ZH": "EXPEDITE INTRA-5B 镭射",
+      "DE": "EXPEDITE-INTRA-5B-LASER"
+    },
+    "CORIO ODSPR+": {
+      "EN": "CORIO ODSPR+",
+      "FR": "LASER CORIO ODSPR+",
+      "ES": "LÁSER CORIO ODSPR+",
+      "ZH": "CORIO ODSPR+ 镭射",
+      "DE": "CORIO-ODSPR+-LASER"
+    },
+    "CORIO 4DV-3": {
+      "EN": "CORIO 4DV-3",
+      "FR": "LASER CORIO 4DV-3",
+      "ES": "LÁSER CORIO 4DV-3",
+      "ZH": "CORIO 4DV-3 镭射",
+      "DE": "CORIO-4DV-3-LASER"
+    },
+    "SCHLAGER VISIV-5": {
+      "EN": "SCHLAGER VISIV-5",
+      "FR": "LASER SCHLAGER VISIV-5",
+      "ES": "LÁSER SCHLAGER VISIV-5",
+      "ZH": "SCHLAGER VISIV-5 镭射",
+      "DE": "SCHLAGER-VISIV-5-LASER"
+    },
+    "XRK CLUTCH-LS": {
+      "EN": "XRK CLUTCH-LS",
+      "FR": "LASER XRK CLUTCH-LS",
+      "ES": "LÁSER XRK CLUTCH-LS",
+      "ZH": "XRK 离合-LS 镭射",
+      "DE": "XRK-CLUTCH-LS-LASER"
+    },
+    "QFL-S4.5": {
+      "EN": "QFL-S4.5",
+      "FR": "LASER QFL-S4.5",
+      "ES": "LÁSER QFL-S4.5",
+      "ZH": "QFL-S4.5 镭射",
+      "DE": "QFL-S4.5-LASER"
+    },
+    "PULSE-MW LASER": {
+      "EN": "PULSE-MW LASER",
+      "FR": "LASER PULSE-MW",
+      "ES": "LÁSER PULSE-MW",
+      "ZH": "脉冲-MW 镭射",
+      "DE": "PULSE-MW-LASER"
+    },
+    "EXPEDITE SQUAD-304": {
+      "EN": "EXPEDITE SQUAD-304",
+      "FR": "LASER EXPEDITE SQUAD-304",
+      "ES": "LÁSER EXPEDITE SQUAD-304",
+      "ZH": "EXPEDITE 小队-304 镭射",
+      "DE": "EXPEDITE-SQUAD-304-LASER"
+    },
+    "EXPEDITE 21 CFR": {
+      "EN": "EXPEDITE 21 CFR",
+      "FR": "LASER EXPEDITE 21 CFR",
+      "ES": "LÁSER EXPEDITE 21 CFR",
+      "ZH": "EXPEDITE 21 CFR 镭射",
+      "DE": "EXPEDITE-21-CFR-LASER"
+    },
+    "FJX EVR7": {
+      "EN": "FJX EVR7",
+      "FR": "LASER FJX EVR7",
+      "ES": "LÁSER FJX EVR7",
+      "ZH": "FJX EVR7 镭射",
+      "DE": "FJX-EVR7-LASER"
+    },
+    "DCR-78 LASER": {
+      "EN": "DCR-78 LASER",
+      "FR": "LASER DCR-78",
+      "ES": "LÁSER DCR-78",
+      "ZH": "DCR-78 镭射",
+      "DE": "DCR-78-LASER"
+    },
+    "DCR-80 LASER": {
+      "EN": "DCR-80 LASER",
+      "FR": "LASER DCR-80",
+      "ES": "LÁSER DCR-80",
+      "ZH": "DCR-80 镭射",
+      "DE": "DCR-80-LASER"
+    },
+    "SZ DP5 LASER": {
+      "EN": "SZ DP5 LASER",
+      "FR": "LASER SZ DP5",
+      "ES": "LÁSER SZ DP5",
+      "ZH": "SZ DP5 镭射",
+      "DE": "SZ-DP5-LASER"
+    },
+    "SZ DP1 LASER": {
+      "EN": "SZ DP1 LASER",
+      "FR": "LASER SZ DP1",
+      "ES": "LÁSER SZ DP1",
+      "ZH": "SZ DP1 镭射",
+      "DE": "SZ-DP1-LASER"
+    },
+    "HANBIT 2BA-00": {
+      "EN": "HANBIT 2BA-00",
+      "FR": "LASER HANBIT 2BA-00",
+      "ES": "LÁSER HANBIT 2BA-00",
+      "ZH": "HANBIT 2BA-00 镭射",
+      "DE": "HANBIT-2BA-00-LASER"
+    },
+    "CORVUS AVES-3": {
+      "EN": "CORVUS AVES-3",
+      "FR": "LASER CORVUS AVES-3",
+      "ES": "LÁSER CORVUS AVES-3",
+      "ZH": "CORVUS AVES-3 镭射",
+      "DE": "CORVUS-AVES-3-LASER"
+    },
+    "GW 700-V": {
+      "EN": "GW 700-V",
+      "FR": "LASER GW 700-V",
+      "ES": "LÁSER GW 700-V",
+      "ZH": "GW 700-V 镭射",
+      "DE": "GW-700-V-LASER"
+    },
+    "GW MDL-2": {
+      "EN": "GW MDL-2",
+      "FR": "LASER GW MDL-2",
+      "ES": "LÁSER GW MDL-2",
+      "ZH": "GW MDL-2 镭射",
+      "DE": "GW-MDL-2-LASER"
+    },
+    "FSS PHOSPHOR 40": {
+      "EN": "FSS PHOSPHOR 40",
+      "FR": "LASER FSS PHOSPHOR 40",
+      "ES": "LÁSER FSS PHOSPHOR 40",
+      "ZH": "FSS 磷光 40 镭射",
+      "DE": "FSS-PHOSPHOR-40-LASER"
+    },
+    "XT-100": {
+      "EN": "XT-100",
+      "FR": "LASER XT-100",
+      "ES": "LÁSER XT-100",
+      "ZH": "XT-100 镭射",
+      "DE": "XT-100-LASER"
+    },
     "MPC-25 CONTRABLOOM LASER": {
       "EN": "MPC-25 CONTRABLOOM LASER",
       "FR": "LASER MPC-25 CONTRABLOOM",
@@ -24270,6 +29379,139 @@
       "ES": "DEPUTY CALIBRE 12",
       "ZH": "12号口径副手",
       "DE": "12-GAUGE DEPUTY"
+    },
+    "FSS FIRELINE GRIP": {
+      "EN": "FSS FIRELINE GRIP",
+      "FR": "POIGNÉE FSS FIRELINE",
+      "ES": "EMPUÑADURA FSS FIRELINE",
+      "ZH": "FSS 火线握把",
+      "DE": "FSS-FIRELINE-GRIFF"
+    },
+    "FSS TAC90 GRIP": {
+      "EN": "FSS TAC90 GRIP",
+      "FR": "POIGNÉE FSS TAC90",
+      "ES": "EMPUÑADURA FSS TAC90",
+      "ZH": "FSS TAC90 握把",
+      "DE": "FSS-TAC90-GRIFF"
+    },
+    "MIRE-50 TAC GRIP": {
+      "EN": "MIRE-50 TAC GRIP",
+      "FR": "POIGNÉE MIRE-50 TAC",
+      "ES": "EMPUÑADURA MIRE-50 TAC",
+      "ZH": "泥沼-50 战术握把",
+      "DE": "MIRE-50-TAC-GRIFF"
+    },
+    "GW DOMI-9": {
+      "EN": "GW DOMI-9",
+      "FR": "POIGNÉE GW DOMI-9",
+      "ES": "EMPUÑADURA GW DOMI-9",
+      "ZH": "GW DOMI-9 握把",
+      "DE": "GW-DOMI-9-GRIFF"
+    },
+    "FSS BEARGRIP": {
+      "EN": "FSS BEARGRIP",
+      "FR": "POIGNÉE FSS BEARGRIP",
+      "ES": "EMPUÑADURA FSS BEARGRIP",
+      "ZH": "FSS 熊爪握把",
+      "DE": "FSS-BEARGRIP-GRIFF"
+    },
+    "AA54 V.3 BIPOD": {
+      "EN": "AA54 V.3 BIPOD",
+      "FR": "BIPIED AA54 V.3",
+      "ES": "BÍPUEDE AA54 V.3",
+      "ZH": "AA54 V.3 两脚架",
+      "DE": "AA54-V.3-ZWEIBEIN"
+    },
+    "MIRI 40MM": {
+      "EN": "MIRI 40MM",
+      "FR": "LANCE-GRENADES MIRI 40 MM",
+      "ES": "LANZAGRANADAS MIRI 40 MM",
+      "ZH": "MIRI 40毫米榴弹发射器",
+      "DE": "MIRI-40MM-GRANATWERFER"
+    },
+    "TV JUDICATOR": {
+      "EN": "TV JUDICATOR",
+      "FR": "TV JUDICATOR",
+      "ES": "TV JUDICATOR",
+      "ZH": "TV 裁决者",
+      "DE": "TV JUDICATOR"
+    },
+    "HURRICANE GRIP": {
+      "EN": "HURRICANE GRIP",
+      "FR": "POIGNÉE HURRICANE",
+      "ES": "EMPUÑADURA HURRICANE",
+      "ZH": "飓风握把",
+      "DE": "HURRICANE-GRIFF"
+    },
+    "BRUEN RENEGADE GRIP": {
+      "EN": "BRUEN RENEGADE GRIP",
+      "FR": "POIGNÉE BRUEN RENEGADE",
+      "ES": "EMPUÑADURA BRUEN RENEGADE",
+      "ZH": "BRUEN 叛徒握把",
+      "DE": "BRUEN-RENEGADE-GRIFF"
+    },
+    "FTAC COMBAT GRIP": {
+      "EN": "FTAC COMBAT GRIP",
+      "FR": "POIGNÉE DE COMBAT FTAC",
+      "ES": "EMPUÑADURA DE COMBATE FTAC",
+      "ZH": "FTAC 战斗握把",
+      "DE": "FTAC-KAMPFGRIFF"
+    },
+    "XRK CO-RIDE 56": {
+      "EN": "XRK CO-RIDE 56",
+      "FR": "POIGNÉE XRK CO-RIDE 56",
+      "ES": "EMPUÑADURA XRK CO-RIDE 56",
+      "ZH": "XRK 协乘 56 握把",
+      "DE": "XRK-CO-RIDE-56-GRIFF"
+    },
+    "APOC BIPOD": {
+      "EN": "APOC BIPOD",
+      "FR": "BIPIED APOC",
+      "ES": "BÍPUEDE APOC",
+      "ZH": "末日两脚架",
+      "DE": "APOC-ZWEIBEIN"
+    },
+    "BRUEN BR 21 BIPOD": {
+      "EN": "BRUEN BR 21 BIPOD",
+      "FR": "BIPIED BRUEN BR 21",
+      "ES": "BÍPUEDE BRUEN BR 21",
+      "ZH": "BRUEN BR 21 两脚架",
+      "DE": "BRUEN-BR-21-ZWEIBEIN"
+    },
+    "KG-7 BIPOD": {
+      "EN": "KG-7 BIPOD",
+      "FR": "BIPIED KG-7",
+      "ES": "BÍPUEDE KG-7",
+      "ZH": "KG-7 两脚架",
+      "DE": "KG-7-ZWEIBEIN"
+    },
+    "BIPOD": {
+      "EN": "BIPOD",
+      "FR": "BIPIED",
+      "ES": "BÍPUEDE",
+      "ZH": "两脚架",
+      "DE": "ZWEIBEIN"
+    },
+    "GRIP STRAP": {
+      "EN": "GRIP STRAP",
+      "FR": "SANGLE DE POIGNÉE",
+      "ES": "CORREA DE EMPUÑADURA",
+      "ZH": "握把绑带",
+      "DE": "GRIFFRIEMEN"
+    },
+    "IV-M HAND STOP": {
+      "EN": "IV-M HAND STOP",
+      "FR": "BUTÉE DE MAIN IV-M",
+      "ES": "TOPE DE MANO IV-M",
+      "ZH": "IV-M 阻手器",
+      "DE": "IV-M-HANDSTOPP"
+    },
+    "CQC STOP": {
+      "EN": "CQC STOP",
+      "FR": "BUTÉE CQC",
+      "ES": "TOPE CQC",
+      "ZH": "近战阻手器",
+      "DE": "CQC-STOPP"
     },
     "JAK SLASH": {
       "EN": "JAK SLASH",
@@ -25938,6 +31180,195 @@
       "ES": "CARGADOR .300 BLACKOUT DE 30 CARTUCHOS",
       "ZH": ".300 BLACKOUT 30发弹匣",
       "DE": ".300 BLACKOUT 30-SCHUSS-MAGAZIN"
+    },
+    "45 ROUND MAG": {
+      "EN": "45 ROUND MAG",
+      "FR": "CHARGEUR DE 45 CARTOUCHES",
+      "ES": "CARGADOR DE 45 BALAS",
+      "ZH": "45发弹匣",
+      "DE": "45-SCHUSS-MAGAZIN"
+    },
+    "60 ROUND DRUM": {
+      "EN": "60 ROUND DRUM",
+      "FR": "CHARGEUR TAMBOUR DE 60 CARTOUCHES",
+      "ES": "TAMBOR DE 60 BALAS",
+      "ZH": "60发弹鼓",
+      "DE": "60-SCHUSS-TROMMELMAGAZIN"
+    },
+    "40 ROUND MAG": {
+      "EN": "40 ROUND MAG",
+      "FR": "CHARGEUR DE 40 CARTOUCHES",
+      "ES": "CARGADOR DE 40 BALAS",
+      "ZH": "40发弹匣",
+      "DE": "40-SCHUSS-MAGAZIN"
+    },
+    "60 ROUND DRUM MAG": {
+      "EN": "60 ROUND DRUM MAG",
+      "FR": "CHARGEUR TAMBOUR DE 60 CARTOUCHES",
+      "ES": "TAMBOR DE 60 BALAS",
+      "ZH": "60发弹鼓",
+      "DE": "60-SCHUSS-TROMMELMAGAZIN"
+    },
+    "45 ROUND MAG 7.62": {
+      "EN": "45 ROUND MAG 7.62",
+      "FR": "CHARGEUR 7,62 DE 45 CARTOUCHES",
+      "ES": "CARGADOR 7,62 DE 45 BALAS",
+      "ZH": "45发 7.62 弹匣",
+      "DE": "45-SCHUSS-MAGAZIN 7,62"
+    },
+    "75 ROUND DRUM MAG 7.62": {
+      "EN": "75 ROUND DRUM MAG 7.62",
+      "FR": "CHARGEUR TAMBOUR 7,62 DE 75 CARTOUCHES",
+      "ES": "TAMBOR 7,62 DE 75 BALAS",
+      "ZH": "75发 7.62 弹鼓",
+      "DE": "75-SCHUSS-TROMMELMAGAZIN 7,62"
+    },
+    "35 ROUND MAG": {
+      "EN": "35 ROUND MAG",
+      "FR": "CHARGEUR DE 35 CARTOUCHES",
+      "ES": "CARGADOR DE 35 BALAS",
+      "ZH": "35发弹匣",
+      "DE": "35-SCHUSS-MAGAZIN"
+    },
+    "50 ROUND DRUM MAG": {
+      "EN": "50 ROUND DRUM MAG",
+      "FR": "CHARGEUR TAMBOUR DE 50 CARTOUCHES",
+      "ES": "TAMBOR DE 50 BALAS",
+      "ZH": "50发弹鼓",
+      "DE": "50-SCHUSS-TROMMELMAGAZIN"
+    },
+    "30 ROUND MAG": {
+      "EN": "30 ROUND MAG",
+      "FR": "CHARGEUR DE 30 CARTOUCHES",
+      "ES": "CARGADOR DE 30 BALAS",
+      "ZH": "30发弹匣",
+      "DE": "30-SCHUSS-MAGAZIN"
+    },
+    "20 ROUND MAG": {
+      "EN": "20 ROUND MAG",
+      "FR": "CHARGEUR DE 20 CARTOUCHES",
+      "ES": "CARGADOR DE 20 BALAS",
+      "ZH": "20发弹匣",
+      "DE": "20-SCHUSS-MAGAZIN"
+    },
+    "100 ROUND DRUM": {
+      "EN": "100 ROUND DRUM",
+      "FR": "CHARGEUR TAMBOUR DE 100 CARTOUCHES",
+      "ES": "TAMBOR DE 100 BALAS",
+      "ZH": "100发弹鼓",
+      "DE": "100-SCHUSS-TROMMELMAGAZIN"
+    },
+    "53 ROUND MAG": {
+      "EN": "53 ROUND MAG",
+      "FR": "CHARGEUR DE 53 CARTOUCHES",
+      "ES": "CARGADOR DE 53 BALAS",
+      "ZH": "53发弹匣",
+      "DE": "53-SCHUSS-MAGAZIN"
+    },
+    "60 ROUND MAG": {
+      "EN": "60 ROUND MAG",
+      "FR": "CHARGEUR DE 60 CARTOUCHES",
+      "ES": "CARGADOR DE 60 BALAS",
+      "ZH": "60发弹匣",
+      "DE": "60-SCHUSS-MAGAZIN"
+    },
+    "75 ROUND BOX MAG": {
+      "EN": "75 ROUND BOX MAG",
+      "FR": "BOÎTE DE 75 CARTOUCHES",
+      "ES": "CAJA DE 75 BALAS",
+      "ZH": "75发弹箱",
+      "DE": "75-SCHUSS-MUNITIONSKASTEN"
+    },
+    "150 ROUND BOX MAG": {
+      "EN": "150 ROUND BOX MAG",
+      "FR": "BOÎTE DE 150 CARTOUCHES",
+      "ES": "CAJA DE 150 BALAS",
+      "ZH": "150发弹箱",
+      "DE": "150-SCHUSS-MUNITIONSKASTEN"
+    },
+    "100 ROUND BOX MAG": {
+      "EN": "100 ROUND BOX MAG",
+      "FR": "BOÎTE DE 100 CARTOUCHES",
+      "ES": "CAJA DE 100 BALAS",
+      "ZH": "100发弹箱",
+      "DE": "100-SCHUSS-MUNITIONSKASTEN"
+    },
+    "30 ROUND BELT": {
+      "EN": "30 ROUND BELT",
+      "FR": "BANDE DE 30 CARTOUCHES",
+      "ES": "CINTA DE 30 BALAS",
+      "ZH": "30发弹链",
+      "DE": "30-SCHUSS-GURT"
+    },
+    "10 ROUND MAG": {
+      "EN": "10 ROUND MAG",
+      "FR": "CHARGEUR DE 10 CARTOUCHES",
+      "ES": "CARGADOR DE 10 BALAS",
+      "ZH": "10发弹匣",
+      "DE": "10-SCHUSS-MAGAZIN"
+    },
+    "6 ROUND MAG": {
+      "EN": "6 ROUND MAG",
+      "FR": "CHARGEUR DE 6 CARTOUCHES",
+      "ES": "CARGADOR DE 6 BALAS",
+      "ZH": "6发弹匣",
+      "DE": "6-SCHUSS-MAGAZIN"
+    },
+    "7 ROUND MAG": {
+      "EN": "7 ROUND MAG",
+      "FR": "CHARGEUR DE 7 CARTOUCHES",
+      "ES": "CARGADOR DE 7 BALAS",
+      "ZH": "7发弹匣",
+      "DE": "7-SCHUSS-MAGAZIN"
+    },
+    "15 ROUND MAG": {
+      "EN": "15 ROUND MAG",
+      "FR": "CHARGEUR DE 15 CARTOUCHES",
+      "ES": "CARGADOR DE 15 BALAS",
+      "ZH": "15发弹匣",
+      "DE": "15-SCHUSS-MAGAZIN"
+    },
+    "5 ROUND MAG": {
+      "EN": "5 ROUND MAG",
+      "FR": "CHARGEUR DE 5 CARTOUCHES",
+      "ES": "CARGADOR DE 5 BALAS",
+      "ZH": "5发弹匣",
+      "DE": "5-SCHUSS-MAGAZIN"
+    },
+    "8 ROUND MAG": {
+      "EN": "8 ROUND MAG",
+      "FR": "CHARGEUR DE 8 CARTOUCHES",
+      "ES": "CARGADOR DE 8 BALAS",
+      "ZH": "8发弹匣",
+      "DE": "8-SCHUSS-MAGAZIN"
+    },
+    "17 ROUND MAG": {
+      "EN": "17 ROUND MAG",
+      "FR": "CHARGEUR DE 17 CARTOUCHES",
+      "ES": "CARGADOR DE 17 BALAS",
+      "ZH": "17发弹匣",
+      "DE": "17-SCHUSS-MAGAZIN"
+    },
+    "24 ROUND MAG": {
+      "EN": "24 ROUND MAG",
+      "FR": "CHARGEUR DE 24 CARTOUCHES",
+      "ES": "CARGADOR DE 24 BALAS",
+      "ZH": "24发弹匣",
+      "DE": "24-SCHUSS-MAGAZIN"
+    },
+    "14 ROUND MAG": {
+      "EN": "14 ROUND MAG",
+      "FR": "CHARGEUR DE 14 CARTOUCHES",
+      "ES": "CARGADOR DE 14 BALAS",
+      "ZH": "14发弹匣",
+      "DE": "14-SCHUSS-MAGAZIN"
+    },
+    "25 ROUND DRUM MAG": {
+      "EN": "25 ROUND DRUM MAG",
+      "FR": "CHARGEUR TAMBOUR DE 25 CARTOUCHES",
+      "ES": "TAMBOR DE 25 BALAS",
+      "ZH": "25发弹鼓",
+      "DE": "25-SCHUSS-TROMMELMAGAZIN"
     },
     "VERUCA EXTENDED MAG": {
       "EN": "VERUCA EXTENDED MAG",
@@ -29285,6 +34716,22 @@
       "ES": "KIT DE CONVERSIÓN BROODMOTHER .45",
       "ZH": "BROODMOTHER .45 转换套件",
       "DE": "BROODMOTHER .45 UMRÜSTUNGSKIT"
+    }
+  },
+  "CYLINDER":{
+    "MOJAVE SPEED CYLINDER": {
+      "EN": "MOJAVE SPEED CYLINDER",
+      "FR": "BARILLET RAPIDE MOJAVE",
+      "ES": "TAMBOR RÁPIDO MOJAVE",
+      "ZH": "莫哈韦快速弹巢",
+      "DE": "MOJAVE-SCHNELLLADETROMMEL"
+    },
+    "XRK H-CYL 6": {
+      "EN": "XRK H-CYL 6",
+      "FR": "BARILLET XRK H-CYL 6",
+      "ES": "TAMBOR XRK H-CYL 6",
+      "ZH": "XRK H-CYL 6 弹巢",
+      "DE": "XRK-H-CYL-6-TROMMEL"
     }
   },
   "WORDS": {
