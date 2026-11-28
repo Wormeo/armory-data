@@ -116,7 +116,7 @@
 	},
 	{
 		"id" : 20,
-		"weapon_name" : "CRONEN SQUALL",
+		"weapon_name" : "CRONEN SQUALL (MW2)",
 		"weapon_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1749188645\/CRONEN_SQUALL_hcvanu.png",
 		"game_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1749198150\/MW2_dzgfag.jpg"
 	},
@@ -422,7 +422,7 @@
 	},
 	{
 		"id" : 71,
-		"weapon_name" : "FiNN LMG",
+		"weapon_name" : "FiNN LMG (MW19)",
 		"weapon_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1749189361\/FiNN_LMG_qhh4mw.webp",
 		"game_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1749198509\/MW19_LOGO_qh03z4.png"
 	},
@@ -878,7 +878,7 @@
 	},
 	{
 		"id" : 147,
-		"weapon_name" : "M4",
+		"weapon_name" : "M4 (MW2)",
 		"weapon_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1749188773\/M4_unywmn.png",
 		"game_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1749198150\/MW2_dzgfag.jpg"
 	},
@@ -1178,7 +1178,7 @@
 	},
 	{
 		"id" : 197,
-		"weapon_name" : "SIGNAL 50",
+		"weapon_name" : "SIGNAL 50 (MW2)",
 		"weapon_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1749188870\/SIGNAL_50_wa2415.png",
 		"game_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1749198150\/MW2_dzgfag.jpg"
 	},
@@ -1196,7 +1196,7 @@
 	},
 	{
 		"id" : 200,
-		"weapon_name" : "ODEN",
+		"weapon_name" : "ODEN (MW4)",
 		"weapon_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1749189491\/ODEN_rhujc8.webp",
 		"game_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1749198509\/MW19_LOGO_qh03z4.png"
 	},
@@ -1526,7 +1526,7 @@
 	},
 	{
 		"id" : 255,
-		"weapon_name" : "VEL 46",
+		"weapon_name" : "VEL 46 (MW2)",
 		"weapon_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1749188996\/VEL_46_v7fcja.png",
 		"game_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1749198150\/MW2_dzgfag.jpg"
 	},
@@ -1931,5 +1931,173 @@
 		"weapon_name" : "TR51 PARA",
 		"weapon_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1789711560\/TR51_obpvsl.png",
 		"game_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1763257596\/BO7_mzvevs.png"
+	},
+	{
+		"id" : 323,
+		"weapon_name" : "HAN 86",
+		"weapon_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1795196097\/HAN_ynbzrk.png",
+		"game_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1788282190\/mw4crop_eszk8j.png"
+	},
+	{
+		"id" : 324,
+		"weapon_name" : "M4 (MW4)",
+		"weapon_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1795196112\/M4_iinihm.png",
+		"game_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1788282190\/mw4crop_eszk8j.png"
+	},
+	{
+		"id" : 325,
+		"weapon_name" : "HYEON BURST",
+		"weapon_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1795196097\/HYEON_jaawfl.png",
+		"game_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1788282190\/mw4crop_eszk8j.png"
+	},
+	{
+		"id" : 326,
+		"weapon_name" : "KASTOV 762 (MW4)",
+		"weapon_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1795196098\/KASTOV_g0zg2x.png",
+		"game_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1788282190\/mw4crop_eszk8j.png"
+	},
+	{
+		"id" : 327,
+		"weapon_name" : "PATRIOT XMR",
+		"weapon_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1795196342\/PATRIOT_fwljra.png",
+		"game_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1788282190\/mw4crop_eszk8j.png"
+	},
+	{
+		"id" : 328,
+		"weapon_name" : "ODEN (MW4)",
+		"weapon_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1795196137\/ODEN_rrr2c1.png",
+		"game_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1788282190\/mw4crop_eszk8j.png"
+	},
+	{
+		"id" : 329,
+		"weapon_name" : "AXION",
+		"weapon_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1795196079\/AXION_c0t8d1.png",
+		"game_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1788282190\/mw4crop_eszk8j.png"
+	},
+	{
+		"id" : 330,
+		"weapon_name" : "CRONEN SQUALL (MW4)",
+		"weapon_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1795196152\/SQUALL_qttt46.png",
+		"game_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1788282190\/mw4crop_eszk8j.png"
+	},
+	{
+		"id" : 331,
+		"weapon_name" : "ISO NIGHTSHADE",
+		"weapon_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1795196126\/NIGHTSHADE_gjufhp.png",
+		"game_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1788282190\/mw4crop_eszk8j.png"
+	},
+	{
+		"id" : 332,
+		"weapon_name" : "VEL 46 (MW4)",
+		"weapon_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1795196169\/VEL_k2fmgk.png",
+		"game_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1788282190\/mw4crop_eszk8j.png"
+	},
+	{
+		"id" : 333,
+		"weapon_name" : "WZ.55 STRIGA",
+		"weapon_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1795196165\/STRIGA_r1knwt.png",
+		"game_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1788282190\/mw4crop_eszk8j.png"
+	},
+	{
+		"id" : 334,
+		"weapon_name" : "PPSH-41 (MW4)",
+		"weapon_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1795196151\/PPSH_ubx0lm.png",
+		"game_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1788282190\/mw4crop_eszk8j.png"
+	},
+	{
+		"id" : 335,
+		"weapon_name" : "X-58 NYX",
+		"weapon_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1795196137\/NYX_cmccag.png",
+		"game_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1788282190\/mw4crop_eszk8j.png"
+	},
+	{
+		"id" : 336,
+		"weapon_name" : "REZI 12",
+		"weapon_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1795196151\/REZI_k4dl7r.png",
+		"game_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1788282190\/mw4crop_eszk8j.png"
+	},
+	{
+		"id" : 337,
+		"weapon_name" : "WARLORD",
+		"weapon_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1795196180\/WARLORD_k3zrnn.png",
+		"game_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1788282190\/mw4crop_eszk8j.png"
+	},
+	{
+		"id" : 338,
+		"weapon_name" : "FINN LMG (MW4)",
+		"weapon_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1795196097\/FINN_orqsug.png",
+		"game_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1788282190\/mw4crop_eszk8j.png"
+	},
+	{
+		"id" : 339,
+		"weapon_name" : "TYPE 73",
+		"weapon_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1795196165\/TYPE_dbvjdm.png",
+		"game_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1788282190\/mw4crop_eszk8j.png"
+	},
+	{
+		"id" : 340,
+		"weapon_name" : "APOC-338",
+		"weapon_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1795196078\/APOC_rttiaf.png",
+		"game_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1788282190\/mw4crop_eszk8j.png"
+	},
+	{
+		"id" : 341,
+		"weapon_name" : "MAR-9",
+		"weapon_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1795196112\/MAR_njzgna.png",
+		"game_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1788282190\/mw4crop_eszk8j.png"
+	},
+	{
+		"id" : 342,
+		"weapon_name" : "ORIS 8.6",
+		"weapon_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1795196137\/ORIS_vfvkxk.png",
+		"game_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1788282190\/mw4crop_eszk8j.png"
+	},
+	{
+		"id" : 343,
+		"weapon_name" : "MOSIN-NAGANT",
+		"weapon_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1795196125\/MOSIN_lnueay.png",
+		"game_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1788282190\/mw4crop_eszk8j.png"
+	},
+	{
+		"id" : 344,
+		"weapon_name" : "KG-7 VULCAN",
+		"weapon_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1795196179\/VULCAN_ivay5n.png",
+		"game_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1788282190\/mw4crop_eszk8j.png"
+	},
+	{
+		"id" : 345,
+		"weapon_name" : "ASTAROTH .57",
+		"weapon_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1795196079\/ASTAROTH_jkamih.png",
+		"game_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1788282190\/mw4crop_eszk8j.png"
+	},
+	{
+		"id" : 346,
+		"weapon_name" : "SIGNAL 50 (MW4)",
+		"weapon_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1795196165\/SIGNAL_yaw3ab.png",
+		"game_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1788282190\/mw4crop_eszk8j.png"
+	},
+	{
+		"id" : 347,
+		"weapon_name" : "SANG 9MM",
+		"weapon_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1795196151\/SANG_tapcjl.png",
+		"game_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1788282190\/mw4crop_eszk8j.png"
+	},
+	{
+		"id" : 348,
+		"weapon_name" : "KRAIT P68",
+		"weapon_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1795196112\/KRAIT_dmpe1l.png",
+		"game_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1788282190\/mw4crop_eszk8j.png"
+	},
+	{
+		"id" : 349,
+		"weapon_name" : ".50 GS (MW4)",
+		"weapon_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1795196083\/DEAGLE_yhwgzw.png",
+		"game_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1788282190\/mw4crop_eszk8j.png"
+	},
+	{
+		"id" : 350,
+		"weapon_name" : "MOJAVE .357",
+		"weapon_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1795196125\/MOJAVE_sq0ydl.png",
+		"game_image" : "https:\/\/res.cloudinary.com\/dctlpj7fg\/image\/upload\/v1788282190\/mw4crop_eszk8j.png"
 	}
 ]}

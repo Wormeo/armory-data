@@ -484,60 +484,60 @@
 		"id" : 82,
 		"game" : "BO7",
 		"class_type" : "CLOSE RANGE (WZ)",
-		"weapon" : "1. VMP"
+		"weapon" : "1. ISO NIGHTSHADE"
 	},
 	{
 		"id" : 83,
 		"game" : "BO7",
 		"class_type" : "CLOSE RANGE (WZ)",
-		"weapon" : "2. REV-46"
+		"weapon" : "2. WZ.55 STRIGA"
 	},
 	{
 		"id" : 84,
 		"game" : "BO7",
 		"class_type" : "CLOSE RANGE (WZ)",
-		"weapon" : "3. RYDEN 45K"
+		"weapon" : "3. VEL 46 (MW4)"
 	},
 	{
 		"id" : 85,
 		"game" : "BO7",
 		"class_type" : "CLOSE RANGE (WZ)",
-		"weapon" : "4. VST"
+		"weapon" : "4. CSG-35"
 	},
 	{
 		"id" : 86,
 		"game" : "BO7",
 		"class_type" : "CLOSE RANGE (WZ)",
-		"weapon" : "5. MPC-25"
+		"weapon" : "5. X-58 NYX"
 	},
 	{
 		"id" : 87,
 		"game" : "BO7",
 		"class_type" : "LONG RANGE (WZ)",
-		"weapon" : "1. VOYAK KT-3"
+		"weapon" : "1. CRONEN OSPREY"
 	},
 	{
 		"id" : 88,
 		"game" : "BO7",
 		"class_type" : "LONG RANGE (WZ)",
-		"weapon" : "2. MK35 ISR"
+		"weapon" : "2. HAN 86"
 	},
 	{
 		"id" : 89,
 		"game" : "BO7",
 		"class_type" : "LONG RANGE (WZ)",
-		"weapon" : "3. FG42"
+		"weapon" : "3. KASTOV 762 (MW4)"
 	},
 	{
 		"id" : 90,
 		"game" : "BO7",
 		"class_type" : "LONG RANGE (WZ)",
-		"weapon" : "4. DS20 MIRAGE"
+		"weapon" : "4. M4 (MW4)"
 	},
 	{
 		"id" : 91,
 		"game" : "BO7",
 		"class_type" : "LONG RANGE (WZ)",
-		"weapon" : "5. AN-94"
+		"weapon" : "5. AXION"
 	}
 ]}

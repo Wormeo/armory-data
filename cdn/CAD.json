@@ -26,7 +26,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING, DEEP BREATH",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 2,
@@ -54,7 +55,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 3,
@@ -82,7 +84,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 4,
@@ -110,7 +113,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 5,
@@ -138,7 +142,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING, AKIMBO",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 6,
@@ -166,7 +171,8 @@
 		"fire mods" : "RAPID FIRE, 9X18MM MAKAROV OVERPRESSURED, RECOIL SPRINGS, 9X18MM MAKAROV FMJ",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 7,
@@ -194,7 +200,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 8,
@@ -222,7 +229,8 @@
 		"fire mods" : "RAPID FIRE, 7.62X39MM OVERPRESSURED, RECOIL SPRINGS, 7.62X39MM FMJ, AEK-973 FULL AUTO MOD",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 9,
@@ -250,7 +258,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 10,
@@ -278,7 +287,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 11,
@@ -306,7 +316,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING, AKIMBO",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 12,
@@ -334,7 +345,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING, DEEP BREATH",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 13,
@@ -362,7 +374,8 @@
 		"fire mods" : "RAPID FIRE, 5.45X39MM OVERPRESSURED, RECOIL SPRINGS, 5.45X39MM FMJ",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 14,
@@ -390,7 +403,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 15,
@@ -418,7 +432,8 @@
 		"fire mods" : "RAPID FIRE, 5.56 NATO OVERPRESSURED, RECOIL SPRINGS, 5.56 NATO FMJ",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 16,
@@ -446,7 +461,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 17,
@@ -474,7 +490,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 18,
@@ -502,7 +519,8 @@
 		"fire mods" : "RAPID FIRE, .50 BMG OVERPRESSURED, RECOIL SPRINGS, .50 BMG FMJ",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 19,
@@ -530,7 +548,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING, DEEP BREATH",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 20,
@@ -558,7 +577,8 @@
 		"fire mods" : "RAPID FIRE, 9X39MM SOVIET OVERPRESSURED, RECOIL SPRINGS, 9X39MM SOVIET FMJ",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 21,
@@ -586,7 +606,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING, DEEP BREATH",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 22,
@@ -614,7 +635,8 @@
 		"fire mods" : "RAPID FIRE, 12 GAUGE SLUG, RECOIL SPRINGS, 12 GAUGE DRAGON'S BREATH",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 23,
@@ -642,7 +664,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 24,
@@ -670,7 +693,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 25,
@@ -698,7 +722,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 26,
@@ -726,7 +751,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING, BURST",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 27,
@@ -754,7 +780,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 28,
@@ -782,7 +809,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 29,
@@ -810,7 +838,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 30,
@@ -838,7 +867,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 31,
@@ -866,7 +896,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 32,
@@ -894,7 +925,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 33,
@@ -922,7 +954,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 34,
@@ -950,7 +983,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 35,
@@ -978,7 +1012,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 36,
@@ -1006,7 +1041,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 37,
@@ -1034,7 +1070,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 38,
@@ -1062,7 +1099,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 39,
@@ -1090,7 +1128,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 40,
@@ -1118,7 +1157,8 @@
 		"fire mods" : "RAPID FIRE, 7.62X39MM OVERPRESSURED, RECOIL SPRINGS, 7.62X39MM FMJ",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 41,
@@ -1146,7 +1186,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING, DEEP BREATH",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 42,
@@ -1174,11 +1215,12 @@
 		"fire mods" : "RAPID FIRE, 9X19MM \/ 10MM OVERPRESSURED, RECOIL SPRINGS, 9X19MM \/ 10MM FMJ",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 43,
-		"weapon_name" : "CRONEN SQUALL",
+		"weapon_name" : "CRONEN SQUALL (MW2)",
 		"barrel" : "SB6.8 16\", LR6.8 22\", HR6.8 BARREL",
 		"stock" : "B13 PAD, B66 PAD, FJX Z-PAD 9",
 		"ammunition" : ".277 LOW GRAIN ROUNDS, .277 HIGH GRAIN ROUNDS, .277 ROUND NOSE, 6.8 ARMOR PIERCING, 6.8 COMPOSITE, 6.8 FRANGIBLE, 6.8 HOLLOWPOINT, 6.8 HIGH VELOCITY, 6.8 OVERPRESSURED +P, 6.8 INCENDIARY",
@@ -1202,7 +1244,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 44,
@@ -1230,7 +1273,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 45,
@@ -1258,7 +1302,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING, DEEP BREATH",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 46,
@@ -1286,7 +1331,8 @@
 		"fire mods" : "RAPID FIRE, 7.62 NATO OVERPRESSURED, RECOIL SPRINGS, 7.62 NATO FMJ",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 47,
@@ -1314,7 +1360,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 48,
@@ -1342,7 +1389,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 49,
@@ -1370,7 +1418,8 @@
 		"fire mods" : "RAPID FIRE, 7.62X39MM OVERPRESSURED, RECOIL SPRINGS, 7.62X39MM FMJ",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 50,
@@ -1398,7 +1447,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 51,
@@ -1426,7 +1476,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 52,
@@ -1454,7 +1505,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 53,
@@ -1482,7 +1534,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 54,
@@ -1510,7 +1563,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 55,
@@ -1538,7 +1592,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 56,
@@ -1566,7 +1621,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING, DEEP BREATH, FOCUS",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 57,
@@ -1594,7 +1650,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 58,
@@ -1622,7 +1679,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 59,
@@ -1650,7 +1708,8 @@
 		"fire mods" : "RAPID FIRE, 7.62 NATO OVERPRESSURED, 7.62 NATO FMJ, RECOIL SPRINGS",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 60,
@@ -1678,7 +1737,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 61,
@@ -1706,11 +1766,12 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 62,
-		"weapon_name" : "FiNN LMG",
+		"weapon_name" : "FiNN LMG (MW19)",
 		"barrel" : "XRK PRO TWIST, XRK PRO TWIST ADVERSE, FACTORY ADVERSE, XRK LONGSHOT ADVANTAGE, XRK LONGSHOT ADVERSE, FTAC VC-8 HARRIER, FTAC VC-8 HARRIER ADVERSE",
 		"stock" : "XRK CITADEL, XRK M309 FORWARD ASSAULT, NO STOCK, XRK CHAINSAW",
 		"ammunition" : "",
@@ -1734,7 +1795,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 63,
@@ -1762,7 +1824,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING, DEEP BREATH, BURST",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 64,
@@ -1790,7 +1853,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 65,
@@ -1818,7 +1882,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 66,
@@ -1846,7 +1911,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 67,
@@ -1874,7 +1940,8 @@
 		"fire mods" : "RAPID FIRE, 5.56 NATO OVERPRESSURED, RECOIL SPRINGS, 5.56 NATO FMJ",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 68,
@@ -1902,7 +1969,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 69,
@@ -1930,7 +1998,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 70,
@@ -1958,7 +2027,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 71,
@@ -1986,7 +2056,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 72,
@@ -2014,7 +2085,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING, DEEP BREATH",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 73,
@@ -2042,7 +2114,8 @@
 		"fire mods" : "RAPID FIRE, 7.62 NATO OVERPRESSURED, RECOIL SPRINGS, 7.62 NATO FMJ",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 74,
@@ -2070,7 +2143,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 75,
@@ -2098,7 +2172,8 @@
 		"fire mods" : "RAPID FIRE, 7.62 NATO OVERPRESSURED, RECOIL SPRINGS, 7.62 NATO FMJ",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 76,
@@ -2126,7 +2201,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 77,
@@ -2154,7 +2230,8 @@
 		"fire mods" : "RAPID FIRE, 5.56 NATO OVERPRESSURED, RECOIL SPRINGS, 5.56 NATO FMJ",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 78,
@@ -2182,7 +2259,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 79,
@@ -2210,7 +2288,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING, DEEP BREATH, BURST",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 80,
@@ -2238,7 +2317,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 81,
@@ -2266,7 +2346,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 82,
@@ -2294,7 +2375,8 @@
 		"fire mods" : "RAPID FIRE, 9X18MM MAKAROV OVERPRESSURED, RECOIL SPRINGS, 9X18MM MAKAROV FMJ",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 83,
@@ -2322,7 +2404,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 84,
@@ -2350,7 +2433,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 85,
@@ -2378,7 +2462,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 86,
@@ -2406,7 +2491,8 @@
 		"fire mods" : "RAPID FIRE, .45 ACP OVERPRESSURED, RECOIL SPRINGS, .45 ACP FMJ",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 87,
@@ -2434,7 +2520,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 88,
@@ -2462,7 +2549,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 89,
@@ -2490,7 +2578,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 90,
@@ -2518,7 +2607,8 @@
 		"fire mods" : "RAPID FIRE, 108MM FMJ, 108MM OVERPRESSURED",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 91,
@@ -2546,7 +2636,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 92,
@@ -2574,7 +2665,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 93,
@@ -2602,7 +2694,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 94,
@@ -2630,7 +2723,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 95,
@@ -2658,7 +2752,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 96,
@@ -2686,7 +2781,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 97,
@@ -2714,7 +2810,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 98,
@@ -2742,7 +2839,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 99,
@@ -2770,7 +2868,8 @@
 		"fire mods" : "RAPID FIRE, 9X18MM MAKAROV OVERPRESSURED, RECOIL SPRINGS, 9X18MM MAKAROV FMJ",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 100,
@@ -2798,7 +2897,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 101,
@@ -2826,11 +2926,12 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 102,
-		"weapon_name" : "KASTOV 762",
+		"weapon_name" : "KASTOV 762 (MW2)",
 		"barrel" : "KAS-10 584MM BARREL, KAS-7 406M, IG-K30 406MM, KASTOVIA 343, 342MM SAKIN KL",
 		"stock" : "KSTV-RPK FACTORY, IVANOV WOOD STOCK, FT TAC-ELITE STOCK, MARKEEV R7 STOCK, KASTOV-RAMA, PROLITE TL3 STOCK, BROADSIDE FCT, EXO-TAC",
 		"ammunition" : "7.62X39MM HIGH GRAIN ROUNDS, 7.62X39MM LOW GRAIN ROUNDS, 7.62X39MM ROUND NOSE, 7.62X39MM MONO, 7.62X39MM FRANGIBLE, 7.62X39MM HOLLOWPOINT, 7.62X39MM ARMOR PIERCING, OVERPRESSED +P, 7.62X39MM HIGH VELOCITY",
@@ -2854,7 +2955,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 103,
@@ -2882,7 +2984,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING, DEEP BREATH, FOCUS",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 104,
@@ -2910,7 +3013,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 105,
@@ -2938,7 +3042,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 106,
@@ -2966,7 +3071,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 107,
@@ -2994,7 +3100,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 108,
@@ -3022,7 +3129,8 @@
 		"fire mods" : "RAPID FIRE, 5.56 NATO OVERPRESSURED, RECOIL SPRINGS, 5.56 NATO FMJ",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 109,
@@ -3050,7 +3158,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING, DEEP BREATH, BURST",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 110,
@@ -3078,7 +3187,8 @@
 		"fire mods" : "RAPID FIRE, 9X19MM PARABELLUM OVERPRESSURED, RECOIL SPRINGS, 9X19MM PARABELLUM FMJ, KOMPAKT 92 3-ROUND BURST MOD",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 111,
@@ -3106,7 +3216,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 112,
@@ -3134,7 +3245,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 113,
@@ -3162,7 +3274,8 @@
 		"fire mods" : "RAPID FIRE, 5.56 NATO OVERPRESSURED, RECOIL SPRINGS, 5.56 NATO FMJ",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 114,
@@ -3190,7 +3303,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 115,
@@ -3218,7 +3332,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 116,
@@ -3246,7 +3361,8 @@
 		"fire mods" : "RAPID FIRE MOD, 9X39MM SOVIET OVERPRESSURED, RECOIL SPRINGS, 9X39MM SOVIET FMJ",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 117,
@@ -3274,7 +3390,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 118,
@@ -3302,7 +3419,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 119,
@@ -3330,7 +3448,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 120,
@@ -3358,7 +3477,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 121,
@@ -3386,7 +3506,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 122,
@@ -3414,7 +3535,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 123,
@@ -3442,7 +3564,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 124,
@@ -3470,7 +3593,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 125,
@@ -3498,7 +3622,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 126,
@@ -3526,7 +3651,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 127,
@@ -3554,7 +3680,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 128,
@@ -3582,7 +3709,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 129,
@@ -3610,7 +3738,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 130,
@@ -3638,7 +3767,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 131,
@@ -3666,7 +3796,8 @@
 		"fire mods" : "RAPID FIRE, 7.62 NATO OVERPRESSURED, 7.62 NATO FMJ",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 132,
@@ -3694,7 +3825,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 133,
@@ -3722,7 +3854,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 134,
@@ -3750,7 +3883,8 @@
 		"fire mods" : "RAPID FIRE, 7.62 NATO OVERPRESSURED, 7.62 NATO FMJ",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 135,
@@ -3778,7 +3912,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 136,
@@ -3806,7 +3941,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 137,
@@ -3834,7 +3970,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 138,
@@ -3862,11 +3999,12 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING, AKIMBO",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 139,
-		"weapon_name" : "M4",
+		"weapon_name" : "M4 (MW2)",
 		"barrel" : "HIGHTOWER 20\" BARREL, 419MM EXF BARREL, 14\" CARBINE SHROUD, 11.5\" T-H4 BARREL, 11.5\" CARBINE SHROUD, TEMPUS TRENCH PRO, 7.5\" TEMPUS FIREBRAND",
 		"stock" : "JAK CUTTHROAT, RAVAGE-8, DEMO FADE PRO STOCK, TEMPUS P80 STRIKE STOCK, DEMO PRECISION ELITE FACTORY, CORIO PRECIO FACTORY, DEMO D50 BUFFER TUBE, TORRENT SPAN-9, PSO HEAVY",
 		"ammunition" : "5.56 NATO LOW GRAIN ROUNDS, 5.56 NATO HIGH GRAIN ROUNDS, 5.56 NATO ROUND NOSE, 5.56 NATO MONO, 5.56 NATO FRANGIBLE, 5.56 NATO HOLLOWPOINT, 5.56 NATO ARMOR PIERCING, 5.56 NATO OVERPRESSURED +P, 5.56 NATO HIGH VELOCITY",
@@ -3890,7 +4028,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 140,
@@ -3918,7 +4057,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING, DEEP BREATH, BURST",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 141,
@@ -3946,7 +4086,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 142,
@@ -3974,7 +4115,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 143,
@@ -4002,7 +4144,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 144,
@@ -4030,7 +4173,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 145,
@@ -4058,7 +4202,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 146,
@@ -4086,7 +4231,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 147,
@@ -4114,7 +4260,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 148,
@@ -4142,7 +4289,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 149,
@@ -4170,7 +4318,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 150,
@@ -4198,7 +4347,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING, DEEP BREATH, FOCUS",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 151,
@@ -4226,7 +4376,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - WOUNDING",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 152,
@@ -4254,7 +4405,8 @@
 		"fire mods" : "RAPID FIRE, 5.56 NATO OVERPRESSURED, RECOIL SPRINGS, 5.56 NATO FMJ",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 153,
@@ -4282,7 +4434,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 154,
@@ -4310,7 +4463,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 155,
@@ -4338,7 +4492,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING, BURST",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 156,
@@ -4366,7 +4521,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 157,
@@ -4394,7 +4550,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 158,
@@ -4422,7 +4579,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 159,
@@ -4450,7 +4608,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 160,
@@ -4478,7 +4637,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 161,
@@ -4506,11 +4666,12 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 162,
-		"weapon_name" : "ODEN",
+		"weapon_name" : "ODEN (MW19)",
 		"barrel" : "ODEN FACTORY 810MM, ODEN FACTORY 730MM, ODEN FACTORY 420MM",
 		"stock" : "FORGE TAC BALLAST PACK, ODEN ULTRALIGHT HOLLOW, FTAC XL ELITE COMB",
 		"ammunition" : "",
@@ -4534,7 +4695,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING, DEEP BREATH, BURST (X2)",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 163,
@@ -4562,7 +4724,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 164,
@@ -4590,7 +4753,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 165,
@@ -4618,7 +4782,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 166,
@@ -4646,7 +4811,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 167,
@@ -4674,7 +4840,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 168,
@@ -4702,7 +4869,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 169,
@@ -4730,7 +4898,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 170,
@@ -4758,7 +4927,8 @@
 		"fire mods" : "RAPID FIRE, 9X18MM MAKAROV OVERPRESSURED, RECOIL SPRINGS, 9X18MM MAKAROV FMJ",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 171,
@@ -4786,7 +4956,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 172,
@@ -4814,7 +4985,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 173,
@@ -4842,7 +5014,8 @@
 		"fire mods" : "RAPID FIRE, 7.62X25MM TOKAREV OVERPRESSURED, RECOIL SPRINGS, 7.62X25MM TOKAREV FMJ",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 174,
@@ -4870,7 +5043,8 @@
 		"fire mods" : "RAPID FIRE, 5.45X39MM OVERPRESSURED, RECOIL SPRINGS, 5.45X39MM FMJ",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 175,
@@ -4898,7 +5072,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 176,
@@ -4926,7 +5101,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 177,
@@ -4954,7 +5130,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING",
 		"pumps" : "FSS R9-0 BULLDOG, FTAC ULTRALIGHT PUMP, FTAC CLOSE QUARTERS PRO",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 178,
@@ -4982,7 +5159,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 179,
@@ -5010,7 +5188,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 180,
@@ -5038,7 +5217,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 181,
@@ -5066,7 +5246,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING, DEEP BREATH, BURST",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 182,
@@ -5094,7 +5275,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 183,
@@ -5122,7 +5304,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 184,
@@ -5150,7 +5333,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 185,
@@ -5178,7 +5362,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 186,
@@ -5206,7 +5391,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING, AKIMBO",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 187,
@@ -5234,7 +5420,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 188,
@@ -5262,7 +5449,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 189,
@@ -5290,7 +5478,8 @@
 		"fire mods" : "RAPID FIRE , 9X19MM PARABELLUM OVERPRESSURED, RECOIL SPRINGS, 9X19MM PARABELLUM FMJ",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 190,
@@ -5318,11 +5507,12 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 191,
-		"weapon_name" : "SIGNAL 50",
+		"weapon_name" : "SIGNAL 50 (MW2)",
 		"barrel" : "29\" TV KILO-50, FSS JETSTREAM, 23.5\" SA FIFTY-H7, 21.5\" FLUTED FIFTY",
 		"stock" : "FSS ECHO STOCK, SO INLINE STOCK, FTAC INVISI-670 STOCK",
 		"ammunition" : ".50 CAL HIGH GRAIN ROUNDS, .50 CAL LOW GRAIN ROUNDS, .50 CAL MONO, .50 CAL SPIRE POINT ROUNDS, .50 CAL FRANGIBLE, .50 CAL ARMOR PIERCING, .50 CAL HIGH VELOCITY, .50 CAL INCENDIARY, .50 CAL EXPLOSIVE",
@@ -5346,7 +5536,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 192,
@@ -5374,7 +5565,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 193,
@@ -5402,7 +5594,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 194,
@@ -5430,7 +5623,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 195,
@@ -5458,7 +5652,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 196,
@@ -5486,7 +5681,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 197,
@@ -5514,7 +5710,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 198,
@@ -5542,7 +5739,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 199,
@@ -5570,7 +5768,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 200,
@@ -5598,7 +5797,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 201,
@@ -5626,7 +5826,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 202,
@@ -5654,7 +5855,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 203,
@@ -5682,7 +5884,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 204,
@@ -5710,7 +5913,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 205,
@@ -5738,7 +5942,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 206,
@@ -5766,7 +5971,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 207,
@@ -5794,7 +6000,8 @@
 		"fire mods" : "RAPID FIRE, .22 WMR OVERPRESSURED, RECOIL SPRINGS, .22 WMR FMJ",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 208,
@@ -5822,7 +6029,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 209,
@@ -5850,7 +6058,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 210,
@@ -5878,7 +6087,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 211,
@@ -5906,7 +6116,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 212,
@@ -5934,7 +6145,8 @@
 		"fire mods" : "RAPID FIRE, 7.62X54MMR OVERPRESSURED, RECOIL SPRINGS, 7.62X54MMR FMJ",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 213,
@@ -5962,7 +6174,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING, AKIMBO",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 214,
@@ -5990,7 +6203,8 @@
 		"fire mods" : "RAPID FIRE, 5.56 NATO OVERPRESSURED, RECOIL SPRINGS, 5.56 NATO FMJ, SWAT 5.56 GRAU CONVERSION",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 215,
@@ -6018,7 +6232,8 @@
 		"fire mods" : "TANTO.22 BINARY TRIGGER, RAPID FIRE, .22 WMR OVERPRESSURED, RECOIL SPRINGS, .22 WMR FMJ",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 216,
@@ -6046,7 +6261,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 217,
@@ -6074,7 +6290,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 218,
@@ -6102,7 +6319,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 219,
@@ -6130,7 +6348,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 220,
@@ -6158,7 +6377,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 221,
@@ -6186,7 +6406,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 222,
@@ -6214,7 +6435,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 223,
@@ -6242,7 +6464,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 224,
@@ -6270,7 +6493,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 225,
@@ -6298,7 +6522,8 @@
 		"fire mods" : "RAPID FIRE MOD, 7.62 NATO OVERPRESSURED, RECOIL SPRINGS, 7.62 NATO FMJ",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 226,
@@ -6326,7 +6551,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 227,
@@ -6354,7 +6580,8 @@
 		"fire mods" : "RAPID FIRE, 7.62X54MMR OVERPRESSURED, RECOIL SPRINGS, 7.62X54MMR FMJ",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 228,
@@ -6382,7 +6609,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 229,
@@ -6410,11 +6638,12 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 230,
-		"weapon_name" : "VEL 46",
+		"weapon_name" : "VEL 46 (MW2)",
 		"barrel" : "TANGO 228 BARREL, SCHLAGER RV-B, SCHLAGER L203 BARREL, LACH-DX 203MM, LACHMANN DART 165MM, LACH-152 ZULU, LM SERIES-7",
 		"stock" : "LM PRECISION STOCK, ASSAULT-60 STOCK, DEMO RXT STOCK, VEL A-568 COLLAPSED",
 		"ammunition" : "4.6MM FRANGIBLE, 4.6MM HOLLOWPOINT, 4.6MM ARMOR PIERCING, 4.6MM OVERPRESSURED +P",
@@ -6438,7 +6667,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 231,
@@ -6466,7 +6696,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 232,
@@ -6494,7 +6725,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING",
 		"pumps" : "",
-		"pump grip" : "XRK RACE GRIP, VLK PRIME PUMP GRIP, XRK RELIAGRIP"
+		"pump grip" : "XRK RACE GRIP, VLK PRIME PUMP GRIP, XRK RELIAGRIP",
+		"cylinder" : null
 	},
 	{
 		"id" : 233,
@@ -6522,7 +6754,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 234,
@@ -6550,7 +6783,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 235,
@@ -6578,7 +6812,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 236,
@@ -6606,7 +6841,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 237,
@@ -6634,7 +6870,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 238,
@@ -6662,7 +6899,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING, AKIMBO",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 239,
@@ -6690,7 +6928,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 240,
@@ -6718,7 +6957,8 @@
 		"fire mods" : "RAPID FIRE, 5.56 NATO OVERPRESSURED, RECOIL SPRINGS, 5.56 NATO FMJ, XM4 3-ROUND BURST MOD",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 241,
@@ -6746,7 +6986,8 @@
 		"fire mods" : "RAPID FIRE, 7.62 NATO OVERPRESSURED, RECOIL SPRINGS, 7.62 NATO FMJ",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 242,
@@ -6774,7 +7015,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 243,
@@ -6802,7 +7044,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 244,
@@ -6830,7 +7073,8 @@
 		"fire mods" : "RAPID FIRE, 12 GAUGE SLUG, RECOIL SPRINGS, 12 GAUGE DRAGON'S BREATH",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 245,
@@ -6858,7 +7102,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 246,
@@ -6886,7 +7131,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING, AKIMBO",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 247,
@@ -6914,7 +7160,8 @@
 		"fire mods" : "RAPID FIRE, 12 GAUGE SLUG, 12 GAUGE DRAGON'S BREATH",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 248,
@@ -6942,7 +7189,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 249,
@@ -6970,7 +7218,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 250,
@@ -6998,7 +7247,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 251,
@@ -7026,7 +7276,8 @@
 		"fire mods" : "",
 		"perk" : "HEAVY HITTER, FMJ, FULLY LOADED, SLEIGHT OF HAND, MO' MONEY, FAST MELEE, RECON, FRANGIBLE - DISABLING, FRANGIBLE - WOUNDING, DEEP BREATH, BURST",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 252,
@@ -7054,7 +7305,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 253,
@@ -7082,7 +7334,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 254,
@@ -7110,7 +7363,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 255,
@@ -7138,7 +7392,8 @@
 		"fire mods" : "",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : ""
+		"pump grip" : "",
+		"cylinder" : null
 	},
 	{
 		"id" : 256,
@@ -7166,7 +7421,8 @@
 		"fire mods" : "RAPID FIRE, 5.56 NATO OVERPRESSURED, RECOIL SPRINGS, 5.56 NATO FMJ",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 257,
@@ -7194,7 +7450,8 @@
 		"fire mods" : "RAPID FIRE, 5.56 NATO OVERPRESSURED, RECOIL SPRINGS, 5.56 NATO FMJ",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 258,
@@ -7222,7 +7479,8 @@
 		"fire mods" : "RAPID FIRE, .357 MAGNUM FMJ, .357 MAGNUM OVERPRESSURED, RECOIL SPRINGS",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 259,
@@ -7250,7 +7508,8 @@
 		"fire mods" : "RAPID FIRE, 5.56 NATO OVERPRESSURED, 5.56 NATO FMJ, RECOIL SPRINGS",
 		"perk" : null,
 		"pumps" : "",
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 260,
@@ -7278,7 +7537,8 @@
 		"fire mods" : "RAPID FIRE, 9X19MM OVERPRESSURED, 9X19MM FMJ, RECOIL SPRINGS",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 261,
@@ -7306,7 +7566,8 @@
 		"fire mods" : "BOLT CARRIER GROUP, 5.56 NATO OVERPRESSURED, BUFFER SPRING, MFS 5.56 NATO FMJ",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 262,
@@ -7334,7 +7595,8 @@
 		"fire mods" : "ENHANCED CYCLE SYSTEM, 7.62 SOVIET OVERPRESSURED, BUFFER SPRING, 7.62 SOVIET FMJ",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 263,
@@ -7362,7 +7624,8 @@
 		"fire mods" : "BOLT CARRIER GROUP, 7.62 NATO OVERPRESSURED, RECOIL SYNC UNIT, 7.62 NATO FMJ",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 264,
@@ -7390,7 +7653,8 @@
 		"fire mods" : "BOLT CARRIER GROUP, 4.73 CASELESS OVERPRESSURED, BUFFER SPRING, 4.73 CASELESS FMJ",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 265,
@@ -7418,7 +7682,8 @@
 		"fire mods" : "BOLT CARRIER GROUP, 5.56 NATO OVERPRESSURED, RECOIL SYNC UNIT, 5.56 FMJ",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 266,
@@ -7446,7 +7711,8 @@
 		"fire mods" : "5.7X28MM OVERPRESSURED, BUFFER SPRING, 5.7X2MM FMJ, BOLT CARRIER GROUP",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 267,
@@ -7474,7 +7740,8 @@
 		"fire mods" : "BOLT CARRIER GROUP, .45 CAL OVERPRESSURED, RECOIL SYNC UNIT, .45 CAL FMJ",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 268,
@@ -7502,7 +7769,8 @@
 		"fire mods" : "ENHANCED CYCLE SYSTEM, 9MM PARABELLUM OVERPRESSURED, ACCELERATED RECOIL SYSTEM, 9MM PARABELLUM FMJ",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 269,
@@ -7530,7 +7798,8 @@
 		"fire mods" : "BOLT CARRIER GROUP, 9MM PARABELLUM OVERPRESSURED, ACCELERATED RECOIL SYSTEM, 9MM PARABELLUM FMJ",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 270,
@@ -7558,7 +7827,8 @@
 		"fire mods" : "BOLT CARRIER GROUP, .45 CAL OVERPRESSURED, ACCELERATED RECOIL SYSTEM, .45 CAL FMJ",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 271,
@@ -7586,7 +7856,8 @@
 		"fire mods" : "BOLT CARRIER GROUP, 5.56X30MM OVERPRESSURED, RECOIL SYNC UNIT, 5.56X30MM FMJ",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 272,
@@ -7614,7 +7885,8 @@
 		"fire mods" : "ENHANCED CYCLE SYSTEM, 5.7X28MM OVERPRESSURED, ACCELERATED RECOIL SYSTEM, 5.7X28MM FMJ",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 273,
@@ -7642,7 +7914,8 @@
 		"fire mods" : "12 GAUGE SLUG, 12 GAUGE DRAGONS BREATH, BUFFER SPRING, PUMP GUIDE ROD",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 274,
@@ -7670,7 +7943,8 @@
 		"fire mods" : "TURNKEY RAPID DRUM, 12 GAUGE DRAGONS BREATH, 12 GAUGE SLUG, RECOIL SYNC UNIT",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 275,
@@ -7698,7 +7972,8 @@
 		"fire mods" : "12 GAUGE SHORT DRAGONS BREATH, ENHANCED CYCLE SYSTEM, 12 GAUGE SHORT SLUG, BUFFER SPRING",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 276,
@@ -7726,7 +8001,8 @@
 		"fire mods" : "BOLT CARRIER GROUP, 7.62 NATO OVERPRESSURED, ACCELERATED RECOIL SYSTEM, 7.62 NATO FMJ",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 277,
@@ -7754,7 +8030,8 @@
 		"fire mods" : "BOLT CARRIER GROUP, 5.56 CASELESS OVERPRESSURED, ACCELERATED RECOIL SYSTEM, 5.56 CASELESS FMJ",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 278,
@@ -7782,7 +8059,8 @@
 		"fire mods" : "BOLT CARRIER GROUP, 5.56 NATO OVERPRESSURED, BUFFER SPRING, 5.56 NATO FMJ",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 279,
@@ -7810,7 +8088,8 @@
 		"fire mods" : "MFS SNAP TRIGGER, .308 NATO OVERPRESSURED, BUFFER SPRING, .308 NATO FMJ",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 280,
@@ -7838,7 +8117,8 @@
 		"fire mods" : "BOLT CARRIER GROUP, 7.62 NATO OVERPRESSURED, RECOIL SYNC UNIT, 7.62 NATO FMJ",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 281,
@@ -7866,7 +8146,8 @@
 		"fire mods" : "LIGHT BOLT, 7.62 NATO OVERPRESSURED, ACCELERATED RECOIL SYSTEM, 7.62 NATO FMJ",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 282,
@@ -7894,7 +8175,8 @@
 		"fire mods" : "LW TRIGGER, .300 WM OVERPRESSURED, BUFFER SPRING, .300 WM FMJ",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 283,
@@ -7922,7 +8204,8 @@
 		"fire mods" : "QUICK CHARGE, 7.62 NATO OVERPRESSURED, ACCELERATED RECOIL SYSTEM, 7.62 NATO FMJ",
 		"perk" : "",
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 284,
@@ -7950,7 +8233,8 @@
 		"fire mods" : "MATCH GRADE TRIGGER, .45 CAL OVERPRESSURED, PISTOL RECOIL SPRING, .45 CAL FMJ",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 285,
@@ -7978,7 +8262,8 @@
 		"fire mods" : "ENHANCED CYCLE SYSTEM, 5.7X28MM OVERPRESSURED, ACCELERATED RECOIL SYSTEM, 5.7X28MM FMJ",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 286,
@@ -8006,7 +8291,8 @@
 		"fire mods" : "BOLT CARRIER GROUP, 9MM PARABELLUM OVERPRESSURED, RECOIL SYNC UNIT, 9MM PARABELLUM FMJ",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 287,
@@ -8034,7 +8320,8 @@
 		"fire mods" : "5.56 NATO FMJ, BOLT CARRIER GROUP, 5.56 NATO OVERPRESSURED, BUFFER SPRING",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 288,
@@ -8062,7 +8349,8 @@
 		"fire mods" : "BOLT CARRIER GROUP, 9X21MM OVERPRESSURED, BUFFER SPRING, 9X21MM FMJ",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 289,
@@ -8090,7 +8378,8 @@
 		"fire mods" : "MFS 48-DREAD BURST MOD, 5.45 OVERPRESSURED, BUFFER SPRING, 5.45 FMJ",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 290,
@@ -8118,7 +8407,8 @@
 		"fire mods" : "MFS HEATED ECHO ROUNDS, BOLT CARRIER GROUP, BUFFER SPRINGS",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 291,
@@ -8146,7 +8436,8 @@
 		"fire mods" : "BOLT CARRIER GROUP, 4.6X30MM OVERPRESSURED, RECOIL SYNC UNIT, 4.6X30MM FMJ",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 292,
@@ -8174,7 +8465,8 @@
 		"fire mods" : "LIGHT BOLT, .338 LM OVERPRESSURED, RECOIL SPRING ASSEMBLY, .338 LM FMJ",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 293,
@@ -8202,7 +8494,8 @@
 		"fire mods" : "BOLT CARRIER GROUP, .45 CAL OVERPRESSURED, RECOIL SPRINGS ASSEMBLY, .45 CAL FMJ, .40 CAL OVERPRESSURED, .40 CAL FMJ",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 294,
@@ -8213,7 +8506,7 @@
 		"muzzle" : "REDWELL SHADE-X SUPPRESSOR, HKO SUPPRESSOR, AKITA FULL BORE-12, BREACHER ONYX BRAKE, FANG MODIFIED CHOKE, MONOLITHIC SUPPRESSOR, LTI STENTORIAN BRAKE",
 		"rear grip" : "ALIGN-LITE GRIP, DASHBOUND GRIP, EAM BUFFER GRIP, DROPZONE GRIP. LTI DAWNVOID GRIP",
 		"optic" : "LTI MINI, VAS MICROFLEX, LETHAL TOOLS ELO, EAM MICRO DOT, VAS LED, LTI REFLEX, GREAVES RED DOT, K&S SLIM REFLEX, EAM XL REFLEX, PRISMATECH DIGITAL HOLO, EMT3 HOLO MK.2, KEPLER T-RANGE HOLO, SOLARIS HOLO-IR, EAM DYAD XL, LTI TARGET FINDER V.2, MILLIMETER SCANNER, REDWELL 30-S 2X, GREAVES ACCUSPOT 3X, KEPLER ULTRA 4X, PRISMATECH TURBO 4X, VAS DUO HYBRID SIGHT, BOWEN X-25 IR, EAM DUAL ZOOM, FANG HOVERPOINT ELO",
-		"underbarrel" : "FORCEC STABILIZER HANDSTOP, IRONHOLD ANGLED GRIP, REDWELL DASH HANDSTOP, SAPPER GUARD HANDSTOP",
+		"underbarrel" : "FORCE STABILIZER HANDSTOP, IRONHOLD ANGLED GRIP, REDWELL DASH HANDSTOP, SAPPER GUARD HANDSTOP",
 		"magazine" : "H-COMB EXTENDED MAG, COLLIE FLIP MAG, BOWEN BIGHORN DRUM, STREAMLINE FAST MAG",
 		"laser" : "CONVERGENCE BOX LASER, 2MW ADAPTIVE TACTICAL LASER, 1MW INSTINCT LASER ARRAY, 3MW MOTION STRIKE LASER, 5MW LOCKSTEP LASER, MFS PULSE FIRE TACLIGHT",
 		"comb" : null,
@@ -8230,7 +8523,8 @@
 		"fire mods" : "12 GAUGE SLUG, 12 GAUGE DRAGON'S BREATH, LW TRIGGER, ACCELERATED RECOIL SYSTEM",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 295,
@@ -8258,7 +8552,8 @@
 		"fire mods" : "BOLT CARRIER GROUP, 5.56 NATO OVERPRESSURED, RECOIL SYNC UNIT, 5.56 NATO FMJ, MFS PENTA BURST MOD",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 296,
@@ -8286,7 +8581,8 @@
 		"fire mods" : "BOLT CARRIER GROUP, 7.62 SOVIET OVERPRESSURED, BUFFER SPRING, 7.62 SOVIET FMJ",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 297,
@@ -8314,7 +8610,8 @@
 		"fire mods" : "BOLT CARRIER GROUP, 5.56 NATO OVERPRESSURED, BUFFER SPRING, 5.56 NATO FMJ",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 298,
@@ -8342,7 +8639,8 @@
 		"fire mods" : "MFS 5.56M DEFENSE CONVERSION, BOLT CARRIER GROUP, BUFFER SPRINGS, 9MM PARABELLUM OVERPRESSURED, 9MM PARABELLUM FMJ",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 299,
@@ -8370,7 +8668,8 @@
 		"fire mods" : ".45 CAL OVERPRESSURED, RECOIL SYNC UNIT, .45 CAL FMJ, SEAR FAST TRIGGER",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 300,
@@ -8398,7 +8697,8 @@
 		"fire mods" : "QUICK BOLT, .300 WM OVERPRESSURED, RECOIL SYNC UNIT, .300 WM FMJ",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 301,
@@ -8426,7 +8726,8 @@
 		"fire mods" : "BOLT CARRIER GROUP, 9MM PARABELLUM OVERPRESSURED, ACCELERATED RECOIL SYSTEM, 9MM PARABELLUM FMJ",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 302,
@@ -8454,7 +8755,8 @@
 		"fire mods" : "FAST TRIGGER, 7.62 NATO OVERPRESSURED, ACCELERATED RECOIL SYSTEM, 7.62 NATO FMJ",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 303,
@@ -8482,7 +8784,8 @@
 		"fire mods" : "BOLT CARRIER GROUP, 5.7X28MM OVERPRESSURED, RECOIL SYNC UNIT, 5.7X28MM FMJ",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 305,
@@ -8510,7 +8813,8 @@
 		"fire mods" : "BOLT CARRIER GROUP, 5.45 OVERPRESSURED, BUFFER SPRING, 5.45 FMJ",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 306,
@@ -8538,7 +8842,8 @@
 		"fire mods" : null,
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 307,
@@ -8566,7 +8871,8 @@
 		"fire mods" : "BOLT CARRIER GROUP, 8X57MM OVERPRESSURED, BUFFER SPRING, 8X57MM FMJ",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 308,
@@ -8594,7 +8900,8 @@
 		"fire mods" : "BOLT CARRIER GROUP, 9MM PARABELLUM OVERPRESSURED, BUFFER SPRING, 9MM PARABELLUM FMJ",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 309,
@@ -8622,7 +8929,8 @@
 		"fire mods" : "BOLT CARRIER GROUP, .300 WM OVERPRESSURED, BUFFER SPRING, .300 WM FMJ",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 310,
@@ -8650,7 +8958,8 @@
 		"fire mods" : "BOLT CARRIER GROUP, 9MM PARABELLUM OVERPRESSURED, RECOIL SYNC UNIT, 9MM PARABELLUM FMJ",
 		"perk" : "",
 		"pumps" : "",
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
 	},
 	{
 		"id" : 311,
@@ -8678,6 +8987,877 @@
 		"fire mods" : "BOLT CARRIER GROUP, 7.62 NATO OVERPRESSURED, 7.62 NATO FMJ",
 		"perk" : null,
 		"pumps" : null,
-		"pump grip" : null
+		"pump grip" : null,
+		"cylinder" : null
+	},
+	{
+		"id" : 312,
+		"weapon_name" : "HAN 86",
+		"barrel" : "HANBIT COMBAT-S 264MM, SA K556 16\", SA H86 465MM, HANBIT RK8 406MM, HANBIT LIGHTNING-7 465MM, HAN 86 SILENCED 413MM",
+		"stock" : "MEIKO LSP-FOLD, FR4 RETRACTABLE STOCK, XRK FIREWRATH STOCK, EXP UMBRAL PRO 7",
+		"ammunition" : "5.56 NATO ARMOR PIERCING, 5.56 NATO FRANGIBLE, 5.56 NATO HOLLOW POINT, 5.56 NATO HIGH VELOCITY, 5.56 NATO OVERPRESSURED",
+		"muzzle" : "ZLR REVERB90, CORVUS LVL-40, FTAC DOMINION, FSS IS40, XRK MIL-TAC SUPPRESSOR, FSS IS300, 816 HELICAL, TZL-110 V1",
+		"rear grip" : "XRK JUSTICE II GRIP, HANBIT H86 GRIP, FTAC GRIPLORD 80",
+		"optic" : "SLIMLINE ELITE, IOTA-D, ZLR TYPE C, SZ PRIMA-4 DOT, SZ MICRO D-3, VLK TRIMMER, SZ SRE-7, FJX 708 PRO, SZ LONEWOLF HOLO, SZ ECHELON HOLO, SZ HELIOS HOLO, KV CORSAC HOLO, BRUEN THRM-60 OPTIC, CRONEN R808, GL K230, CORIO BISECT, SZ LONEWOLF FLIP, SCHLAGER NIGHT VIEW PRO, SCHLAGER 7X, VLK RIZE-40, RVX9 THERMO, LOCUS PX3 CANTED, SCHLAGER DOGFIGHT GI",
+		"underbarrel" : "FSS FIRELINE GRIP, FSS TAC90 GRIP, MIRE-50 TAC GRIP, GW DOMI-9, FSS BEARGRIP, AA54 V.3 BIPOD, MIRI 40MM, TV JUDICATOR",
+		"magazine" : "45 ROUND MAG, 60 ROUND DRUM",
+		"laser" : "SZ GEN.6 PEQ, SA LAZ-500, BRUEN 22-LPW, STOVL IRX-6, EXPEDITE INTRA-5B, CORIO ODSPR+, CORIO 4DV-3",
+		"comb" : null,
+		"trigger action" : null,
+		"guard" : null,
+		"bolt" : null,
+		"arm" : null,
+		"rail" : null,
+		"carry handle" : null,
+		"lever" : null,
+		"loader" : null,
+		"wire" : null,
+		"slings" : null,
+		"fire mods" : null,
+		"perk" : null,
+		"pumps" : null,
+		"pump grip" : null,
+		"cylinder" : null
+	},
+	{
+		"id" : 313,
+		"weapon_name" : "M4 (MW4)",
+		"barrel" : "ZLR DRIFT 16.5\", 11.5\" SHORTLINE BARREL, 18\" LE CROSSWIND, 16\" HIGHMARK BARREL, FT CANNONADE 7\"",
+		"stock" : "NO STOCK, ZLR ASP50 STOCK, DEMO DOZER STOCK, DEMO HVR2 STOCK, PF1 FIXED STOCK, HURRICANE STOCK",
+		"ammunition" : "5.56 NATO ARMOR PIERCING, 5.56 NATO FRANGIBLE, 5.56 NATO HOLLOW POINT, 5.56 NATO HIGH VELOCITY, 5.56 NATO OVERPRESSURED",
+		"muzzle" : "ZLR REVERB90, CORVUS LVL-40, FTAC DOMINION, FSS IS40, XRK MIL-TAC SUPPRESSOR, FSS IS300, 816 HELICAL, TZL-110 V1",
+		"rear grip" : "ZLR PHASE GRIP, BRACE DX GRIP, SCHLAGER STB GRIP",
+		"optic" : "SLIMLINE ELITE, IOTA-D, ZLR TYPE C, SZ PRIMA-4 DOT, SZ MICRO D-3, VLK TRIMMER, SZ SRE-7, FJX 708 PRO, SZ LONEWOLF HOLO, SZ ECHELON HOLO, SZ HELIOS HOLO, KV CORSAC HOLO, BRUEN THRM-60 OPTIC, CRONEN R808, GL K230, CORIO BISECT, SZ LONEWOLF FLIP, SCHLAGER NIGHT VIEW PRO, SCHLAGER 7X, VLK RIZE-40, RVX9 THERMO, LOCUS PX3 CANTED, SCHLAGER DOGFIGHT GI",
+		"underbarrel" : "FSS FIRELINE GRIP, FSS TAC90 GRIP, MIRE-50 TAC GRIP, GW DOMI-9, HURRICANE GRIP, FSS BEARGRIP, AA54 V.3 BIPOD, MIRI 40MM, TV JUDICATOR",
+		"magazine" : "45 ROUND MAG, 60 ROUND DRUM",
+		"laser" : "SZ GEN.6 PEQ, SA LAZ-500, BRUEN 22-LPW, STOVL IRX-6, EXPEDITE INTRA-5B, CORIO ODSPR+, CORIO 4DV-3",
+		"comb" : null,
+		"trigger action" : null,
+		"guard" : null,
+		"bolt" : null,
+		"arm" : null,
+		"rail" : null,
+		"carry handle" : null,
+		"lever" : null,
+		"loader" : null,
+		"wire" : null,
+		"slings" : null,
+		"fire mods" : null,
+		"perk" : null,
+		"pumps" : null,
+		"pump grip" : null,
+		"cylinder" : null
+	},
+	{
+		"id" : 314,
+		"weapon_name" : "HYEON BURST",
+		"barrel" : "MUGI NULLIFIER 482MM, MUGI HWANDO-Z3 521MM, MUGI SEUNGRI-OP 609MM, MUGI INGOEM 559MM",
+		"stock" : "MUGI BAL-202 STOCK, HYEON STOCKPAD TAC, HVY-80 STOCKPAD",
+		"ammunition" : "6.8X43MM ARMOR PIERCING, 6.8X43MM FRANGIBLE, 6.8X43MM HOLLOW POINT, 6.8X43MM HIGH VELOCITY, 6.8X43MM OVERPRESSURED",
+		"muzzle" : "ZLR REVERB90, CORVUS LVL-40, FTAC DOMINION, FSS IS40, XRK MIL-TAC SUPPRESSOR, FSS IS300, 816 HELICAL, TZL-110 V1",
+		"rear grip" : "X-VECTOR 793 GRIP, MUGI IN-R5 GRIP, HYN-MEIPEUL",
+		"optic" : "SLIMLINE ELITE, IOTA-D, ZLR TYPE C, SZ PRIMA-4 DOT, SZ MICRO D-3, VLK TRIMMER, SZ SRE-7, FJX 708 PRO, SZ LONEWOLF HOLO, SZ ECHELON HOLO, SZ HELIOS HOLO, KV CORSAC HOLO, BRUEN THRM-60 OPTIC, CRONEN R808, GL K230, CORIO BISECT, SZ LONEWOLF FLIP, SCHLAGER NIGHT VIEW PRO, SCHLAGER 7X, VLK RIZE-40, RVX9 THERMO, LOCUS PX3 CANTED, SCHLAGER DOGFIGHT GI",
+		"underbarrel" : "FSS FIRELINE GRIP, FSS TAC90 GRIP, MIRE-50 TAC GRIP, GW DOMI-9, FSS BEARGRIP, AA54 V.3 BIPOD, MIRI 40MM, TV JUDICATOR",
+		"magazine" : "40 ROUND MAG, 60 ROUND DRUM MAG",
+		"laser" : "SZ GEN.6 PEQ, SA LAZ-500, BRUEN 22-LPW, STOVL IRX-6, EXPEDITE INTRA-5B, CORIO ODSPR+, CORIO 4DV-3",
+		"comb" : null,
+		"trigger action" : null,
+		"guard" : null,
+		"bolt" : null,
+		"arm" : null,
+		"rail" : null,
+		"carry handle" : null,
+		"lever" : null,
+		"loader" : null,
+		"wire" : null,
+		"slings" : null,
+		"fire mods" : null,
+		"perk" : null,
+		"pumps" : null,
+		"pump grip" : null,
+		"cylinder" : null
+	},
+	{
+		"id" : 315,
+		"weapon_name" : "KASTOV 762 (MW4)",
+		"barrel" : "TT 414-R HIGHTAC, BCS-K 589MM BARREL, HAEBANG MT-414MM, FJX GHOSTFIRE 16.3\"",
+		"stock" : "NO STOCK, KASTOV DOGFIGHTER 27, HANBIT 655L-M STOCK, KASTOV COMBAT LITE STOCK, KASTOV RIDGEWOOD 7, SPETSNAZ S10 STOCK, HANBIT BLITZ V.9",
+		"ammunition" : "7.62 SOVIET ARMOR PIERCING, 7.62 SOVIET FRANGIBLE, 7.62 SOVIET HOLLOW POINT, 7.62 SOVIET HIGH VELOCITY, 7.62 SOVIET OVERPRESSURED",
+		"muzzle" : "EXP R3000-V, FT HYPERPORT 408, FIELD TAC 1.4 COMP, IVANOV QR600, DS RKT-90, GAUGE-12 MONO, 770 UNDERBITE, USENKO 308-1L",
+		"rear grip" : "MUGI OO-YK1 GRIP, FJX KASTOV GRIP, HANBIT TECHGRIP",
+		"optic" : "CRONEN ZERO-K, BRUEN CLASH-40, Z-DOT 9, SZ MICRO D-3, VLK TRIMMER, SZ SRE-7, FJX 708 PRO, SZ LONEWOLF HOLO, SZ ECHELON HOLO, SZ HELIOS HOLO, KV CORSAC HOLO, BRUEN THRM-60 OPTIC, CRONEN R808, GL K230, CORIO BISECT, SZ LONEWOLF FLIP, SCHLAGER NIGHT VIEW PRO, SCHLAGER 7X, VLK RIZE-40, RVX9 THERMO, LOCUS PX3 CANTED, SCHLAGER DOGFIGHT GI",
+		"underbarrel" : "FSS FIRELINE GRIP, FSS TAC90 GRIP, MIRE-50 TAC GRIP, GW DOMI-9, FSS BEARGRIP, AA54 V.3 BIPOD, MIRI 40MM, TV JUDICATOR",
+		"magazine" : "45 ROUND MAG 7.62, 75 ROUND DRUM MAG 7.62",
+		"laser" : "SCHLAGER VISIV-5, XRK CLUTCH-LS, QFL-S4.5, PULSE-MW LASER, EXPEDITE SQUAD-304, EXPEDITE 21 CFR, FJX EVR7",
+		"comb" : null,
+		"trigger action" : null,
+		"guard" : null,
+		"bolt" : null,
+		"arm" : null,
+		"rail" : null,
+		"carry handle" : null,
+		"lever" : null,
+		"loader" : null,
+		"wire" : null,
+		"slings" : null,
+		"fire mods" : null,
+		"perk" : null,
+		"pumps" : null,
+		"pump grip" : null,
+		"cylinder" : null
+	},
+	{
+		"id" : 316,
+		"weapon_name" : "PATRIOT XMR",
+		"barrel" : "SO PILOT-RX 11\", EXP HASTE 8OL 14\", EXP RAID TAC 18.5\", SO 898F 19\"",
+		"stock" : "NO STOCK, XRK RANGER D4, HANBIT MK.3 H70, HANBIT B56T-L9",
+		"ammunition" : "7.62 NATO ARMOR PIERCING, 7.62 NATO FRANGIBLE, 7.62 NATO HOLLOW POINT, 7.62 NATO HIGH VELOCITY, 7.62 NATO 7.62 NATO OVERPRESSURED",
+		"muzzle" : "OCTA-83 COMP, BRUEN R12 GEN. 4, HET-S6 COMP, MEIKO 30CAL-SP, ZLR COLD ECHO, EXP UNDERTOW GEN. 2, TV BITELOCK, MATUZEK BLACKVEIL",
+		"rear grip" : "FJX FURY IV GRIP, SCHLAGER ATTACK-7 GRIP, EXP TR-WRAP",
+		"optic" : "SLIMLINE ELITE, IOTA-D, ZLR TYPE C, SZ PRIMA-4 DOT, SZ MICRO D-3, VLK TRIMMER, SZ SRE-7, FJX 708 PRO, SZ LONEWOLF HOLO, SZ ECHELON HOLO, SZ HELIOS HOLO, KV CORSAC HOLO, BRUEN THRM-60 OPTIC, CRONEN R808, GL K230, CORIO BISECT, SZ LONEWOLF FLIP, SCHLAGER NIGHT VIEW PRO, SCHLAGER 7X, VLK RIZE-40, RVX9 THERMO, LOCUS PX3 CANTED, SCHLAGER DOGFIGHT GI",
+		"underbarrel" : "FSS FIRELINE GRIP, FSS TAC90 GRIP, MIRE-50 TAC GRIP, GW DOMI-9, FSS BEARGRIP, AA54 V.3 BIPOD",
+		"magazine" : "35 ROUND MAG, 50 ROUND DRUM MAG",
+		"laser" : "SZ GEN.6 PEQ, SA LAZ-500, BRUEN 22-LPW, STOVL IRX-6, EXPEDITE INTRA-5B, CORIO ODSPR+, CORIO 4DV-3",
+		"comb" : null,
+		"trigger action" : null,
+		"guard" : null,
+		"bolt" : null,
+		"arm" : null,
+		"rail" : null,
+		"carry handle" : null,
+		"lever" : null,
+		"loader" : null,
+		"wire" : null,
+		"slings" : null,
+		"fire mods" : null,
+		"perk" : null,
+		"pumps" : null,
+		"pump grip" : null,
+		"cylinder" : null
+	},
+	{
+		"id" : 317,
+		"weapon_name" : "ODEN (MW4)",
+		"barrel" : "STONEWALL-12 BARREL, GL BLOCK-12, ROCKFALL-900 BARREL",
+		"stock" : "GL HOX-20 STOCK, VLK NVS-32 PAD, HAEBANG STAL-W5",
+		"ammunition" : "12.7X55MM ARMOR PIERCING, 12.7X55MM FRANGIBLE, 12.7X55MM HOLLOW POINT, 12.7X55MM HIGH VELOCITY, 12.7X55MM OVERPRESSURED",
+		"muzzle" : "BRYSON BULLHIDE 90, ODEN THUNDER-S, K41A2 COMP, VLK SH-S12, SCHLAGER OPERATOR-S70, TV MULTICAL-77, BRCH-9 V.2, VGO-11 FLASH",
+		"rear grip" : null,
+		"optic" : "SLIMLINE ELITE, IOTA-D, ZLR TYPE C, SZ PRIMA-4 DOT, SZ MICRO D-3, VLK TRIMMER, SZ SRE-7, FJX 708 PRO, SZ LONEWOLF HOLO, SZ ECHELON HOLO, SZ HELIOS HOLO, KV CORSAC HOLO, BRUEN THRM-60 OPTIC, CRONEN R808, GL K230, CORIO BISECT, SZ LONEWOLF FLIP, SCHLAGER NIGHT VIEW PRO, SCHLAGER 7X, VLK RIZE-40, RVX9 THERMO, LOCUS PX3 CANTED, SCHLAGER DOGFIGHT GI",
+		"underbarrel" : "FSS FIRELINE GRIP, FSS TAC90 GRIP, MIRE-50 TAC GRIP, GW DOMI-9, FSS BEARGRIP, AA54 V.3 BIPOD, MIRI 40MM, TV JUDICATOR",
+		"magazine" : "30 ROUND MAG",
+		"laser" : "SCHLAGER VISIV-5, XRK CLUTCH-LS, EXPEDITE 21 CFR, FJX EVR7",
+		"comb" : "KV-R98 COMB, NXK-9F COMB",
+		"trigger action" : null,
+		"guard" : null,
+		"bolt" : null,
+		"arm" : null,
+		"rail" : null,
+		"carry handle" : null,
+		"lever" : null,
+		"loader" : null,
+		"wire" : null,
+		"slings" : null,
+		"fire mods" : null,
+		"perk" : null,
+		"pumps" : null,
+		"pump grip" : null,
+		"cylinder" : null
+	},
+	{
+		"id" : 318,
+		"weapon_name" : "AXION",
+		"barrel" : "XRK 09-RTAC PRO, SA DMN-L 30\", CRONEN DC-FORGE 40, MATUZEK S5-BRACE",
+		"stock" : "XRK RELAY 7, XRK FTR-30, TA HARROW STOCK, CRONEN BLACKSTONE-6P",
+		"ammunition" : ".300 BLK ARMOR PIERCING, .300 BLK FRANGIBLE, .300 BLK HOLLOW POINT, .300 BLK OVERPRESSURED",
+		"muzzle" : "ZLR REVERB90, CORVUS LVL-40, FTAC DOMINION, FSS IS40, XRK MIL-TAC SUPPRESSOR, FSS IS300, 816 HELICAL, TZL-110 V1",
+		"rear grip" : "GS50 GRIP, C838 GRIP, MATUZEK LOCKGRIP",
+		"optic" : "SLIMLINE ELITE, IOTA-D, ZLR TYPE C, SZ PRIMA-4 DOT, SZ MICRO D-3, VLK TRIMMER, SZ SRE-7, FJX 708 PRO, SZ LONEWOLF HOLO, SZ ECHELON HOLO, SZ HELIOS HOLO, KV CORSAC HOLO, BRUEN THRM-60 OPTIC, CRONEN R808, GL K230, CORIO BISECT, SZ LONEWOLF FLIP, SCHLAGER NIGHT VIEW PRO, SCHLAGER 7X, VLK RIZE-40, RVX9 THERMO, LOCUS PX3 CANTED, SCHLAGER DOGFIGHT GI",
+		"underbarrel" : "FSS FIRELINE GRIP, FSS TAC90 GRIP, MIRE-50 TAC GRIP, GW DOMI-9, FSS BEARGRIP, AA54 V.3 BIPOD, MIRI 40MM, TV JUDICATOR",
+		"magazine" : "20 ROUND MAG, 40 ROUND MAG, 100 ROUND DRUM",
+		"laser" : "SZ GEN.6 PEQ, SA LAZ-500, BRUEN 22-LPW, STOVL IRX-6, EXPEDITE INTRA-5B, CORIO ODSPR+, CORIO 4DV-3",
+		"comb" : null,
+		"trigger action" : null,
+		"guard" : null,
+		"bolt" : null,
+		"arm" : null,
+		"rail" : null,
+		"carry handle" : null,
+		"lever" : null,
+		"loader" : null,
+		"wire" : null,
+		"slings" : null,
+		"fire mods" : null,
+		"perk" : null,
+		"pumps" : null,
+		"pump grip" : null,
+		"cylinder" : null
+	},
+	{
+		"id" : 319,
+		"weapon_name" : "CRONEN SQUALL (MW4)",
+		"barrel" : "DAWNSTRIKE OP 16.5\", CRONEN EAGLEHAWK 19\", BRYSON LONGHORN 20\", FJX SYPHER 27\"",
+		"stock" : null,
+		"ammunition" : "6.8 WRATH ARMOR PIERCING, 6.8 WRATH FRANGIBLE, 6.8 WRATH HOLLOW POINT, 6.8 WRATH HIGH VELOCITY, 6.8 WRATH OVERPRESSURED",
+		"muzzle" : "OCTA-83 COMP, BRUEN R12 GEN. 4, HET-S6 COMP, MEIKO 30CAL-SP, ZLR COLD ECHO, EXP UNDERTOW GEN. 2, TV BITELOCK, MATUZEK BLACKVEIL",
+		"rear grip" : "CRONEN SQL GRIP, FSS GRIP 50, FSS SQ-XT2",
+		"optic" : "SLIMLINE ELITE, IOTA-D, ZLR TYPE C, SZ PRIMA-4 DOT, SZ MICRO D-3, VLK TRIMMER, SZ SRE-7, FJX 708 PRO, SZ LONEWOLF HOLO, SZ ECHELON HOLO, SZ HELIOS HOLO, KV CORSAC HOLO, BRUEN THRM-60 OPTIC, CRONEN R808, GL K230, CORIO BISECT, SZ LONEWOLF FLIP, SCHLAGER NIGHT VIEW PRO, SCHLAGER 7X, VLK RIZE-40, RVX9 THERMO, LOCUS PX3 CANTED, SCHLAGER DOGFIGHT GI",
+		"underbarrel" : "FSS FIRELINE GRIP, FSS TAC90 GRIP, MIRE-50 TAC GRIP, GW DOMI-9, FSS BEARGRIP, AA54 V.3 BIPOD, MIRI 40MM, TV JUDICATOR",
+		"magazine" : "30 ROUND MAG, 60 ROUND DRUM",
+		"laser" : "SZ GEN.6 PEQ, SA LAZ-500, BRUEN 22-LPW, STOVL IRX-6, EXPEDITE INTRA-5B, CORIO ODSPR+, CORIO 4DV-3",
+		"comb" : "EXP FCO-44, FJX C-BAND, BRYSON N40 COMB",
+		"trigger action" : null,
+		"guard" : null,
+		"bolt" : null,
+		"arm" : null,
+		"rail" : null,
+		"carry handle" : null,
+		"lever" : null,
+		"loader" : null,
+		"wire" : null,
+		"slings" : null,
+		"fire mods" : null,
+		"perk" : null,
+		"pumps" : null,
+		"pump grip" : null,
+		"cylinder" : null
+	},
+	{
+		"id" : 320,
+		"weapon_name" : "ISO NIGHTSHADE",
+		"barrel" : "ZLR MAG-Z 9\", RT OUTRIDE-X 8\", ZLR CARBON-900",
+		"stock" : "NO STOCK, EXP G2-44 STOCK, DEMO KILO90 STOCK, GI-80 MILSPEC STOCK",
+		"ammunition" : "9MM PARABELLUM ARMOR PIERCING, 9MM PARABELLUM FRANGIBLE, 9MM PARABELLUM HOLLOWPOINT, 9MM PARABELLUM HIGH VELOCITY, 9MM PARABELLUM OVERPRESSURED",
+		"muzzle" : "HAEBANG ORC70, 212 LC40 COMP, TA TACPRO-56, DEMO IRONSHADE, XRK HERDER 40, FSS CRACKDOWN, HANBIT CHEVRON, TA LIGHTNING R3M",
+		"rear grip" : "DEMO STP-1, BRUEN MOD3, ZLR VELOCI GEN.2",
+		"optic" : "SLIMLINE ELITE, IOTA-D, ZLR TYPE C, SZ PRIMA-4 DOT, SZ MICRO D-3, VLK TRIMMER, SZ SRE-7, FJX 708 PRO, SZ LONEWOLF HOLO, SZ ECHELON HOLO, SZ HELIOS HOLO, KV CORSAC HOLO, BRUEN THRM-60 OPTIC, CRONEN R808, GL K230, CORIO BISECT, SZ LONEWOLF FLIP, SCHLAGER NIGHT VIEW PRO",
+		"underbarrel" : "FSS FIRELINE GRIP, FSS TAC90 GRIP, MIRE-50 TAC GRIP, GW DOMI-9",
+		"magazine" : "40 ROUND MAG, 50 ROUND DRUM MAG",
+		"laser" : "SCHLAGER VISIV-5, XRK CLUTCH-LS, EXPEDITE 21 CFR, FJX EVR7",
+		"comb" : null,
+		"trigger action" : null,
+		"guard" : null,
+		"bolt" : null,
+		"arm" : null,
+		"rail" : null,
+		"carry handle" : null,
+		"lever" : null,
+		"loader" : null,
+		"wire" : null,
+		"slings" : null,
+		"fire mods" : null,
+		"perk" : null,
+		"pumps" : null,
+		"pump grip" : null,
+		"cylinder" : null
+	},
+	{
+		"id" : 321,
+		"weapon_name" : "VEL 46 (MW4)",
+		"barrel" : "RB-B V2 BARREL, V8-45 SERIES 11, XRK TANGO 380 BARREL",
+		"stock" : "EXP U-TURN STOCK, VEL 46 EXTENDED, EXP LOCKDOWN STOCK, EXP DEFIANT STOCK",
+		"ammunition" : "4.6X30MM ARMOR PIERCING, 4.6X30MM FRANGIBLE, 4.6X30MM HOLLOW POINT, 4.6X30MM HIGH VELOCITY, 4.6X30MM OVERPRESSURED",
+		"muzzle" : "HAEBANG ORC70, 212 LC40 COMP, TA TACPRO-56, DEMO IRONSHADE, XRK HERDER 40, FSS CRACKDOWN, HANBIT CHEVRON, TA LIGHTNING R3M",
+		"rear grip" : "LM COMBAT GRIP, V46 R-SKEL GRIP, SAKIN RUBBER GRIP",
+		"optic" : "SLIMLINE ELITE, IOTA-D, ZLR TYPE C, SZ PRIMA-4 DOT, SZ MICRO D-3, VLK TRIMMER, SZ SRE-7, FJX 708 PRO, SZ LONEWOLF HOLO, SZ ECHELON HOLO, SZ HELIOS HOLO, KV CORSAC HOLO, BRUEN THRM-60 OPTIC, CRONEN R808, GL K230, CORIO BISECT, SZ LONEWOLF FLIP, SCHLAGER NIGHT VIEW PRO",
+		"underbarrel" : "FSS FIRELINE GRIP, FSS TAC90 GRIP, MIRE-50 TAC GRIP, GW DOMI-9",
+		"magazine" : "30 ROUND MAG, 60 ROUND DRUM",
+		"laser" : "SCHLAGER VISIV-5, XRK CLUTCH-LS, EXPEDITE 21 CFR, FJX EVR7",
+		"comb" : null,
+		"trigger action" : null,
+		"guard" : null,
+		"bolt" : null,
+		"arm" : null,
+		"rail" : null,
+		"carry handle" : null,
+		"lever" : null,
+		"loader" : null,
+		"wire" : null,
+		"slings" : null,
+		"fire mods" : null,
+		"perk" : null,
+		"pumps" : null,
+		"pump grip" : null,
+		"cylinder" : null
+	},
+	{
+		"id" : 322,
+		"weapon_name" : "WZ.55 STRIGA",
+		"barrel" : "DS 9X18 PRO, GW SENDER 500, BALLISTARC DREADLINE 80",
+		"stock" : "WIRE STOCK, EXP NARROW-LITE, EXP CALVARY II STOCK",
+		"ammunition" : "9MM MAKAROV ARMOR PIERCING, 9MM MAKAROV FRANGIBLE, 9MM MAKAROV HOLLOW POINT 9MM MAKAROV OVERPRESSURED",
+		"muzzle" : "L980-S COMP, 1\/2X28 DUAL PORT, FULL PORT COMP, HAEBANG BAM70, 330TC2 GRIDLOCK, FTAC SILENT RECON, XRK RAMPAGE, RX-5 OVERSTRIKE",
+		"rear grip" : "MATUZEK 532-L GRIP, FTAC GUARD5, STRIGA WOOD GRIP",
+		"optic" : "SLIMLINE ELITE, IOTA-D, ZLR TYPE C, SZ PRIMA-4 DOT, SZ MICRO D-3, VLK TRIMMER, SZ SRE-7, FJX 708 PRO, SZ LONEWOLF HOLO, SZ ECHELON HOLO, SZ HELIOS HOLO, KV CORSAC HOLO, BRUEN THRM-60 OPTIC, CRONEN R808, GL K230, CORIO BISECT, SZ LONEWOLF FLIP, SCHLAGER NIGHT VIEW PRO",
+		"underbarrel" : "FSS FIRELINE GRIP, FSS TAC90 GRIP, MIRE-50 TAC GRIP, GW DOMI-9",
+		"magazine" : "35 ROUND MAG, 50 ROUND DRUM MAG",
+		"laser" : "SCHLAGER VISIV-5, XRK CLUTCH-LS, EXPEDITE 21 CFR, FJX EVR7",
+		"comb" : null,
+		"trigger action" : null,
+		"guard" : null,
+		"bolt" : null,
+		"arm" : null,
+		"rail" : null,
+		"carry handle" : null,
+		"lever" : null,
+		"loader" : null,
+		"wire" : null,
+		"slings" : null,
+		"fire mods" : null,
+		"perk" : null,
+		"pumps" : null,
+		"pump grip" : null,
+		"cylinder" : null
+	},
+	{
+		"id" : 323,
+		"weapon_name" : "PPSH-41 (MW4)",
+		"barrel" : "TT BANSEOK-24N, HANBIT RDR-TIGER 50, HANBIT RDR-TIGER 50-XL, HANBIT CHUMMUK-INTR",
+		"stock" : "NO STOCK, MT-LS JINHWA, HANBIT RDW7-F, HANBIT JANGGUN-H9",
+		"ammunition" : "7.62X TOKAREV ARMOR PIERCING, 7.62X TOKAREV FRANGIBLE, 7.62X TOKAREV HOLLOW POINT, 7.62X TOKAREV HIGH VELOCITY, 7.62X TOKAREV OVERPRESSURED",
+		"muzzle" : "L980-S COMP, 1\/2X28 DUAL PORT, FULL PORT COMP, HAEBANG BAM70, 330TC2 GRIDLOCK, FTAC SILENT RECON, XRK RAMPAGE, RX-5 OVERSTRIKE",
+		"rear grip" : null,
+		"optic" : "SLIMLINE ELITE, IOTA-D, ZLR TYPE C, SZ PRIMA-4 DOT, SZ MICRO D-3, VLK TRIMMER, SZ SRE-7, FJX 708 PRO, SZ LONEWOLF HOLO, SZ ECHELON HOLO, SZ HELIOS HOLO, KV CORSAC HOLO, BRUEN THRM-60 OPTIC, CRONEN R808, GL K230, CORIO BISECT, SZ LONEWOLF FLIP, SCHLAGER NIGHT VIEW PRO",
+		"underbarrel" : "FSS FIRELINE GRIP, FSS TAC90 GRIP, MIRE-50 TAC GRIP, GW DOMI-9",
+		"magazine" : "35 ROUND MAG, 53 ROUND MAG",
+		"laser" : "SCHLAGER VISIV-5, XRK CLUTCH-LS, EXPEDITE 21 CFR, FJX EVR7",
+		"comb" : "",
+		"trigger action" : null,
+		"guard" : null,
+		"bolt" : null,
+		"arm" : null,
+		"rail" : null,
+		"carry handle" : null,
+		"lever" : null,
+		"loader" : null,
+		"wire" : null,
+		"slings" : null,
+		"fire mods" : null,
+		"perk" : null,
+		"pumps" : null,
+		"pump grip" : null,
+		"cylinder" : null
+	},
+	{
+		"id" : 324,
+		"weapon_name" : "X-58 NYX",
+		"barrel" : "MUGI HYU-90 228MM, DOKSA 4F 305MM, LX3-V 409MM, EUNMIL 898 355MM",
+		"stock" : "NO STOCK, MUGI HUL-73.M STOCK, GI MILSPEC STOCK, MC1 HARDTAIL",
+		"ammunition" : "5.8X21MM ARMOR PIERCING, 5.8X21MM FRANGIBLE, 5.8X21MM HOLLOW POINT, 5.8X21MM OVERPRESSURED",
+		"muzzle" : null,
+		"rear grip" : "BOK-980, MUGI 050-T GRIP, MUGI-X WRAP",
+		"optic" : "SLIMLINE ELITE, IOTA-D, ZLR TYPE C, SZ PRIMA-4 DOT, SZ MICRO D-3, VLK TRIMMER, SZ SRE-7, FJX 708 PRO, SZ LONEWOLF HOLO, SZ ECHELON HOLO, SZ HELIOS HOLO, KV CORSAC HOLO, BRUEN THRM-60 OPTIC, CRONEN R808, GL K230, CORIO BISECT, SZ LONEWOLF FLIP, SCHLAGER NIGHT VIEW PRO",
+		"underbarrel" : "FSS FIRELINE GRIP, FSS TAC90 GRIP, MIRE-50 TAC GRIP, GW DOMI-9",
+		"magazine" : "60 ROUND MAG",
+		"laser" : "SCHLAGER VISIV-5, XRK CLUTCH-LS, EXPEDITE 21 CFR, FJX EVR7",
+		"comb" : null,
+		"trigger action" : null,
+		"guard" : null,
+		"bolt" : null,
+		"arm" : null,
+		"rail" : null,
+		"carry handle" : null,
+		"lever" : null,
+		"loader" : null,
+		"wire" : null,
+		"slings" : null,
+		"fire mods" : null,
+		"perk" : null,
+		"pumps" : null,
+		"pump grip" : null,
+		"cylinder" : null
+	},
+	{
+		"id" : 325,
+		"weapon_name" : "REZI 12",
+		"barrel" : "ZLR L48 SIEGE 13\", HAEBANG 635R-7, ZLR 12GA PORTED 21\", ZLR ROGUE 90 25\"",
+		"stock" : "NO STOCK, TV XR-14 KILO, ZLR TAC12 PRO, EXP FR67-U0",
+		"ammunition" : "12G SLUG ROUNDS",
+		"muzzle" : "HAEBANG BULSAE-10, XRK SPINE RIPPER, GW SLASHSTOP V1, TA RIBCAGE GEN.1, FTAC LTS-707, SAKIN OMEGA 13, EXP FIRELITE 12, MUGI-X VIRO, SA ONE TAP",
+		"rear grip" : "XRK BYGONE-39, BRUEN R12-SH, SA 840 GRIP, POM12-F GRIP",
+		"optic" : "SLIMLINE ELITE, IOTA-D, ZLR TYPE C, SZ PRIMA-4 DOT, SZ MICRO D-3, VLK TRIMMER, SZ SRE-7, FJX 708 PRO, SZ LONEWOLF HOLO, SZ ECHELON HOLO, SZ HELIOS HOLO, KV CORSAC HOLO, BRUEN THRM-60 OPTIC, CRONEN R808, GL K230, CORIO BISECT, SZ LONEWOLF FLIP, SCHLAGER NIGHT VIEW PRO, SZ LONEWOLF FLIP, CORIO BISECT, ZLR SWORDFISH",
+		"underbarrel" : "FSS FIRELINE GRIP, FSS TAC90 GRIP, MIRE-50 TAC GRIP, GW DOMI-9",
+		"magazine" : null,
+		"laser" : "SCHLAGER VISIV-5, XRK CLUTCH-LS, EXPEDITE 21 CFR, FJX EVR7",
+		"comb" : "BRYSON SIDEWINDER, LM STOCK SLEEVE, SAKIN V14 TACTICAL",
+		"trigger action" : null,
+		"guard" : "DEMO SERVICE-12G, RUSHLINE L-WATT20, XRK WARLORD 700",
+		"bolt" : "ZLR COMPETITION-B6, U12G MATCH 9, XRK QUAD-80",
+		"arm" : null,
+		"rail" : null,
+		"carry handle" : null,
+		"lever" : null,
+		"loader" : null,
+		"wire" : null,
+		"slings" : null,
+		"fire mods" : null,
+		"perk" : null,
+		"pumps" : null,
+		"pump grip" : null,
+		"cylinder" : null
+	},
+	{
+		"id" : 326,
+		"weapon_name" : "WARLORD",
+		"barrel" : "MUGI CHUJEOK-800, NK GANGTA-12G, NK RETRIBUTION-X BARREL",
+		"stock" : "MUGI D40 STOCK, MUGI TAC-717 STOCK, MX MAE-IV STOCK",
+		"ammunition" : "12G SLUG ROUNDS",
+		"muzzle" : "HAEBANG BULSAE-10, XRK SPINE RIPPER, GW SLASHSTOP V1, TA RIBCAGE GEN.1, FTAC LTS-707, SAKIN OMEGA 13, EXP FIRELITE 12, MUGI-X VIRO, SA ONE TAP",
+		"rear grip" : "DV3-SINSOK GRIP, SIMPAN-7 GRIP",
+		"optic" : "SLIMLINE ELITE, IOTA-D, ZLR TYPE C, SZ PRIMA-4 DOT, SZ MICRO D-3, VLK TRIMMER, SZ SRE-7, FJX 708 PRO, SZ LONEWOLF HOLO, SZ ECHELON HOLO, SZ HELIOS HOLO, KV CORSAC HOLO, BRUEN THRM-60 OPTIC, CRONEN R808, GL K230, CORIO BISECT, SZ LONEWOLF FLIP, SCHLAGER NIGHT VIEW PRO, SZ LONEWOLF FLIP, CORIO BISECT, ZLR SWORDFISH",
+		"underbarrel" : "FSS FIRELINE GRIP, FSS TAC90 GRIP, MIRE-50 TAC GRIP, GW DOMI-9",
+		"magazine" : null,
+		"laser" : "SCHLAGER VISIV-5, XRK CLUTCH-LS, EXPEDITE 21 CFR, FJX EVR7",
+		"comb" : null,
+		"trigger action" : null,
+		"guard" : null,
+		"bolt" : "L-STRIKE BOLT, NK HEV-3 BOLT",
+		"arm" : null,
+		"rail" : null,
+		"carry handle" : null,
+		"lever" : null,
+		"loader" : null,
+		"wire" : null,
+		"slings" : null,
+		"fire mods" : null,
+		"perk" : null,
+		"pumps" : null,
+		"pump grip" : null,
+		"cylinder" : null
+	},
+	{
+		"id" : 327,
+		"weapon_name" : "FINN LMG (MW4)",
+		"barrel" : "FTAC MOD3-LK 15\", TT SEONGUN 508MM, TA NA-VCX 18\", TA SUSTAIN-99 20\"",
+		"stock" : "NO STOCK, HANBIT TECH50 GEN.5, EXP BULLDOG-9, CHAINSAW GRIP",
+		"ammunition" : "5.56 NATO ARMOR PIERCING, 5.56 NATO FRANGIBLE, 5.56 NATO HOLLOW POINT, 5.56 NATO HIGH VELOCITY, 5.56 NATO OVERPRESSURED",
+		"muzzle" : "ZLR REVERB90, CORVUS LVL-40, FTAC DOMINION, FSS IS40, XRK MIL-TAC SUPPRESSOR, FSS IS300, 816 HELICAL, TZL-110 V1",
+		"rear grip" : "XRK SINGULARITY-13, SCHLAGER KM60-G, FTAC R7 WRAP",
+		"optic" : "SLIMLINE ELITE, IOTA-D, ZLR TYPE C, SZ PRIMA-4 DOT, SZ MICRO D-3, VLK TRIMMER, SZ SRE-7, FJX 708 PRO, SZ LONEWOLF HOLO, SZ ECHELON HOLO, SZ HELIOS HOLO, KV CORSAC HOLO, BRUEN THRM-60 OPTIC, CRONEN R808, GL K230, CORIO BISECT, SZ LONEWOLF FLIP, SCHLAGER NIGHT VIEW PRO, SZ LONEWOLF FLIP, CORIO BISECT",
+		"underbarrel" : "BRUEN RENEGADE GRIP, FTAC COMBAT GRIP, AA54 V.3 BIPOD",
+		"magazine" : "75 ROUND BOX MAG, 150 ROUND BOX MAG",
+		"laser" : "SZ GEN.6 PEQ, SA LAZ-500, BRUEN 22-LPW, STOVL IRX-6, EXPEDITE INTRA-5B, CORIO ODSPR+, CORIO 4DV-3",
+		"comb" : "",
+		"trigger action" : null,
+		"guard" : null,
+		"bolt" : null,
+		"arm" : null,
+		"rail" : null,
+		"carry handle" : null,
+		"lever" : null,
+		"loader" : null,
+		"wire" : null,
+		"slings" : null,
+		"fire mods" : null,
+		"perk" : null,
+		"pumps" : null,
+		"pump grip" : null,
+		"cylinder" : null
+	},
+	{
+		"id" : 328,
+		"weapon_name" : "TYPE 73",
+		"barrel" : "RSS-40F 12\", SA FIRERUSH 23.8\", HAEBANG ET-90 772MM, SA SENTINEL 30.4\"",
+		"stock" : "NO STOCK, FTAC RZRO STOCK, ST V.1 WOODGRAIN",
+		"ammunition" : "7.62X54MMR ARMOR PIERCING, 7.62X54MMR FRANGIBLE, 7.62X54MMR HOLLOW POINT, 7.62X54MMR HIGH VELOCITY,7.62X54MMR OVERPRESSURED",
+		"muzzle" : "EXP R3000-V, FT HYPERPORT 408, FIELD TAC 1.4 COMP, IVANOV QR600, DS RKT-90, GAUGE 12 MONO, 770 UNDERBITE, USENKO 308-1L",
+		"rear grip" : "EXP ZBR-904, ASSAULT-L5 GRIP, ASSAULT-L9 WOOD GRIP",
+		"optic" : "SLIMLINE ELITE, IOTA-D, ZLR TYPE C, SZ PRIMA-4 DOT, SZ MICRO D-3, VLK TRIMMER, SZ SRE-7, FJX 708 PRO, SZ LONEWOLF HOLO, SZ ECHELON HOLO, SZ HELIOS HOLO, KV CORSAC HOLO, BRUEN THRM-60 OPTIC, CRONEN R808, GL K230, CORIO BISECT, SZ LONEWOLF FLIP, SCHLAGER NIGHT VIEW PRO, SCHLAGER 7X, VLK RIZE-40, RVX9 THERMO, LOCUS PX3 CANTED, SCHLAGER DOGFIGHT GI",
+		"underbarrel" : "BRUEN RENEGADE GRIP, XRK CO-RIDE 56",
+		"magazine" : "100 ROUND BOX MAG",
+		"laser" : "SCHLAGER VISIV-5, XRK CLUTCH-LS, EXPEDITE 21 CFR, FJX EVR7",
+		"comb" : null,
+		"trigger action" : null,
+		"guard" : null,
+		"bolt" : null,
+		"arm" : null,
+		"rail" : null,
+		"carry handle" : null,
+		"lever" : null,
+		"loader" : null,
+		"wire" : null,
+		"slings" : null,
+		"fire mods" : null,
+		"perk" : null,
+		"pumps" : null,
+		"pump grip" : null,
+		"cylinder" : null
+	},
+	{
+		"id" : 329,
+		"weapon_name" : "APOC-338",
+		"barrel" : "SA TRAILPOINT 16.3\", SA SLIPSTREAM 14.3\", EXP .388 XL 24.5\", SA TRIDENT 24.5\"",
+		"stock" : "NO STOCK, DEMO BAR-7 STOCK, EXP ARC-7 STOCK, EXP EXODUS-338 STOCK",
+		"ammunition" : ".338 MAGNUM .338 MAGNUM ARMOR PIERCING, .338 MAGNUM FRANGIBLE, .338 MAGNUM HOLLOW POINT, .338 MAGNUM HIGH VELOCITY, .338 MAGNUM OVERPRESSURED",
+		"muzzle" : "BRYSON BULLHIDE 90, MATUZEK IRONCALL 31, K41A2 COMP, EXP 450 RTL, SCHLAGER OPERATOR-S70, TV MULTICAL-77, BRCH-9 V.2, VGO-11 FLASH",
+		"rear grip" : "SA WINDER-5 GRIP, FSS TCB-1 GRIP, EXP DYNA-3 GRIP",
+		"optic" : "SLIMLINE ELITE, IOTA-D, ZLR TYPE C, SZ PRIMA-4 DOT, SZ MICRO D-3, VLK TRIMMER, SZ SRE-7, FJX 708 PRO, SZ LONEWOLF HOLO, SZ ECHELON HOLO, SZ HELIOS HOLO, KV CORSAC HOLO, BRUEN THRM-60 OPTIC, CRONEN R808, GL K230, CORIO BISECT, SZ LONEWOLF FLIP, SCHLAGER NIGHT VIEW PRO, SCHLAGER 7X, VLK RIZE-40, RVX9 THERMO, LOCUS PX3 CANTED, SCHLAGER DOGFIGHT GI",
+		"underbarrel" : "BRUEN RENEGADE GRIP, FTAC COMBAT GRIP, APOC BIPOD",
+		"magazine" : "30 ROUND BELT",
+		"laser" : "SZ GEN.6 PEQ, SA LAZ-500, CORIO ODSPR+, CORIO 4DV-3",
+		"comb" : null,
+		"trigger action" : null,
+		"guard" : null,
+		"bolt" : null,
+		"arm" : null,
+		"rail" : null,
+		"carry handle" : null,
+		"lever" : null,
+		"loader" : null,
+		"wire" : null,
+		"slings" : null,
+		"fire mods" : null,
+		"perk" : null,
+		"pumps" : null,
+		"pump grip" : null,
+		"cylinder" : null
+	},
+	{
+		"id" : 330,
+		"weapon_name" : "MAR-9",
+		"barrel" : "BRUEN IRONHIDE 76, LM CLAS 6 HBL, BRUEN REAPER-X",
+		"stock" : "SCHLAGER HVOX-80, LM SCOUT VX-9, BRUEN MIRELOCK 565",
+		"ammunition" : "7.62 NATO ARMOR PIERCING, 7.62 NATO FRANGIBLE, 7.62 NATO HOLLOW POINT, 7.62 NATO HIGH VELOCITY, 7.62 NATO 7.62 NATO OVERPRESSURED",
+		"muzzle" : "OCTA-83 COMP, BRUEN R12 GEN. 4, HET-S6 COMP, MEIKO 30CAL-SP, ZLR COLD ECHO, EXP UNDERTOW GEN. 2, TV BITELOCK, MATUZEK BLACKVEIL",
+		"rear grip" : "HANBIT AGRS-1 PRO, HANBIT WRAP 76, SCHLAGER PLM-S9",
+		"optic" : "SLIMLINE ELITE, IOTA-D, ZLR TYPE C, SZ PRIMA-4 DOT, SZ MICRO D-3, VLK TRIMMER, SZ SRE-7, FJX 708 PRO, SZ LONEWOLF HOLO, SZ ECHELON HOLO, SZ HELIOS HOLO, KV CORSAC HOLO, BRUEN THRM-60 OPTIC, CRONEN R808, GL K230, CORIO BISECT, SZ LONEWOLF FLIP, SCHLAGER NIGHT VIEW PRO, SCHLAGER 7X, VLK RIZE-40, RVX9 THERMO, LOCUS PX3 CANTED, SCHLAGER DOGFIGHT GI, GM LOWE-55, CORIO-D51 SCOPE, EXPEDITE 308 DR2, LUCA STORMWATCH, CORVUS AVIS-0, SCHLAGER INDIGO-RF",
+		"underbarrel" : "FSS FIRELINE GRIP, FSS TAC90 GRIP, MIRE-50 TAC GRIP, GW DOMI-9, FSS BEARGRIP, BRUEN BR 21 BIPOD",
+		"magazine" : "10 ROUND MAG, 30 ROUND MAG",
+		"laser" : "SZ GEN.6 PEQ, SA LAZ-500, CORIO ODSPR+, CORIO 4DV-3",
+		"comb" : null,
+		"trigger action" : "MG-TAC TRIGGER, MIL-56.9 HEAVY TRIGGER",
+		"guard" : null,
+		"bolt" : null,
+		"arm" : null,
+		"rail" : null,
+		"carry handle" : null,
+		"lever" : null,
+		"loader" : null,
+		"wire" : null,
+		"slings" : null,
+		"fire mods" : null,
+		"perk" : null,
+		"pumps" : null,
+		"pump grip" : null,
+		"cylinder" : null
+	},
+	{
+		"id" : 331,
+		"weapon_name" : "ORIS 8.6",
+		"barrel" : "EXP RIPPER 7.75\", EXP CROSSTAC 22\", EXP SHADOW-70 14\", EXP FOLD-50 20\"",
+		"stock" : "NO STOCK, VECTORLITE-80S, BR7 INVADER, SA DYNAMO-90 STOCK",
+		"ammunition" : "8.6MM BLACKOUT ARMOR PIERCING, 8.6MM BLACKOUT FRANGIBLE, 8.6MM BLACKOUT HOLLOW POINT",
+		"muzzle" : "OCTA-83 COMP, BRUEN R12 GEN. 4, HET-S6 COMP, MEIKO 30CAL-SP, ZLR COLD ECHO, EXP UNDERTOW GEN. 2, TV BITELOCK, MATUZEK BLACKVEIL",
+		"rear grip" : "OPS-45 XP GRIP, BRUEN C-WRAP 60, BRUEN R7-TC GRIP",
+		"optic" : "SLIMLINE ELITE, IOTA-D, ZLR TYPE C, SZ PRIMA-4 DOT, SZ MICRO D-3, VLK TRIMMER, SZ SRE-7, FJX 708 PRO, SZ LONEWOLF HOLO, SZ ECHELON HOLO, SZ HELIOS HOLO, KV CORSAC HOLO, BRUEN THRM-60 OPTIC, CRONEN R808, GL K230, CORIO BISECT, SZ LONEWOLF FLIP, SCHLAGER NIGHT VIEW PRO, SCHLAGER 7X, VLK RIZE-40, RVX9 THERMO, LOCUS PX3 CANTED, SCHLAGER DOGFIGHT GI, GM LOWE-55, CORIO-D51 SCOPE, EXPEDITE 308 DR2, LUCA STORMWATCH, CORVUS AVIS-0, SCHLAGER INDIGO-RF, SZ CNT-R6 OPTIC",
+		"underbarrel" : "FSS FIRELINE GRIP, FSS TAC90 GRIP, MIRE-50 TAC GRIP, GW DOMI-9, FSS BEARGRIP, BRUEN BR 21 BIPOD",
+		"magazine" : "6 ROUND MAG, 20 ROUND MAG",
+		"laser" : "SCHLAGER VISIV-5, XRK CLUTCH-LS, EXPEDITE 21 CFR, FJX EVR7",
+		"comb" : null,
+		"trigger action" : null,
+		"guard" : null,
+		"bolt" : "LIGHTIFRE-5 QUICK BOLT, VX86 HEAVY BOLT",
+		"arm" : null,
+		"rail" : null,
+		"carry handle" : null,
+		"lever" : null,
+		"loader" : null,
+		"wire" : null,
+		"slings" : null,
+		"fire mods" : null,
+		"perk" : null,
+		"pumps" : null,
+		"pump grip" : null,
+		"cylinder" : null
+	},
+	{
+		"id" : 332,
+		"weapon_name" : "MOSIN-NAGANT",
+		"barrel" : "MOSIN S762 BARREL, 762 DOZOR BARREL, MOSIN KD25 BARREL, SA LYR-762 BARREL",
+		"stock" : "NO STOCK, USENKO SHTURM 76, LOCKWOOD EAGLE STOCK, MOSIN PISTOL STOCK",
+		"ammunition" : "7.62X54MMR ARMOR PIERCING, 7.62X54MMR FRANGIBLE, 7.62X54MMR HOLLOW POINT, 7.62X54MMR HIGH VELOCITY,7.62X54MMR OVERPRESSURED",
+		"muzzle" : "EXP R3000-V, FT HYPERPORT 408, FIELD TAC 1.4 COMP, IVANOV QR600, DS RKT-90, GAUGE 12 MONO, 770 UNDERBITE, USENKO 308-1L",
+		"rear grip" : null,
+		"optic" : "SLIMLINE ELITE, IOTA-D, ZLR TYPE C, SZ PRIMA-4 DOT, SZ MICRO D-3, VLK TRIMMER, SZ SRE-7, FJX 708 PRO, SZ LONEWOLF HOLO, SZ ECHELON HOLO, SZ HELIOS HOLO, KV CORSAC HOLO, BRUEN THRM-60 OPTIC, CRONEN R808, GL K230, CORIO BISECT, SZ LONEWOLF FLIP, SCHLAGER NIGHT VIEW PRO, SCHLAGER 7X, VLK RIZE-40, RVX9 THERMO, LOCUS PX3 CANTED, SCHLAGER DOGFIGHT GI, GM LOWE-55, CORIO-D51 SCOPE, EXPEDITE 308 DR2, LUCA STORMWATCH, CORVUS AVIS-0, SCHLAGER INDIGO-RF, VLK 1940-R 9X, SZ MN-SCOUT 9X",
+		"underbarrel" : "FSS FIRELINE GRIP, FSS TAC90 GRIP, MIRE-50 TAC GRIP, GW DOMI-9, FSS BEARGRIP, AA54 V.3 BIPOD",
+		"magazine" : "7 ROUND MAG, 10 ROUND MAG",
+		"laser" : "SCHLAGER VISIV-5, XRK CLUTCH-LS, EXPEDITE 21 CFR, FJX EVR7",
+		"comb" : null,
+		"trigger action" : null,
+		"guard" : null,
+		"bolt" : "TV-LIGHT 7 BOLT, MN-BCH3 HEAVY BOLT",
+		"arm" : null,
+		"rail" : null,
+		"carry handle" : null,
+		"lever" : null,
+		"loader" : null,
+		"wire" : null,
+		"slings" : null,
+		"fire mods" : null,
+		"perk" : null,
+		"pumps" : null,
+		"pump grip" : null,
+		"cylinder" : null
+	},
+	{
+		"id" : 333,
+		"weapon_name" : "KG-7 VULCAN",
+		"barrel" : "TT BAEM 12\", HAEBANG NASEON V.5 26\", HAEBANG RMT762 29\", TT X541-2 26\"",
+		"stock" : "HANBIT RTR MK. I, BRUEN KG-7 MK. IV, TT G76-RP STOCK",
+		"ammunition" : "7.62X54MMR HOLLOW POINT, 7.62X54MMR OVERPRESSURED, 7.62X54MMR ARMOR PIERCING, 7.62X54MMR FRANGIBLE, 7.62X54MMR HIGH VELOCITY",
+		"muzzle" : "EXP R3000-V, FT HYPERPORT 408, FIELD TAC 1.4 COMP, IVANOV QR600, DS RKT-90, GAUGE 12 MONO, 770 UNDERBITE, USENKO 308-1L, TT SOLGAE F7",
+		"rear grip" : null,
+		"optic" : "SLIMLINE ELITE, IOTA-D, ZLR TYPE C, SZ PRIMA-4 DOT, SZ MICRO D-3, SZ SRE-7, SZ LONEWOLF HOLO, SZ ECHELON HOLO, SZ HELIOS HOLO, KV CORSAC HOLO, CRONEN R808, GL K230, CORIO BISECT, SZ LONEWOLF FLIP, SCHLAGER NIGHT VIEW PRO, SCHLAGER 7X, VLK RIZE-40, RVX9 THERMO, LOCUS PX3 CANTED, SCHLAGER DOGFIGHT GI, GM LOWE-55, CORIO-D51 SCOPE, EXPEDITE 308 DR2, LUCA STORMWATCH, CORVUS AVIS-0, SCHLAGER INDIGO-RF, SCHLAGER BIGSKY, BRUEN MAESTRO, SZ CASTAWAY, CUSTOM IRONSIGHTS, ASTAROTH .57 11.2 SCOPE, SIGNAL 50 11.2X SCOPE",
+		"underbarrel" : "KG-7 BIPOD",
+		"magazine" : "6 ROUND MAG, 15 ROUND MAG",
+		"laser" : "SCHLAGER VISIV-5, XRK CLUTCH-LS, EXPEDITE 21 CFR, FJX EVR7",
+		"comb" : "HAEBANG YNC-45, TT TYPE 40 COMB, HANBIT CHK-1",
+		"trigger action" : "",
+		"guard" : null,
+		"bolt" : null,
+		"arm" : null,
+		"rail" : null,
+		"carry handle" : null,
+		"lever" : null,
+		"loader" : null,
+		"wire" : null,
+		"slings" : null,
+		"fire mods" : null,
+		"perk" : null,
+		"pumps" : null,
+		"pump grip" : null,
+		"cylinder" : null
+	},
+	{
+		"id" : 334,
+		"weapon_name" : "ASTAROTH .57",
+		"barrel" : "FTAC CROSSWIND 30\", FTAC HARBINGER 45\", MATUZEK MONUMENT 32\"",
+		"stock" : "USENKO V8-LKR, CRONEN STRAND-BG STOCK, DEMO IRE-350",
+		"ammunition" : ".57 CAL ARMOR PIERCING, .57 CAL FRANGIBLE, .57 CAL HIGH VELOCITY",
+		"muzzle" : "TA HONEYPOT 670, LM DEADSTOP-99, BL-A5 COMP, FSS MOODKILLER, FSS DES-TAC70, USENKO 900 BL-X, CRONEN JAB-60, DS OP-67M FLASH",
+		"rear grip" : "FSS CENTRE GRIP, FJX S-TAC GRIP",
+		"optic" : "CRONEN R808, GL K230, SZ LONEWOLF FLIP, SCHLAGER NIGHT VIEW PRO, SCHLAGER 7X, VLK RIZE-40, RVX9 THERMO, SCHLAGER DOGFIGHT GI, GW LOWE-55, CORIO D51 SCOPE, EXPEDITE 308 DR2, LUCA STORMWATCH, CORVUS AVIS-0, SCHLAGER INDIGO-RF, SIGNAL 50 11.2X SCOPE, KG-7 VULCAN 11.2X SCOPE, SCHLAGER BIGSKY, BRUEN MAESTRO, HANBIT 3080 FIRELINE, SZ CASTAWAY, CORIO BISECT, LOCUS PX3 CANTED",
+		"underbarrel" : null,
+		"magazine" : null,
+		"laser" : "SCHLAGER VISIV-5, XRK CLUTCH-LS, EXPEDITE 21 CFR, FJX EVR7",
+		"comb" : null,
+		"trigger action" : null,
+		"guard" : null,
+		"bolt" : null,
+		"arm" : null,
+		"rail" : null,
+		"carry handle" : null,
+		"lever" : null,
+		"loader" : null,
+		"wire" : null,
+		"slings" : null,
+		"fire mods" : null,
+		"perk" : null,
+		"pumps" : null,
+		"pump grip" : null,
+		"cylinder" : null
+	},
+	{
+		"id" : 335,
+		"weapon_name" : "SIGNAL 50 (MW4)",
+		"barrel" : "S50-SB GEN.2 22\", TV ICARUS 50 24.5\", MR50 TYRANT 29\", TV GUARDDOG 50CAL 27\"",
+		"stock" : "LOCKWOOD MOBILE-1, CRONEN SN-PAD50, EXP T50-S HEAVY",
+		"ammunition" : ".50 CAL ARMOR PIERCING, .50 CAL FRANGIBLE, .50 CAL HIGH VELOCITY",
+		"muzzle" : "TA HONEYPOT 670, LM DEADSTOP-99, BL-A5 COMP, FSS MOODKILLER, FSS DES-TAC70, USENKO 900 BL-X, CRONEN JAB-60, DS OP-67M FLASH",
+		"rear grip" : "EXP TRIM-54F, CORVUS OP-ONE V.4, GL ZERO DROP 6",
+		"optic" : "SLIMLINE ELITE, IOTA-D, ZLR TYPE C, SZ PRIMA-4 DOT, SZ MICRO D-3, SZ SRE-7, SZ LONEWOLF HOLO, SZ ECHELON HOLO, SZ HELIOS HOLO, KV CORSAC HOLO, CRONEN R808, GL K230, CORIO BISECT, SZ LONEWOLF FLIP, SCHLAGER NIGHT VIEW PRO, SCHLAGER 7X, VLK RIZE-40, RVX9 THERMO, LOCUS PX3 CANTED, SCHLAGER DOGFIGHT GI, GM LOWE-55, CORIO-D51 SCOPE, EXPEDITE 308 DR2, LUCA STORMWATCH, CORVUS AVIS-0, SCHLAGER INDIGO-RF, SCHLAGER BIGSKY, BRUEN MAESTRO, SZ CASTAWAY, CUSTOM IRONSIGHTS, ASTAROTH .57 11.2 SCOPE, KG-7 VULCAN 11.2X SCOPE",
+		"underbarrel" : "FSS FIRELINE GRIP, FSS TAC90 GRIP, MIRE-50 TAC GRIP, GW DOMI-9, FSS BEARGRIP, BIPOD",
+		"magazine" : "5 ROUND MAG, 8 ROUND MAG",
+		"laser" : "SCHLAGER VISIV-5, XRK CLUTCH-LS, EXPEDITE 21 CFR, FJX EVR7",
+		"comb" : null,
+		"trigger action" : null,
+		"guard" : null,
+		"bolt" : null,
+		"arm" : null,
+		"rail" : null,
+		"carry handle" : null,
+		"lever" : null,
+		"loader" : null,
+		"wire" : null,
+		"slings" : null,
+		"fire mods" : null,
+		"perk" : null,
+		"pumps" : null,
+		"pump grip" : null,
+		"cylinder" : null
+	},
+	{
+		"id" : 336,
+		"weapon_name" : "SANG 9MM",
+		"barrel" : "HANBIT SK ELITE 9, TT CP-MM BARREL, XRK VANTAGE BARREL",
+		"stock" : null,
+		"ammunition" : "9MM PARABELLUM 9MM PARABELLUM FRANGIBLE, 9MM PARABELLUM HOLLOW POINT, 9MM PARABELLUM HIGH VELOCITY, 9MM PARABELLUM OVERPRESSURED",
+		"muzzle" : "NIL-P 40 COMP, CHEVRON 90 COMP, BAL-XC GEN. 0, FTAC LONESTAR, EXPEDITE DRILL L4, SFO PROTO-33, XRK SAVAGE 40, P4S FLASH-M",
+		"rear grip" : "AKIMBO, XRK M-LINE GRIP, SAKIN 87 ASSAULT, SANG WOOD GRIP",
+		"optic" : "CRONEN ZERO-K, BRUEN CLASH-40, Z-DOT 9",
+		"underbarrel" : null,
+		"magazine" : "17 ROUND MAG, 24 ROUND MAG",
+		"laser" : "DCR-78 LASER, DCR-80 LASER, SZ DP5 LASER, SZ DP1 LASER, HANBIT 2BA-00",
+		"comb" : null,
+		"trigger action" : "SANG INSTA-F TRIGGER, XRK SIDESWIPE, SANG HIGHMATCH",
+		"guard" : null,
+		"bolt" : null,
+		"arm" : null,
+		"rail" : null,
+		"carry handle" : null,
+		"lever" : null,
+		"loader" : null,
+		"wire" : null,
+		"slings" : null,
+		"fire mods" : null,
+		"perk" : null,
+		"pumps" : null,
+		"pump grip" : null,
+		"cylinder" : null
+	},
+	{
+		"id" : 337,
+		"weapon_name" : "KRAIT P68",
+		"barrel" : "SA OMNI 5.5\", BALLISTARC GMA6 6\", XRK DOC-40 6\"",
+		"stock" : null,
+		"ammunition" : ".45 AUTO ARMOR PIERCING, .45 AUTO FRANGIBLE, .45 AUTO HOLLOW POINT, .45 AUTO OVERPRESSURED",
+		"muzzle" : "XRK INTRA-K, I-COMP .45 AUTO, XRK SEVERANCE 68, FTAC LONESTAR, EXPEDITE DRILL L4, SFO PROTO-33, KP68 FLASH, DEMO MALLET 68",
+		"rear grip" : "SHONAY R-WRAP, XRK RESPONSE GRIP, FTAC GRIDLOCK 45, MAGTAC .45",
+		"optic" : "CRONEN ZERO-K, BRUEN CLASH-40, Z-DOT 9",
+		"underbarrel" : null,
+		"magazine" : "15 ROUND MAG, 20 ROUND MAG",
+		"laser" : "CORVUS AVES-3, GW 700-V, GW MDL-2, FSS PHOSPHOR 40, XT-100",
+		"comb" : null,
+		"trigger action" : "P68 TAPPER 9, KP68 CURVE-H",
+		"guard" : null,
+		"bolt" : null,
+		"arm" : null,
+		"rail" : null,
+		"carry handle" : null,
+		"lever" : null,
+		"loader" : null,
+		"wire" : null,
+		"slings" : null,
+		"fire mods" : null,
+		"perk" : null,
+		"pumps" : null,
+		"pump grip" : null,
+		"cylinder" : null
+	},
+	{
+		"id" : 338,
+		"weapon_name" : ".50 GS (MW4)",
+		"barrel" : "TA WARLORD, FT RECKONER, MATUZEK MONARCH",
+		"stock" : null,
+		"ammunition" : ".50 PISTOL ARMOR PIERCING, .50 PISTOL FRANGIBLE, .50 PISTOL HOLLOW POINT, .50 PISTOL HIGH VELOCITY, .50 PISTOL OVERPRESSURED",
+		"muzzle" : "TA SVG-50K, PCR90 FLASH HIDER, ZLR IGNI P5, MUGI G30-TAC, XRK PORTMASTER V2, BRUEN RETORT .50, FTAC HVY-S50, LM TENDERIZE",
+		"rear grip" : "BRUEN OPERATOR .50 GRIP, TT IRON GUARD KIT, TT BULKKOT GRIP, ZLR TACT-99 GRIP",
+		"optic" : "CRONEN ZERO-K, BRUEN CLASH-40, Z-DOT 9, SZ MICRO D-3, VLK TRIMMER, SZ SRE-7, FJX 708 PRO, SZ LONEWOLF HOLO, SZ ECHELON HOLO, SZ HELIOS HOLO, KV CORSAC HOLO, BRUEN THRM-60 OPTIC, CRONEN R808 GL K230, SCHLAGER NIGHT VIEW PRO, BRUEN FIELD-OP",
+		"underbarrel" : "MIRE-50 TAC GRIP, GW DOMI-9",
+		"magazine" : "14 ROUND MAG, 25 ROUND DRUM MAG",
+		"laser" : "CORVUS AVES-3, GW 700-V, GW MDL-2, FSS PHOSPHOR 40, XT-100",
+		"comb" : "",
+		"trigger action" : null,
+		"guard" : null,
+		"bolt" : null,
+		"arm" : null,
+		"rail" : null,
+		"carry handle" : null,
+		"lever" : null,
+		"loader" : null,
+		"wire" : null,
+		"slings" : null,
+		"fire mods" : null,
+		"perk" : null,
+		"pumps" : null,
+		"pump grip" : null,
+		"cylinder" : null
+	},
+	{
+		"id" : 339,
+		"weapon_name" : "MOJAVE .357",
+		"barrel" : "BRYSON SNUB 2\", MATUZEK DEPUTY 3.5\", XRK GREYWOLF 7.5\"",
+		"stock" : null,
+		"ammunition" : ".357 MAGNUM ARMOR PIERCING, .357 MAGNUM FRANGIBLE, .357 MAGNUM HOLLOW POINT, .357 MAGNUM OVERPRESSURED, .357 MAGNUM SNAKE SHOT",
+		"muzzle" : "MATUZEK H357-M COMP, XRK .357 COMP, TA DOM-35, MOJAVE FLASH, .357 BLACKEYE",
+		"rear grip" : "CP37 GRIP, SA TYRANT GRIP",
+		"optic" : "CRONEN ZERO-K, BRUEN CLASH-40, Z-DOT 9, SZ MICRO D-3, VLK TRIMMER, SZ SRE-7, FJX 708 PRO, SZ LONEWOLF HOLO, SZ ECHELON HOLO, SZ HELIOS HOLO, KV CORSAC HOLO, BRUEN THRM-60 OPTIC, CRONEN R808 GL K230, SCHLAGER NIGHT VIEW PRO, BRUEN FIELD-OP",
+		"underbarrel" : null,
+		"magazine" : null,
+		"laser" : "CORVUS AVES-3, GW 700-V, GW MDL-2, FSS PHOSPHOR 40, XT-100",
+		"comb" : null,
+		"trigger action" : "M357 SHOOTER, M357 LIGHT, M357 HEAVY",
+		"guard" : null,
+		"bolt" : null,
+		"arm" : null,
+		"rail" : null,
+		"carry handle" : null,
+		"lever" : null,
+		"loader" : null,
+		"wire" : null,
+		"slings" : null,
+		"fire mods" : null,
+		"perk" : null,
+		"pumps" : null,
+		"pump grip" : null,
+		"cylinder" : "MOJAVE SPEED CYLINDER, XRK H-CYL 6"
+	},
+	{
+		"id" : 340,
+		"weapon_name" : "CRONEN OSPREY",
+		"barrel" : "RG5 HARK 10\", GKL-700 14\", IO-556 TAC 18\"",
+		"stock" : "FADE TAC 9L, SPAN-90 STOCK, FT STALWART MK2, XR-9 TAC V2",
+		"ammunition" : "5.56 NATO ARMOR PIERCING, 5.56 NATO FRANGIBLE, 5.56 NATO HOLLOW POINT, 5.56 NATO HIGH VELOCITY, 5.56 NATO OVERPRESSURED",
+		"muzzle" : "ZLR REVERB90, CORVUS LVL-40, FTAC DOMINION, FSS IS40, XRK MIL-TAC SUPPRESSOR, FSS IS300, 816 HELICAL, TZL-110 V1",
+		"rear grip" : "CRONEN SHEAR-56, CRONEN 56, A56 STOUT",
+		"optic" : "SLIMLINE ELITE, IOTA-D, ZLR TYPE C, SZ PRIMA-4 DOT, SZ MICRO D-3, VLK TRIMMER, SZ SRE-7, FJX 708 PRO, SZ LONEWOLF HOLO, SZ ECHELON HOLO, SZ HELIOS HOLO, KV CORSAC HOLO, BRUEN THRM-60 OPTIC, CRONEN R808, GL K230, CORIO BISECT, SZ LONEWOLF FLIP, SCHLAGER NIGHT VIEW PRO, SCHLAGER 7X, VLK RIZE-40, RVX9 THERMO, LOCUS PX3 CANTED, SCHLAGER DOGFIGHT GI",
+		"underbarrel" : "FSS FIRELINE GRIP, FSS TAC90 GRIP, MIRE-50 TAC GRIP, GW DOMI-9, FSS BEARGRIP, AA54 V.3 BIPOD, MIRI 40MM, TV JUDICATOR",
+		"magazine" : "60 ROUND MAG, 100 ROUND DRUM",
+		"laser" : "SZ GEN.6 PEQ, SA LAZ-500, BRUEN 22-LPW, STOVL IRX-6, EXPEDITE INTRA-5B, CORIO ODSPR+, CORIO 4DV-3",
+		"comb" : null,
+		"trigger action" : null,
+		"guard" : null,
+		"bolt" : null,
+		"arm" : null,
+		"rail" : null,
+		"carry handle" : null,
+		"lever" : null,
+		"loader" : null,
+		"wire" : null,
+		"slings" : null,
+		"fire mods" : null,
+		"perk" : null,
+		"pumps" : null,
+		"pump grip" : null,
+		"cylinder" : null
+	},
+	{
+		"id" : 341,
+		"weapon_name" : "CSG-35",
+		"barrel" : null,
+		"stock" : "XRK SLIGHT STOCK, XRK FURY-8, RASH-90 HEAVY STOCK",
+		"ammunition" : "9MM PARABELLUM ARMOR PIERCING, 9MM PARABELLUM FRANGIBLE, 9MM PARABELLUM HOLLOWPOINT, 9MM PARABELLUM HIGH VELOCITY, 9MM PARABELLUM OVERPRESSURED",
+		"muzzle" : "NIL-RISE 90 COMP, ZLR TKO-35, RTR-8 PRO, EXP FORAGE-LGT, EXP FORAGE-TAC, EXP FORAGE-HVY, MATUZEK RECOURSE 7, OCR-9F",
+		"rear grip" : "XRK TAC GRIP, MATUZEK FIRE-PRO, SAKIN CONTOUR-7",
+		"optic" : "CRONEN ZERO-K, BRUEN CLASH-40, Z-DOT 9, SZ MICRO D-3, VLK TRIMMER, SZ SRE-7, FJX 708 PRO",
+		"underbarrel" : "GRIP STRAP, IV-M HAND STOP, CQC STOP",
+		"magazine" : "40 ROUND MAG",
+		"laser" : "SZ GEN.6 PEQ, SA LAZ-500, BRUEN 22-LPW, STOVL IRX-6, EXPEDITE INTRA-5B, CORIO ODSPR+, CORIO 4DV-3",
+		"comb" : "",
+		"trigger action" : null,
+		"guard" : "TA RATION-424, TA OPERATOR-6",
+		"bolt" : "",
+		"arm" : null,
+		"rail" : null,
+		"carry handle" : null,
+		"lever" : null,
+		"loader" : null,
+		"wire" : null,
+		"slings" : null,
+		"fire mods" : null,
+		"perk" : null,
+		"pumps" : null,
+		"pump grip" : null,
+		"cylinder" : null
 	}
 ]}
